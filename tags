@@ -1,0 +1,1572 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_OUTPUT_EXCMD	mixed	/number, pattern, mixed, or combineV2/
+!_TAG_OUTPUT_FILESEP	slash	/slash or backslash/
+!_TAG_OUTPUT_MODE	u-ctags	/u-ctags or e-ctags/
+!_TAG_PATTERN_LENGTH_LIMIT	96	/0 for no limit/
+!_TAG_PROC_CWD	/home/sishihara/DeZero_master/	//
+!_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
+!_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
+!_TAG_PROGRAM_URL	https://ctags.io/	/official site/
+!_TAG_PROGRAM_VERSION	5.9.0	//
+A	steps/step03.py	/^A = Square()$/;"	v
+A	steps/step06.py	/^A = Square()$/;"	v
+A	steps/step07.py	/^A = Square()$/;"	v
+A	steps/step08.py	/^A = Square()$/;"	v
+AdaDelta	dezero/optimizers.py	/^class AdaDelta(Optimizer):$/;"	c
+AdaGrad	dezero/optimizers.py	/^class AdaGrad(Optimizer):$/;"	c
+Adam	dezero/optimizers.py	/^class Adam(Optimizer):$/;"	c
+Add	dezero/core.py	/^class Add(Function):$/;"	c
+Add	dezero/core_simple.py	/^class Add(Function):$/;"	c
+Add	steps/step11.py	/^class Add(Function):$/;"	c
+Add	steps/step12.py	/^class Add(Function):$/;"	c
+Add	steps/step13.py	/^class Add(Function):$/;"	c
+Add	steps/step14.py	/^class Add(Function):$/;"	c
+Add	steps/step16.py	/^class Add(Function):$/;"	c
+Add	steps/step18.py	/^class Add(Function):$/;"	c
+Add	steps/step19.py	/^class Add(Function):$/;"	c
+Add	steps/step20.py	/^class Add(Function):$/;"	c
+Add	steps/step21.py	/^class Add(Function):$/;"	c
+Add	steps/step22.py	/^class Add(Function):$/;"	c
+Add	tags	/^Add	steps\/step11.py	\/^class Add(Function):$\/;"	c$/;"	c
+Add	tags	/^Add	steps\/step12.py	\/^class Add(Function):$\/;"	c$/;"	c
+Add	tags	/^Add	steps\/step13.py	\/^class Add(Function):$\/;"	c$/;"	c
+Add	tags	/^Add	steps\/step14.py	\/^class Add(Function):$\/;"	c$/;"	c
+Add	tags	/^Add	steps\/step16.py	\/^class Add(Function):$\/;"	c$/;"	c
+Add	tags	/^Add	steps\/step18.py	\/^class Add(Function):$\/;"	c$/;"	c
+Add	tags	/^Add	steps\/step19.py	\/^class Add(Function):$\/;"	c$/;"	c
+Add	tags	/^Add	steps\/step20.py	\/^class Add(Function):$\/;"	c$/;"	c
+Add	tags	/^Add	steps\/step21.py	\/^class Add(Function):$\/;"	c$/;"	c
+Add	tags	/^Add	steps\/step22.py	\/^class Add(Function):$\/;"	c$/;"	c
+AsType	dezero/transforms.py	/^class AsType:$/;"	c
+AveragePooling	dezero/functions_conv.py	/^class AveragePooling(Function):$/;"	c
+B	steps/step03.py	/^B = Exp()$/;"	v
+B	steps/step06.py	/^B = Exp()$/;"	v
+B	steps/step07.py	/^B = Exp()$/;"	v
+B	steps/step08.py	/^B = Exp()$/;"	v
+BatchNorm	dezero/functions.py	/^class BatchNorm(Function):$/;"	c
+BatchNorm	dezero/layers.py	/^class BatchNorm(Layer):$/;"	c
+BetterRNN	steps/step60.py	/^class BetterRNN(Model):$/;"	c
+BetterRNN	tags	/^BetterRNN	steps\/step60.py	\/^class BetterRNN(Model):$\/;"	c$/;"	c
+BottleneckA	dezero/models.py	/^class BottleneckA(Layer):$/;"	c
+BottleneckB	dezero/models.py	/^class BottleneckB(Layer):$/;"	c
+BroadcastTo	dezero/functions.py	/^class BroadcastTo(Function):$/;"	c
+BuildingBlock	dezero/models.py	/^class BuildingBlock(Layer):$/;"	c
+C	steps/step03.py	/^C = Square()$/;"	v
+C	steps/step06.py	/^C = Square()$/;"	v
+C	steps/step07.py	/^C = Square()$/;"	v
+C	steps/step08.py	/^C = Square()$/;"	v
+C	steps/step57.py	/^N, C, H, W = 1, 5, 15, 15$/;"	v
+CIFAR10	dezero/datasets.py	/^class CIFAR10(Dataset):$/;"	c
+CIFAR100	dezero/datasets.py	/^class CIFAR100(CIFAR10):$/;"	c
+CLS_NUM	examples/spiral.py	/^N, CLS_NUM = 100, 3$/;"	v
+CLS_NUM	steps/step48.py	/^N, CLS_NUM = 100, 3$/;"	v
+CenterCrop	dezero/transforms.py	/^class CenterCrop:$/;"	c
+Clip	dezero/functions.py	/^class Clip(Function):$/;"	c
+ClipGrad	dezero/optimizers.py	/^class ClipGrad:$/;"	c
+Col2im	dezero/functions_conv.py	/^class Col2im(Function):$/;"	c
+Compose	dezero/transforms.py	/^class Compose:$/;"	c
+Config	dezero/core.py	/^class Config:$/;"	c
+Config	dezero/core_simple.py	/^class Config:$/;"	c
+Config	steps/step18.py	/^class Config:$/;"	c
+Config	steps/step19.py	/^class Config:$/;"	c
+Config	steps/step20.py	/^class Config:$/;"	c
+Config	steps/step21.py	/^class Config:$/;"	c
+Config	steps/step22.py	/^class Config:$/;"	c
+Config	tags	/^Config	steps\/step18.py	\/^class Config:$\/;"	c$/;"	c
+Config	tags	/^Config	steps\/step19.py	\/^class Config:$\/;"	c$/;"	c
+Config	tags	/^Config	steps\/step20.py	\/^class Config:$\/;"	c$/;"	c
+Config	tags	/^Config	steps\/step21.py	\/^class Config:$\/;"	c$/;"	c
+Config	tags	/^Config	steps\/step22.py	\/^class Config:$\/;"	c$/;"	c
+Config.enable_backprop	dezero/core.py	/^    enable_backprop = True$/;"	v	class:Config
+Config.enable_backprop	dezero/core_simple.py	/^    enable_backprop = True$/;"	v	class:Config
+Config.enable_backprop	steps/step18.py	/^    enable_backprop = True$/;"	v	class:Config
+Config.enable_backprop	steps/step19.py	/^    enable_backprop = True$/;"	v	class:Config
+Config.enable_backprop	steps/step20.py	/^    enable_backprop = True$/;"	v	class:Config
+Config.enable_backprop	steps/step21.py	/^    enable_backprop = True$/;"	v	class:Config
+Config.enable_backprop	steps/step22.py	/^    enable_backprop = True$/;"	v	class:Config
+Config.train	dezero/core.py	/^    train = True$/;"	v	class:Config
+Conv2DGradW	dezero/functions_conv.py	/^class Conv2DGradW(Function):$/;"	c
+Conv2d	dezero/functions_conv.py	/^class Conv2d(Function):$/;"	c
+Conv2d	dezero/layers.py	/^class Conv2d(Layer):$/;"	c
+Convert	dezero/transforms.py	/^class Convert:$/;"	c
+Cos	dezero/functions.py	/^class Cos(Function):$/;"	c
+DataLoader	dezero/dataloaders.py	/^class DataLoader:$/;"	c
+Dataset	dezero/datasets.py	/^class Dataset:$/;"	c
+Decoder	examples/vae.py	/^class Decoder(Model):$/;"	c
+Deconv2d	dezero/functions_conv.py	/^class Deconv2d(Function):$/;"	c
+Deconv2d	dezero/layers.py	/^class Deconv2d(Layer):$/;"	c
+Div	dezero/core.py	/^class Div(Function):$/;"	c
+Div	dezero/core_simple.py	/^class Div(Function):$/;"	c
+Div	steps/step22.py	/^class Div(Function):$/;"	c
+Div	tags	/^Div	steps\/step22.py	\/^class Div(Function):$\/;"	c$/;"	c
+EmbedID	dezero/layers.py	/^class EmbedID(Layer):$/;"	c
+Encoder	examples/vae.py	/^class Encoder(Model):$/;"	c
+Exp	dezero/functions.py	/^class Exp(Function):$/;"	c
+Exp	steps/step03.py	/^class Exp(Function):$/;"	c
+Exp	steps/step04.py	/^class Exp(Function):$/;"	c
+Exp	steps/step06.py	/^class Exp(Function):$/;"	c
+Exp	steps/step07.py	/^class Exp(Function):$/;"	c
+Exp	steps/step08.py	/^class Exp(Function):$/;"	c
+Exp	steps/step09.py	/^class Exp(Function):$/;"	c
+Exp	tags	/^Exp	steps\/step03.py	\/^class Exp(Function):$\/;"	c$/;"	c
+Exp	tags	/^Exp	steps\/step04.py	\/^class Exp(Function):$\/;"	c$/;"	c
+Exp	tags	/^Exp	steps\/step06.py	\/^class Exp(Function):$\/;"	c$/;"	c
+Exp	tags	/^Exp	steps\/step07.py	\/^class Exp(Function):$\/;"	c$/;"	c
+Exp	tags	/^Exp	steps\/step08.py	\/^class Exp(Function):$\/;"	c$/;"	c
+Exp	tags	/^Exp	steps\/step09.py	\/^class Exp(Function):$\/;"	c$/;"	c
+Flatten	dezero/transforms.py	/^class Flatten:$/;"	c
+FreezeParam	dezero/optimizers.py	/^class FreezeParam:$/;"	c
+Function	dezero/core.py	/^class Function:$/;"	c
+Function	dezero/core_simple.py	/^class Function:$/;"	c
+Function	steps/step02.py	/^class Function:$/;"	c
+Function	steps/step03.py	/^class Function:$/;"	c
+Function	steps/step04.py	/^class Function:$/;"	c
+Function	steps/step06.py	/^class Function:$/;"	c
+Function	steps/step07.py	/^class Function:$/;"	c
+Function	steps/step08.py	/^class Function:$/;"	c
+Function	steps/step09.py	/^class Function:$/;"	c
+Function	steps/step10.py	/^class Function:$/;"	c
+Function	steps/step11.py	/^class Function:$/;"	c
+Function	steps/step12.py	/^class Function:$/;"	c
+Function	steps/step13.py	/^class Function:$/;"	c
+Function	steps/step14.py	/^class Function:$/;"	c
+Function	steps/step16.py	/^class Function:$/;"	c
+Function	steps/step17.py	/^class Function:$/;"	c
+Function	steps/step18.py	/^class Function:$/;"	c
+Function	steps/step19.py	/^class Function:$/;"	c
+Function	steps/step20.py	/^class Function:$/;"	c
+Function	steps/step21.py	/^class Function:$/;"	c
+Function	steps/step22.py	/^class Function:$/;"	c
+Function	tags	/^Function	steps\/step02.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step03.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step04.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step06.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step07.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step08.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step09.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step10.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step11.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step12.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step13.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step14.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step16.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step17.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step18.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step19.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step20.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step21.py	\/^class Function:$\/;"	c$/;"	c
+Function	tags	/^Function	steps\/step22.py	\/^class Function:$\/;"	c$/;"	c
+GetItem	dezero/functions.py	/^class GetItem(Function):$/;"	c
+GetItemGrad	dezero/functions.py	/^class GetItemGrad(Function):$/;"	c
+H	steps/step43.py	/^I, H, O = 1, 10, 1$/;"	v
+H	steps/step55.py	/^H, W = 4, 4  # Input size$/;"	v
+H	steps/step57.py	/^N, C, H, W = 1, 5, 15, 15$/;"	v
+I	steps/step43.py	/^I, H, O = 1, 10, 1$/;"	v
+Im2col	dezero/functions_conv.py	/^class Im2col(Function):$/;"	c
+ImageNet	dezero/datasets.py	/^class ImageNet(Dataset):$/;"	c
+KH	steps/step55.py	/^KH, KW = 3, 3  # Kernel size$/;"	v
+KW	steps/step55.py	/^KH, KW = 3, 3  # Kernel size$/;"	v
+LSTM	dezero/layers.py	/^class LSTM(Layer):$/;"	c
+Layer	dezero/layers.py	/^class Layer:$/;"	c
+LeakyReLU	dezero/functions.py	/^class LeakyReLU(Function):$/;"	c
+Linear	dezero/functions.py	/^class Linear(Function):$/;"	c
+Linear	dezero/layers.py	/^class Linear(Layer):$/;"	c
+Log	dezero/functions.py	/^class Log(Function):$/;"	c
+LogSoftmax	dezero/functions.py	/^class LogSoftmax(Function):$/;"	c
+MLP	dezero/models.py	/^class MLP(Model):$/;"	c
+MNIST	dezero/datasets.py	/^class MNIST(Dataset):$/;"	c
+MatMul	dezero/functions.py	/^class MatMul(Function):$/;"	c
+Max	dezero/functions.py	/^class Max(Function):$/;"	c
+MeanSquaredError	dezero/functions.py	/^class MeanSquaredError(Function):$/;"	c
+Min	dezero/functions.py	/^class Min(Max):$/;"	c
+Model	dezero/models.py	/^class Model(Layer):$/;"	c
+MomentumSGD	dezero/optimizers.py	/^class MomentumSGD(Optimizer):$/;"	c
+Mul	dezero/core.py	/^class Mul(Function):$/;"	c
+Mul	dezero/core_simple.py	/^class Mul(Function):$/;"	c
+Mul	steps/step20.py	/^class Mul(Function):$/;"	c
+Mul	steps/step21.py	/^class Mul(Function):$/;"	c
+Mul	steps/step22.py	/^class Mul(Function):$/;"	c
+Mul	tags	/^Mul	steps\/step20.py	\/^class Mul(Function):$\/;"	c$/;"	c
+Mul	tags	/^Mul	steps\/step21.py	\/^class Mul(Function):$\/;"	c$/;"	c
+Mul	tags	/^Mul	steps\/step22.py	\/^class Mul(Function):$\/;"	c$/;"	c
+N	examples/spiral.py	/^N, CLS_NUM = 100, 3$/;"	v
+N	steps/step48.py	/^N, CLS_NUM = 100, 3$/;"	v
+N	steps/step57.py	/^N, C, H, W = 1, 5, 15, 15$/;"	v
+Neg	dezero/core.py	/^class Neg(Function):$/;"	c
+Neg	dezero/core_simple.py	/^class Neg(Function):$/;"	c
+Neg	steps/step22.py	/^class Neg(Function):$/;"	c
+Neg	tags	/^Neg	steps\/step22.py	\/^class Neg(Function):$\/;"	c$/;"	c
+Normalize	dezero/transforms.py	/^class Normalize:$/;"	c
+O	steps/step43.py	/^I, H, O = 1, 10, 1$/;"	v
+OH	steps/step55.py	/^OH = get_conv_outsize(H, KH, SH, PH)$/;"	v
+OW	steps/step55.py	/^OW = get_conv_outsize(W, KW, SW, PW)$/;"	v
+Optimizer	dezero/optimizers.py	/^class Optimizer:$/;"	c
+PH	steps/step55.py	/^PH, PW = 1, 1  # Padding size$/;"	v
+PW	steps/step55.py	/^PH, PW = 1, 1  # Padding size$/;"	v
+Parameter	dezero/core.py	/^class Parameter(Variable):$/;"	c
+Pooling	dezero/functions_conv.py	/^class Pooling(Function):$/;"	c
+Pooling2DGrad	dezero/functions_conv.py	/^class Pooling2DGrad(Function):$/;"	c
+Pooling2DWithIndexes	dezero/functions_conv.py	/^class Pooling2DWithIndexes(Function):$/;"	c
+Pow	dezero/core.py	/^class Pow(Function):$/;"	c
+Pow	dezero/core_simple.py	/^class Pow(Function):$/;"	c
+Pow	steps/step22.py	/^class Pow(Function):$/;"	c
+Pow	tags	/^Pow	steps\/step22.py	\/^class Pow(Function):$\/;"	c$/;"	c
+RNN	dezero/layers.py	/^class RNN(Layer):$/;"	c
+RandomHorizontalFlip	dezero/transforms.py	/^class RandomHorizontalFlip:$/;"	c
+ReLU	dezero/functions.py	/^class ReLU(Function):$/;"	c
+ResNet	dezero/models.py	/^class ResNet(Model):$/;"	c
+ResNet.WEIGHTS_PATH	dezero/models.py	/^    WEIGHTS_PATH = 'https:\/\/github.com\/koki0702\/dezero-models\/releases\/download\/v0.1\/res/;"	v	class:ResNet
+ResNet101	dezero/models.py	/^class ResNet101(ResNet):$/;"	c
+ResNet152	dezero/models.py	/^class ResNet152(ResNet):$/;"	c
+ResNet50	dezero/models.py	/^class ResNet50(ResNet):$/;"	c
+Reshape	dezero/functions.py	/^class Reshape(Function):$/;"	c
+Resize	dezero/transforms.py	/^class Resize:$/;"	c
+SGD	dezero/optimizers.py	/^class SGD(Optimizer):$/;"	c
+SH	steps/step55.py	/^SH, SW = 1, 1  # Kernel stride$/;"	v
+SW	steps/step55.py	/^SH, SW = 1, 1  # Kernel stride$/;"	v
+SeqDataLoader	dezero/dataloaders.py	/^class SeqDataLoader(DataLoader):$/;"	c
+Sequential	dezero/models.py	/^class Sequential(Model):$/;"	c
+Shakespear	dezero/datasets.py	/^class Shakespear(Dataset):$/;"	c
+Sigmoid	dezero/functions.py	/^class Sigmoid(Function):$/;"	c
+SimpleRNN	steps/step59.py	/^class SimpleRNN(Model):$/;"	c
+SimpleRNN	tags	/^SimpleRNN	steps\/step59.py	\/^class SimpleRNN(Model):$\/;"	c$/;"	c
+Sin	dezero/functions.py	/^class Sin(Function):$/;"	c
+Sin	steps/step27.py	/^class Sin(Function):$/;"	c
+Sin	tags	/^Sin	steps\/step27.py	\/^class Sin(Function):$\/;"	c$/;"	c
+SinCurve	dezero/datasets.py	/^class SinCurve(Dataset):$/;"	c
+Softmax	dezero/functions.py	/^class Softmax(Function):$/;"	c
+SoftmaxCrossEntropy	dezero/functions.py	/^class SoftmaxCrossEntropy(Function):$/;"	c
+Spiral	dezero/datasets.py	/^class Spiral(Dataset):$/;"	c
+Square	steps/step02.py	/^class Square(Function):$/;"	c
+Square	steps/step03.py	/^class Square(Function):$/;"	c
+Square	steps/step04.py	/^class Square(Function):$/;"	c
+Square	steps/step06.py	/^class Square(Function):$/;"	c
+Square	steps/step07.py	/^class Square(Function):$/;"	c
+Square	steps/step08.py	/^class Square(Function):$/;"	c
+Square	steps/step09.py	/^class Square(Function):$/;"	c
+Square	steps/step10.py	/^class Square(Function):$/;"	c
+Square	steps/step13.py	/^class Square(Function):$/;"	c
+Square	steps/step16.py	/^class Square(Function):$/;"	c
+Square	steps/step17.py	/^class Square(Function):$/;"	c
+Square	steps/step18.py	/^class Square(Function):$/;"	c
+Square	steps/step19.py	/^class Square(Function):$/;"	c
+Square	tags	/^Square	steps\/step02.py	\/^class Square(Function):$\/;"	c$/;"	c
+Square	tags	/^Square	steps\/step03.py	\/^class Square(Function):$\/;"	c$/;"	c
+Square	tags	/^Square	steps\/step04.py	\/^class Square(Function):$\/;"	c$/;"	c
+Square	tags	/^Square	steps\/step06.py	\/^class Square(Function):$\/;"	c$/;"	c
+Square	tags	/^Square	steps\/step07.py	\/^class Square(Function):$\/;"	c$/;"	c
+Square	tags	/^Square	steps\/step08.py	\/^class Square(Function):$\/;"	c$/;"	c
+Square	tags	/^Square	steps\/step09.py	\/^class Square(Function):$\/;"	c$/;"	c
+Square	tags	/^Square	steps\/step10.py	\/^class Square(Function):$\/;"	c$/;"	c
+Square	tags	/^Square	steps\/step13.py	\/^class Square(Function):$\/;"	c$/;"	c
+Square	tags	/^Square	steps\/step16.py	\/^class Square(Function):$\/;"	c$/;"	c
+Square	tags	/^Square	steps\/step17.py	\/^class Square(Function):$\/;"	c$/;"	c
+Square	tags	/^Square	steps\/step18.py	\/^class Square(Function):$\/;"	c$/;"	c
+Square	tags	/^Square	steps\/step19.py	\/^class Square(Function):$\/;"	c$/;"	c
+SquareTest	steps/step10.py	/^class SquareTest(unittest.TestCase):$/;"	c
+SquareTest	tags	/^SquareTest	steps\/step10.py	\/^class SquareTest(unittest.TestCase):$\/;"	c$/;"	c
+SqueezeNet	dezero/models.py	/^class SqueezeNet(Model):$/;"	c
+Sub	dezero/core.py	/^class Sub(Function):$/;"	c
+Sub	dezero/core_simple.py	/^class Sub(Function):$/;"	c
+Sub	steps/step22.py	/^class Sub(Function):$/;"	c
+Sub	tags	/^Sub	steps\/step22.py	\/^class Sub(Function):$\/;"	c$/;"	c
+Sum	dezero/functions.py	/^class Sum(Function):$/;"	c
+SumTo	dezero/functions.py	/^class SumTo(Function):$/;"	c
+Tanh	dezero/functions.py	/^class Tanh(Function):$/;"	c
+TestAdd	tags	/^TestAdd	tests\/gpu\/gpu_test_basic_math.py	\/^class TestAdd(unittest.TestCase):$\/;"	c$/;"	c
+TestAdd	tags	/^TestAdd	tests\/test_basic_math.py	\/^class TestAdd(unittest.TestCase):$\/;"	c$/;"	c
+TestAdd	tests/gpu/gpu_test_basic_math.py	/^class TestAdd(unittest.TestCase):$/;"	c
+TestAdd	tests/test_basic_math.py	/^class TestAdd(unittest.TestCase):$/;"	c
+TestAdd.test_backward1.f	tests/gpu/gpu_test_basic_math.py	/^        f = lambda x: x + y$/;"	f	member:TestAdd.test_backward1	file:
+TestAdd.test_backward1.f	tests/test_basic_math.py	/^        f = lambda x: x + y$/;"	f	member:TestAdd.test_backward1	file:
+TestAdd.test_backward2.f	tests/gpu/gpu_test_basic_math.py	/^        f = lambda x: x + y$/;"	f	member:TestAdd.test_backward2	file:
+TestAdd.test_backward2.f	tests/test_basic_math.py	/^        f = lambda x: x + y$/;"	f	member:TestAdd.test_backward2	file:
+TestAveragePooling	tags	/^TestAveragePooling	tests\/gpu\/gpu_test_pooling.py	\/^class TestAveragePooling(unittest.TestCase/;"	c
+TestAveragePooling	tags	/^TestAveragePooling	tests\/test_pooling.py	\/^class TestAveragePooling(unittest.TestCase):$\/;"	c$/;"	c
+TestAveragePooling	tests/gpu/gpu_test_pooling.py	/^class TestAveragePooling(unittest.TestCase):$/;"	c
+TestAveragePooling	tests/test_pooling.py	/^class TestAveragePooling(unittest.TestCase):$/;"	c
+TestAveragePooling.test_backward1.f	tests/gpu/gpu_test_pooling.py	/^        f = lambda x: F.average_pooling(x, ksize, stride, pad)$/;"	f	member:TestAveragePooling.test_backward1	file:
+TestAveragePooling.test_backward1.f	tests/test_pooling.py	/^        f = lambda x: F.average_pooling(x, ksize, stride, pad)$/;"	f	member:TestAveragePooling.test_backward1	file:
+TestBatchNorm	tags	/^TestBatchNorm	tests\/gpu\/gpu_test_batchnorm.py	\/^class TestBatchNorm(unittest.TestCase):$\/;"	/;"	c
+TestBatchNorm	tags	/^TestBatchNorm	tests\/test_batchnorm.py	\/^class TestBatchNorm(unittest.TestCase):$\/;"	c$/;"	c
+TestBatchNorm	tests/gpu/gpu_test_batchnorm.py	/^class TestBatchNorm(unittest.TestCase):$/;"	c
+TestBatchNorm	tests/test_batchnorm.py	/^class TestBatchNorm(unittest.TestCase):$/;"	c
+TestBatchNorm.test_backward1.f	tests/gpu/gpu_test_batchnorm.py	/^        f = lambda x: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward1	file:
+TestBatchNorm.test_backward1.f	tests/test_batchnorm.py	/^        f = lambda x: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward1	file:
+TestBatchNorm.test_backward2.f	tests/gpu/gpu_test_batchnorm.py	/^        f = lambda gamma: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward2	file:
+TestBatchNorm.test_backward2.f	tests/test_batchnorm.py	/^        f = lambda gamma: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward2	file:
+TestBatchNorm.test_backward3.f	tests/gpu/gpu_test_batchnorm.py	/^        f = lambda beta: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward3	file:
+TestBatchNorm.test_backward3.f	tests/test_batchnorm.py	/^        f = lambda beta: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward3	file:
+TestBatchNorm.test_backward4.f	tests/gpu/gpu_test_batchnorm.py	/^        f = lambda x: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward4	file:
+TestBatchNorm.test_backward4.f	tests/test_batchnorm.py	/^        f = lambda x: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward4	file:
+TestBatchNorm.test_backward5.f	tests/gpu/gpu_test_batchnorm.py	/^        f = lambda gamma: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward5	file:
+TestBatchNorm.test_backward5.f	tests/test_batchnorm.py	/^        f = lambda gamma: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward5	file:
+TestBatchNorm.test_backward6.f	tests/gpu/gpu_test_batchnorm.py	/^        f = lambda beta: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward6	file:
+TestBatchNorm.test_backward6.f	tests/test_batchnorm.py	/^        f = lambda beta: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward6	file:
+TestBatchNormLayer	tags	/^TestBatchNormLayer	tests\/gpu\/gpu_test_batchnorm.py	\/^class TestBatchNormLayer(unittest.TestCa/;"	c
+TestBatchNormLayer	tags	/^TestBatchNormLayer	tests\/test_batchnorm.py	\/^class TestBatchNormLayer(unittest.TestCase):$\/;"/;"	c
+TestBatchNormLayer	tests/gpu/gpu_test_batchnorm.py	/^class TestBatchNormLayer(unittest.TestCase):$/;"	c
+TestBatchNormLayer	tests/test_batchnorm.py	/^class TestBatchNormLayer(unittest.TestCase):$/;"	c
+TestBroadcast	tags	/^TestBroadcast	tests\/gpu\/gpu_test_broadcast.py	\/^class TestBroadcast(unittest.TestCase):$\/;"	/;"	c
+TestBroadcast	tags	/^TestBroadcast	tests\/test_broadcast.py	\/^class TestBroadcast(unittest.TestCase):$\/;"	c$/;"	c
+TestBroadcast	tests/gpu/gpu_test_broadcast.py	/^class TestBroadcast(unittest.TestCase):$/;"	c
+TestBroadcast	tests/test_broadcast.py	/^class TestBroadcast(unittest.TestCase):$/;"	c
+TestCol2in	tags	/^TestCol2in	tests\/gpu\/gpu_test_im2col.py	\/^class TestCol2in(unittest.TestCase):$\/;"	c$/;"	c
+TestCol2in	tags	/^TestCol2in	tests\/test_im2col.py	\/^class TestCol2in(unittest.TestCase):$\/;"	c$/;"	c
+TestCol2in	tests/gpu/gpu_test_im2col.py	/^class TestCol2in(unittest.TestCase):$/;"	c
+TestCol2in	tests/test_im2col.py	/^class TestCol2in(unittest.TestCase):$/;"	c
+TestCol2in.test_backward1.f	tests/gpu/gpu_test_im2col.py	/^        f = lambda x: F.col2im(x, (n, c, h, w), 3, 3, 0, to_matrix=True)$/;"	f	member:TestCol2in.test_backward1	file:
+TestCol2in.test_backward1.f	tests/test_im2col.py	/^        f = lambda x: F.col2im(x, (n, c, h, w), 3, 3, 0, to_matrix=True)$/;"	f	member:TestCol2in.test_backward1	file:
+TestCol2in.test_backward2.f	tests/gpu/gpu_test_im2col.py	/^        f = lambda x: F.col2im(x, (n, c, h, w), 3, 3, 0, to_matrix=False)$/;"	f	member:TestCol2in.test_backward2	file:
+TestCol2in.test_backward2.f	tests/test_im2col.py	/^        f = lambda x: F.col2im(x, (n, c, h, w), 3, 3, 0, to_matrix=False)$/;"	f	member:TestCol2in.test_backward2	file:
+TestConv2d	tags	/^TestConv2d	tests\/gpu\/gpu_test_conv2d.py	\/^class TestConv2d(unittest.TestCase):$\/;"	c$/;"	c
+TestConv2d	tags	/^TestConv2d	tests\/test_conv2d.py	\/^class TestConv2d(unittest.TestCase):$\/;"	c$/;"	c
+TestConv2d	tests/gpu/gpu_test_conv2d.py	/^class TestConv2d(unittest.TestCase):$/;"	c
+TestConv2d	tests/test_conv2d.py	/^class TestConv2d(unittest.TestCase):$/;"	c
+TestConv2d.test_backward1.f	tests/gpu/gpu_test_conv2d.py	/^        f = lambda x: F.conv2d(x, W, b, s, p)$/;"	f	member:TestConv2d.test_backward1	file:
+TestConv2d.test_backward1.f	tests/test_conv2d.py	/^        f = lambda x: F.conv2d(x, W, b, s, p)$/;"	f	member:TestConv2d.test_backward1	file:
+TestConv2d.test_backward2.f	tests/gpu/gpu_test_conv2d.py	/^        f = lambda b: F.conv2d(x, W, b, s, p)$/;"	f	member:TestConv2d.test_backward2	file:
+TestConv2d.test_backward2.f	tests/test_conv2d.py	/^        f = lambda b: F.conv2d(x, W, b, s, p)$/;"	f	member:TestConv2d.test_backward2	file:
+TestConv2d.test_backward3.f	tests/gpu/gpu_test_conv2d.py	/^        f = lambda W: F.conv2d(x, W, b, s, p)$/;"	f	member:TestConv2d.test_backward3	file:
+TestConv2d.test_backward3.f	tests/test_conv2d.py	/^        f = lambda W: F.conv2d(x, W, b, s, p)$/;"	f	member:TestConv2d.test_backward3	file:
+TestConv2d_simple	tags	/^TestConv2d_simple	tests\/gpu\/gpu_test_conv2d.py	\/^class TestConv2d_simple(unittest.TestCase):$/;"	c
+TestConv2d_simple	tags	/^TestConv2d_simple	tests\/test_conv2d.py	\/^class TestConv2d_simple(unittest.TestCase):$\/;"	c$/;"	c
+TestConv2d_simple	tests/gpu/gpu_test_conv2d.py	/^class TestConv2d_simple(unittest.TestCase):$/;"	c
+TestConv2d_simple	tests/test_conv2d.py	/^class TestConv2d_simple(unittest.TestCase):$/;"	c
+TestConv2d_simple.test_backward1.f	tests/gpu/gpu_test_conv2d.py	/^        f = lambda x: F.conv2d_simple(x, W, b, s, p)$/;"	f	member:TestConv2d_simple.test_backward1	file:
+TestConv2d_simple.test_backward1.f	tests/test_conv2d.py	/^        f = lambda x: F.conv2d_simple(x, W, b, s, p)$/;"	f	member:TestConv2d_simple.test_backward1	file:
+TestConv2d_simple.test_backward2.f	tests/gpu/gpu_test_conv2d.py	/^        f = lambda b: F.conv2d_simple(x, W, b, s, p)$/;"	f	member:TestConv2d_simple.test_backward2	file:
+TestConv2d_simple.test_backward2.f	tests/test_conv2d.py	/^        f = lambda b: F.conv2d_simple(x, W, b, s, p)$/;"	f	member:TestConv2d_simple.test_backward2	file:
+TestConv2d_simple.test_backward3.f	tests/gpu/gpu_test_conv2d.py	/^        f = lambda W: F.conv2d_simple(x, W, b, s, p)$/;"	f	member:TestConv2d_simple.test_backward3	file:
+TestConv2d_simple.test_backward3.f	tests/test_conv2d.py	/^        f = lambda W: F.conv2d_simple(x, W, b, s, p)$/;"	f	member:TestConv2d_simple.test_backward3	file:
+TestDeconv2d	tags	/^TestDeconv2d	tests\/gpu\/gpu_test_deconv2d.py	\/^class TestDeconv2d(unittest.TestCase):$\/;"	c$/;"	c
+TestDeconv2d	tags	/^TestDeconv2d	tests\/test_deconv2d.py	\/^class TestDeconv2d(unittest.TestCase):$\/;"	c$/;"	c
+TestDeconv2d	tests/gpu/gpu_test_deconv2d.py	/^class TestDeconv2d(unittest.TestCase):$/;"	c
+TestDeconv2d	tests/test_deconv2d.py	/^class TestDeconv2d(unittest.TestCase):$/;"	c
+TestDeconv2d.test_backward1.f	tests/gpu/gpu_test_deconv2d.py	/^        f = lambda x: F.deconv2d(x, W, b, stride=(s_y, s_x), pad=(h_p, w_p))$/;"	f	member:TestDeconv2d.test_backward1	file:
+TestDeconv2d.test_backward1.f	tests/test_deconv2d.py	/^        f = lambda x: F.deconv2d(x, W, b, stride=(s_y, s_x), pad=(h_p, w_p))$/;"	f	member:TestDeconv2d.test_backward1	file:
+TestDeconv2d.test_backward2.f	tests/gpu/gpu_test_deconv2d.py	/^        f = lambda W: F.deconv2d(x, W, b, stride=(s_y, s_x), pad=(h_p, w_p))$/;"	f	member:TestDeconv2d.test_backward2	file:
+TestDeconv2d.test_backward2.f	tests/test_deconv2d.py	/^        f = lambda W: F.deconv2d(x, W, b, stride=(s_y, s_x), pad=(h_p, w_p))$/;"	f	member:TestDeconv2d.test_backward2	file:
+TestDeconv2d.test_backward3.f	tests/gpu/gpu_test_deconv2d.py	/^        f = lambda b: F.deconv2d(x, W, b, stride=(s_y, s_x), pad=(h_p, w_p))$/;"	f	member:TestDeconv2d.test_backward3	file:
+TestDeconv2d.test_backward3.f	tests/test_deconv2d.py	/^        f = lambda b: F.deconv2d(x, W, b, stride=(s_y, s_x), pad=(h_p, w_p))$/;"	f	member:TestDeconv2d.test_backward3	file:
+TestDiv	tags	/^TestDiv	tests\/gpu\/gpu_test_basic_math.py	\/^class TestDiv(unittest.TestCase):$\/;"	c$/;"	c
+TestDiv	tags	/^TestDiv	tests\/test_basic_math.py	\/^class TestDiv(unittest.TestCase):$\/;"	c$/;"	c
+TestDiv	tests/gpu/gpu_test_basic_math.py	/^class TestDiv(unittest.TestCase):$/;"	c
+TestDiv	tests/test_basic_math.py	/^class TestDiv(unittest.TestCase):$/;"	c
+TestDiv.test_backward1.f	tests/gpu/gpu_test_basic_math.py	/^        f = lambda x: x \/ y$/;"	f	member:TestDiv.test_backward1	file:
+TestDiv.test_backward1.f	tests/test_basic_math.py	/^        f = lambda x: x \/ y$/;"	f	member:TestDiv.test_backward1	file:
+TestDiv.test_backward2.f	tests/gpu/gpu_test_basic_math.py	/^        f = lambda x: x \/ y$/;"	f	member:TestDiv.test_backward2	file:
+TestDiv.test_backward2.f	tests/test_basic_math.py	/^        f = lambda x: x \/ y$/;"	f	member:TestDiv.test_backward2	file:
+TestDiv.test_backward3.f	tests/gpu/gpu_test_basic_math.py	/^        f = lambda x: x \/ y$/;"	f	member:TestDiv.test_backward3	file:
+TestDiv.test_backward3.f	tests/test_basic_math.py	/^        f = lambda x: x \/ y$/;"	f	member:TestDiv.test_backward3	file:
+TestDropout	tags	/^TestDropout	tests\/gpu\/gpu_test_dropout.py	\/^class TestDropout(unittest.TestCase):$\/;"	c$/;"	c
+TestDropout	tags	/^TestDropout	tests\/test_dropout.py	\/^class TestDropout(unittest.TestCase):$\/;"	c$/;"	c
+TestDropout	tests/gpu/gpu_test_dropout.py	/^class TestDropout(unittest.TestCase):$/;"	c
+TestDropout	tests/test_dropout.py	/^class TestDropout(unittest.TestCase):$/;"	c
+TestDropout.test_backward1.f	tests/gpu/gpu_test_dropout.py	/^        def f(x):$/;"	f	member:TestDropout.test_backward1	file:
+TestDropout.test_backward1.f	tests/test_dropout.py	/^        def f(x):$/;"	f	member:TestDropout.test_backward1	file:
+TestDropout.test_backward2.f	tests/gpu/gpu_test_dropout.py	/^        def f(x):$/;"	f	member:TestDropout.test_backward2	file:
+TestDropout.test_backward2.f	tests/test_dropout.py	/^        def f(x):$/;"	f	member:TestDropout.test_backward2	file:
+TestDropout.test_backward3.f	tests/gpu/gpu_test_dropout.py	/^        def f(x):$/;"	f	member:TestDropout.test_backward3	file:
+TestDropout.test_backward3.f	tests/test_dropout.py	/^        def f(x):$/;"	f	member:TestDropout.test_backward3	file:
+TestFixedBatchNorm	tags	/^TestFixedBatchNorm	tests\/gpu\/gpu_test_batchnorm.py	\/^class TestFixedBatchNorm(unittest.TestCa/;"	c
+TestFixedBatchNorm	tags	/^TestFixedBatchNorm	tests\/test_batchnorm.py	\/^class TestFixedBatchNorm(unittest.TestCase):$\/;"/;"	c
+TestFixedBatchNorm	tests/gpu/gpu_test_batchnorm.py	/^class TestFixedBatchNorm(unittest.TestCase):$/;"	c
+TestFixedBatchNorm	tests/test_batchnorm.py	/^class TestFixedBatchNorm(unittest.TestCase):$/;"	c
+TestGetitem	tags	/^TestGetitem	tests\/gpu\/gpu_test_getitem.py	\/^class TestGetitem(unittest.TestCase):$\/;"	c$/;"	c
+TestGetitem	tags	/^TestGetitem	tests\/test_getitem.py	\/^class TestGetitem(unittest.TestCase):$\/;"	c$/;"	c
+TestGetitem	tests/gpu/gpu_test_getitem.py	/^class TestGetitem(unittest.TestCase):$/;"	c
+TestGetitem	tests/test_getitem.py	/^class TestGetitem(unittest.TestCase):$/;"	c
+TestGetitem.test_backward1.f	tests/gpu/gpu_test_getitem.py	/^        f = lambda x: F.get_item(x, slices)$/;"	f	member:TestGetitem.test_backward1	file:
+TestGetitem.test_backward1.f	tests/test_getitem.py	/^        f = lambda x: F.get_item(x, slices)$/;"	f	member:TestGetitem.test_backward1	file:
+TestGetitem.test_backward2.f	tests/gpu/gpu_test_getitem.py	/^        f = lambda x: F.get_item(x, slices)$/;"	f	member:TestGetitem.test_backward2	file:
+TestGetitem.test_backward2.f	tests/test_getitem.py	/^        f = lambda x: F.get_item(x, slices)$/;"	f	member:TestGetitem.test_backward2	file:
+TestIm2col	tags	/^TestIm2col	tests\/gpu\/gpu_test_im2col.py	\/^class TestIm2col(unittest.TestCase):$\/;"	c$/;"	c
+TestIm2col	tags	/^TestIm2col	tests\/test_im2col.py	\/^class TestIm2col(unittest.TestCase):$\/;"	c$/;"	c
+TestIm2col	tests/gpu/gpu_test_im2col.py	/^class TestIm2col(unittest.TestCase):$/;"	c
+TestIm2col	tests/test_im2col.py	/^class TestIm2col(unittest.TestCase):$/;"	c
+TestIm2col.test_backward1.f	tests/gpu/gpu_test_im2col.py	/^        f = lambda x: F.im2col(x, 3, 3, 0, to_matrix=True)$/;"	f	member:TestIm2col.test_backward1	file:
+TestIm2col.test_backward1.f	tests/test_im2col.py	/^        f = lambda x: F.im2col(x, 3, 3, 0, to_matrix=True)$/;"	f	member:TestIm2col.test_backward1	file:
+TestIm2col.test_backward2.f	tests/gpu/gpu_test_im2col.py	/^        f = lambda x: F.im2col(x, 3, 3, 0, to_matrix=False)$/;"	f	member:TestIm2col.test_backward2	file:
+TestIm2col.test_backward2.f	tests/test_im2col.py	/^        f = lambda x: F.im2col(x, 3, 3, 0, to_matrix=False)$/;"	f	member:TestIm2col.test_backward2	file:
+TestLeakyRelu	tags	/^TestLeakyRelu	tests\/gpu\/gpu_test_relu.py	\/^class TestLeakyRelu(unittest.TestCase):$\/;"	c$/;"	c
+TestLeakyRelu	tags	/^TestLeakyRelu	tests\/test_relu.py	\/^class TestLeakyRelu(unittest.TestCase):$\/;"	c$/;"	c
+TestLeakyRelu	tests/gpu/gpu_test_relu.py	/^class TestLeakyRelu(unittest.TestCase):$/;"	c
+TestLeakyRelu	tests/test_relu.py	/^class TestLeakyRelu(unittest.TestCase):$/;"	c
+TestLinear	tags	/^TestLinear	tests\/gpu\/gpu_test_linear.py	\/^class TestLinear(unittest.TestCase):$\/;"	c$/;"	c
+TestLinear	tags	/^TestLinear	tests\/test_linear.py	\/^class TestLinear(unittest.TestCase):$\/;"	c$/;"	c
+TestLinear	tests/gpu/gpu_test_linear.py	/^class TestLinear(unittest.TestCase):$/;"	c
+TestLinear	tests/test_linear.py	/^class TestLinear(unittest.TestCase):$/;"	c
+TestLinear.test_backward1.f	tests/gpu/gpu_test_linear.py	/^        f = lambda x: F.linear(x, W, b)$/;"	f	member:TestLinear.test_backward1	file:
+TestLinear.test_backward1.f	tests/test_linear.py	/^        f = lambda x: F.linear(x, W, b)$/;"	f	member:TestLinear.test_backward1	file:
+TestLinear.test_backward2.f	tests/gpu/gpu_test_linear.py	/^        f = lambda x: F.linear(x, W, b)$/;"	f	member:TestLinear.test_backward2	file:
+TestLinear.test_backward2.f	tests/test_linear.py	/^        f = lambda x: F.linear(x, W, b)$/;"	f	member:TestLinear.test_backward2	file:
+TestLogSoftmax	tags	/^TestLogSoftmax	tests\/gpu\/gpu_test_softmax.py	\/^class TestLogSoftmax(unittest.TestCase):$\/;"	/;"	c
+TestLogSoftmax	tags	/^TestLogSoftmax	tests\/test_softmax.py	\/^class TestLogSoftmax(unittest.TestCase):$\/;"	c$/;"	c
+TestLogSoftmax	tests/gpu/gpu_test_softmax.py	/^class TestLogSoftmax(unittest.TestCase):$/;"	c
+TestLogSoftmax	tests/test_softmax.py	/^class TestLogSoftmax(unittest.TestCase):$/;"	c
+TestLogSoftmax.test_backward1.f	tests/gpu/gpu_test_softmax.py	/^        f = lambda x: F.log_softmax(x)$/;"	f	member:TestLogSoftmax.test_backward1	file:
+TestLogSoftmax.test_backward1.f	tests/test_softmax.py	/^        f = lambda x: F.log_softmax(x)$/;"	f	member:TestLogSoftmax.test_backward1	file:
+TestLogSoftmax.test_backward2.f	tests/gpu/gpu_test_softmax.py	/^        f = lambda x: F.log_softmax(x)$/;"	f	member:TestLogSoftmax.test_backward2	file:
+TestLogSoftmax.test_backward2.f	tests/test_softmax.py	/^        f = lambda x: F.log_softmax(x)$/;"	f	member:TestLogSoftmax.test_backward2	file:
+TestMSE_simple	tags	/^TestMSE_simple	tests\/gpu\/gpu_test_loss.py	\/^class TestMSE_simple(unittest.TestCase):$\/;"	c$/;"	c
+TestMSE_simple	tags	/^TestMSE_simple	tests\/test_loss.py	\/^class TestMSE_simple(unittest.TestCase):$\/;"	c$/;"	c
+TestMSE_simple	tests/gpu/gpu_test_loss.py	/^class TestMSE_simple(unittest.TestCase):$/;"	c
+TestMSE_simple	tests/test_loss.py	/^class TestMSE_simple(unittest.TestCase):$/;"	c
+TestMSE_simple.test_backward1.f	tests/gpu/gpu_test_loss.py	/^        f = lambda x0: F.mean_squared_error(x0, x1)$/;"	f	member:TestMSE_simple.test_backward1	file:
+TestMSE_simple.test_backward1.f	tests/gpu/gpu_test_loss.py	/^        f = lambda x0: F.mean_squared_error_simple(x0, x1)$/;"	f	member:TestMSE_simple.test_backward1	file:
+TestMSE_simple.test_backward1.f	tests/test_loss.py	/^        f = lambda x0: F.mean_squared_error(x0, x1)$/;"	f	member:TestMSE_simple.test_backward1	file:
+TestMSE_simple.test_backward1.f	tests/test_loss.py	/^        f = lambda x0: F.mean_squared_error_simple(x0, x1)$/;"	f	member:TestMSE_simple.test_backward1	file:
+TestMSE_simple.test_backward2.f	tests/gpu/gpu_test_loss.py	/^        f = lambda x0: F.mean_squared_error(x0, x1)$/;"	f	member:TestMSE_simple.test_backward2	file:
+TestMSE_simple.test_backward2.f	tests/gpu/gpu_test_loss.py	/^        f = lambda x0: F.mean_squared_error_simple(x0, x1)$/;"	f	member:TestMSE_simple.test_backward2	file:
+TestMSE_simple.test_backward2.f	tests/test_loss.py	/^        f = lambda x0: F.mean_squared_error(x0, x1)$/;"	f	member:TestMSE_simple.test_backward2	file:
+TestMSE_simple.test_backward2.f	tests/test_loss.py	/^        f = lambda x0: F.mean_squared_error_simple(x0, x1)$/;"	f	member:TestMSE_simple.test_backward2	file:
+TestMatmul	tags	/^TestMatmul	tests\/gpu\/gpu_test_matmul.py	\/^class TestMatmul(unittest.TestCase):$\/;"	c$/;"	c
+TestMatmul	tags	/^TestMatmul	tests\/test_matmul.py	\/^class TestMatmul(unittest.TestCase):$\/;"	c$/;"	c
+TestMatmul	tests/gpu/gpu_test_matmul.py	/^class TestMatmul(unittest.TestCase):$/;"	c
+TestMatmul	tests/test_matmul.py	/^class TestMatmul(unittest.TestCase):$/;"	c
+TestMatmul.test_backward1.f	tests/gpu/gpu_test_matmul.py	/^        f = lambda x: F.matmul(x, Variable(w))$/;"	f	member:TestMatmul.test_backward1	file:
+TestMatmul.test_backward1.f	tests/test_matmul.py	/^        f = lambda x: F.matmul(x, Variable(w))$/;"	f	member:TestMatmul.test_backward1	file:
+TestMatmul.test_backward2.f	tests/gpu/gpu_test_matmul.py	/^        f = lambda w: F.matmul(Variable(x_data), w)$/;"	f	member:TestMatmul.test_backward2	file:
+TestMatmul.test_backward2.f	tests/test_matmul.py	/^        f = lambda w: F.matmul(Variable(x_data), w)$/;"	f	member:TestMatmul.test_backward2	file:
+TestMax	tags	/^TestMax	tests\/gpu\/gpu_test_max.py	\/^class TestMax(unittest.TestCase):$\/;"	c$/;"	c
+TestMax	tags	/^TestMax	tests\/test_max.py	\/^class TestMax(unittest.TestCase):$\/;"	c$/;"	c
+TestMax	tests/gpu/gpu_test_max.py	/^class TestMax(unittest.TestCase):$/;"	c
+TestMax	tests/test_max.py	/^class TestMax(unittest.TestCase):$/;"	c
+TestMax.test_backward1.f	tests/gpu/gpu_test_max.py	/^        f = lambda x: F.max(x)$/;"	f	member:TestMax.test_backward1	file:
+TestMax.test_backward1.f	tests/test_max.py	/^        f = lambda x: F.max(x)$/;"	f	member:TestMax.test_backward1	file:
+TestMax.test_backward2.f	tests/gpu/gpu_test_max.py	/^        f = lambda x: F.max(x, axis=1)$/;"	f	member:TestMax.test_backward2	file:
+TestMax.test_backward2.f	tests/test_max.py	/^        f = lambda x: F.max(x, axis=1)$/;"	f	member:TestMax.test_backward2	file:
+TestMax.test_backward3.f	tests/gpu/gpu_test_max.py	/^        f = lambda x: F.max(x, axis=(1, 2))$/;"	f	member:TestMax.test_backward3	file:
+TestMax.test_backward3.f	tests/test_max.py	/^        f = lambda x: F.max(x, axis=(1, 2))$/;"	f	member:TestMax.test_backward3	file:
+TestMax.test_backward4.f	tests/gpu/gpu_test_max.py	/^        f = lambda x: F.sum(x, axis=None)$/;"	f	member:TestMax.test_backward4	file:
+TestMax.test_backward4.f	tests/test_max.py	/^        f = lambda x: F.sum(x, axis=None)$/;"	f	member:TestMax.test_backward4	file:
+TestMax.test_backward5.f	tests/gpu/gpu_test_max.py	/^        f = lambda x: F.sum(x, axis=None, keepdims=True)$/;"	f	member:TestMax.test_backward5	file:
+TestMax.test_backward5.f	tests/test_max.py	/^        f = lambda x: F.sum(x, axis=None, keepdims=True)$/;"	f	member:TestMax.test_backward5	file:
+TestMul	tags	/^TestMul	tests\/gpu\/gpu_test_basic_math.py	\/^class TestMul(unittest.TestCase):$\/;"	c$/;"	c
+TestMul	tags	/^TestMul	tests\/test_basic_math.py	\/^class TestMul(unittest.TestCase):$\/;"	c$/;"	c
+TestMul	tests/gpu/gpu_test_basic_math.py	/^class TestMul(unittest.TestCase):$/;"	c
+TestMul	tests/test_basic_math.py	/^class TestMul(unittest.TestCase):$/;"	c
+TestMul.test_backward1.f	tests/gpu/gpu_test_basic_math.py	/^        f = lambda x: x * y$/;"	f	member:TestMul.test_backward1	file:
+TestMul.test_backward1.f	tests/test_basic_math.py	/^        f = lambda x: x * y$/;"	f	member:TestMul.test_backward1	file:
+TestMul.test_backward2.f	tests/gpu/gpu_test_basic_math.py	/^        f = lambda x: x * y$/;"	f	member:TestMul.test_backward2	file:
+TestMul.test_backward2.f	tests/test_basic_math.py	/^        f = lambda x: x * y$/;"	f	member:TestMul.test_backward2	file:
+TestMul.test_backward3.f	tests/gpu/gpu_test_basic_math.py	/^        f = lambda y: x * y$/;"	f	member:TestMul.test_backward3	file:
+TestMul.test_backward3.f	tests/test_basic_math.py	/^        f = lambda y: x * y$/;"	f	member:TestMul.test_backward3	file:
+TestPooling	tags	/^TestPooling	tests\/gpu\/gpu_test_pooling.py	\/^class TestPooling(unittest.TestCase):$\/;"	c$/;"	c
+TestPooling	tags	/^TestPooling	tests\/test_pooling.py	\/^class TestPooling(unittest.TestCase):$\/;"	c$/;"	c
+TestPooling	tests/gpu/gpu_test_pooling.py	/^class TestPooling(unittest.TestCase):$/;"	c
+TestPooling	tests/test_pooling.py	/^class TestPooling(unittest.TestCase):$/;"	c
+TestPooling.test_backward1.f	tests/gpu/gpu_test_pooling.py	/^        f = lambda x: F.pooling(x, ksize, stride, pad)$/;"	f	member:TestPooling.test_backward1	file:
+TestPooling.test_backward1.f	tests/test_pooling.py	/^        f = lambda x: F.pooling(x, ksize, stride, pad)$/;"	f	member:TestPooling.test_backward1	file:
+TestPooling_simple	tags	/^TestPooling_simple	tests\/gpu\/gpu_test_pooling.py	\/^class TestPooling_simple(unittest.TestCase/;"	c
+TestPooling_simple	tags	/^TestPooling_simple	tests\/test_pooling.py	\/^class TestPooling_simple(unittest.TestCase):$\/;"	c$/;"	c
+TestPooling_simple	tests/gpu/gpu_test_pooling.py	/^class TestPooling_simple(unittest.TestCase):$/;"	c
+TestPooling_simple	tests/test_pooling.py	/^class TestPooling_simple(unittest.TestCase):$/;"	c
+TestPooling_simple.test_backward1.f	tests/gpu/gpu_test_pooling.py	/^        f = lambda x: F.pooling_simple(x, ksize, stride, pad)$/;"	f	member:TestPooling_simple.test_backward1	file:
+TestPooling_simple.test_backward1.f	tests/test_pooling.py	/^        f = lambda x: F.pooling_simple(x, ksize, stride, pad)$/;"	f	member:TestPooling_simple.test_backward1	file:
+TestRelu	tags	/^TestRelu	tests\/gpu\/gpu_test_relu.py	\/^class TestRelu(unittest.TestCase):$\/;"	c$/;"	c
+TestRelu	tags	/^TestRelu	tests\/test_relu.py	\/^class TestRelu(unittest.TestCase):$\/;"	c$/;"	c
+TestRelu	tests/gpu/gpu_test_relu.py	/^class TestRelu(unittest.TestCase):$/;"	c
+TestRelu	tests/test_relu.py	/^class TestRelu(unittest.TestCase):$/;"	c
+TestResnet152	tags	/^TestResnet152	tests\/test_resnet.py	\/^class TestResnet152(unittest.TestCase):$\/;"	c$/;"	c
+TestResnet152	tests/test_resnet.py	/^class TestResnet152(unittest.TestCase):$/;"	c
+TestSigmoid	tags	/^TestSigmoid	tests\/gpu\/gpu_test_sigmoid.py	\/^class TestSigmoid(unittest.TestCase):$\/;"	c$/;"	c
+TestSigmoid	tags	/^TestSigmoid	tests\/test_sigmoid.py	\/^class TestSigmoid(unittest.TestCase):$\/;"	c$/;"	c
+TestSigmoid	tests/gpu/gpu_test_sigmoid.py	/^class TestSigmoid(unittest.TestCase):$/;"	c
+TestSigmoid	tests/test_sigmoid.py	/^class TestSigmoid(unittest.TestCase):$/;"	c
+TestSoftmax	tags	/^TestSoftmax	tests\/gpu\/gpu_test_softmax.py	\/^class TestSoftmax(unittest.TestCase):$\/;"	c$/;"	c
+TestSoftmax	tags	/^TestSoftmax	tests\/test_softmax.py	\/^class TestSoftmax(unittest.TestCase):$\/;"	c$/;"	c
+TestSoftmax	tests/gpu/gpu_test_softmax.py	/^class TestSoftmax(unittest.TestCase):$/;"	c
+TestSoftmax	tests/test_softmax.py	/^class TestSoftmax(unittest.TestCase):$/;"	c
+TestSoftmax.test_backward1.f	tests/gpu/gpu_test_softmax.py	/^        f = lambda x: F.softmax(x, axis=1)$/;"	f	member:TestSoftmax.test_backward1	file:
+TestSoftmax.test_backward1.f	tests/test_softmax.py	/^        f = lambda x: F.softmax(x, axis=1)$/;"	f	member:TestSoftmax.test_backward1	file:
+TestSoftmax.test_backward2.f	tests/gpu/gpu_test_softmax.py	/^        f = lambda x: F.softmax(x, axis=1)$/;"	f	member:TestSoftmax.test_backward2	file:
+TestSoftmax.test_backward2.f	tests/test_softmax.py	/^        f = lambda x: F.softmax(x, axis=1)$/;"	f	member:TestSoftmax.test_backward2	file:
+TestSoftmax.test_backward3.f	tests/gpu/gpu_test_softmax.py	/^        f = lambda x: F.softmax(x, axis=1)$/;"	f	member:TestSoftmax.test_backward3	file:
+TestSoftmax.test_backward3.f	tests/test_softmax.py	/^        f = lambda x: F.softmax(x, axis=1)$/;"	f	member:TestSoftmax.test_backward3	file:
+TestSoftmaxCrossEntropy	tags	/^TestSoftmaxCrossEntropy	tests\/gpu\/gpu_test_softmax_cross_entropy.py	\/^class TestSoftmaxCrossE/;"	c
+TestSoftmaxCrossEntropy	tags	/^TestSoftmaxCrossEntropy	tests\/test_softmax_cross_entropy.py	\/^class TestSoftmaxCrossEntropy(un/;"	c
+TestSoftmaxCrossEntropy	tests/gpu/gpu_test_softmax_cross_entropy.py	/^class TestSoftmaxCrossEntropy(unittest.TestCase):$/;"	c
+TestSoftmaxCrossEntropy	tests/test_softmax_cross_entropy.py	/^class TestSoftmaxCrossEntropy(unittest.TestCase):$/;"	c
+TestSoftmaxCrossEntropy.test_backward1.f	tests/gpu/gpu_test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy(x, Variable(t))$/;"	f	member:TestSoftmaxCrossEntropy.test_backward1	file:
+TestSoftmaxCrossEntropy.test_backward1.f	tests/test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy(x, Variable(t))$/;"	f	member:TestSoftmaxCrossEntropy.test_backward1	file:
+TestSoftmaxCrossEntropy.test_backward2.f	tests/gpu/gpu_test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy(x, t)$/;"	f	member:TestSoftmaxCrossEntropy.test_backward2	file:
+TestSoftmaxCrossEntropy.test_backward2.f	tests/test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy(x, t)$/;"	f	member:TestSoftmaxCrossEntropy.test_backward2	file:
+TestSoftmaxCrossEntropy.test_backward3.f	tests/gpu/gpu_test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy(x, t)$/;"	f	member:TestSoftmaxCrossEntropy.test_backward3	file:
+TestSoftmaxCrossEntropy.test_backward3.f	tests/test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy(x, t)$/;"	f	member:TestSoftmaxCrossEntropy.test_backward3	file:
+TestSoftmaxCrossEntropy_simple	tags	/^TestSoftmaxCrossEntropy_simple	tests\/gpu\/gpu_test_softmax_cross_entropy.py	\/^class TestSoftma/;"	c
+TestSoftmaxCrossEntropy_simple	tags	/^TestSoftmaxCrossEntropy_simple	tests\/test_softmax_cross_entropy.py	\/^class TestSoftmaxCrossEnt/;"	c
+TestSoftmaxCrossEntropy_simple	tests/gpu/gpu_test_softmax_cross_entropy.py	/^class TestSoftmaxCrossEntropy_simple(unittest.TestCase):$/;"	c
+TestSoftmaxCrossEntropy_simple	tests/test_softmax_cross_entropy.py	/^class TestSoftmaxCrossEntropy_simple(unittest.TestCase):$/;"	c
+TestSoftmaxCrossEntropy_simple.test_backward1.f	tests/gpu/gpu_test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy_simple(x, Variable(t))$/;"	f	member:TestSoftmaxCrossEntropy_simple.test_backward1	file:
+TestSoftmaxCrossEntropy_simple.test_backward1.f	tests/test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy_simple(x, Variable(t))$/;"	f	member:TestSoftmaxCrossEntropy_simple.test_backward1	file:
+TestSoftmaxCrossEntropy_simple.test_backward2.f	tests/gpu/gpu_test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy_simple(x, t)$/;"	f	member:TestSoftmaxCrossEntropy_simple.test_backward2	file:
+TestSoftmaxCrossEntropy_simple.test_backward2.f	tests/test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy_simple(x, t)$/;"	f	member:TestSoftmaxCrossEntropy_simple.test_backward2	file:
+TestSoftmaxCrossEntropy_simple.test_backward3.f	tests/gpu/gpu_test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy_simple(x, t)$/;"	f	member:TestSoftmaxCrossEntropy_simple.test_backward3	file:
+TestSoftmaxCrossEntropy_simple.test_backward3.f	tests/test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy_simple(x, t)$/;"	f	member:TestSoftmaxCrossEntropy_simple.test_backward3	file:
+TestSoftmaxSimple	tags	/^TestSoftmaxSimple	tests\/gpu\/gpu_test_softmax.py	\/^class TestSoftmaxSimple(unittest.TestCase):/;"	c
+TestSoftmaxSimple	tags	/^TestSoftmaxSimple	tests\/test_softmax.py	\/^class TestSoftmaxSimple(unittest.TestCase):$\/;"	c$/;"	c
+TestSoftmaxSimple	tests/gpu/gpu_test_softmax.py	/^class TestSoftmaxSimple(unittest.TestCase):$/;"	c
+TestSoftmaxSimple	tests/test_softmax.py	/^class TestSoftmaxSimple(unittest.TestCase):$/;"	c
+TestSoftmaxSimple.test_backward1.f	tests/gpu/gpu_test_softmax.py	/^        f = lambda x: F.softmax_simple(x, axis=1)$/;"	f	member:TestSoftmaxSimple.test_backward1	file:
+TestSoftmaxSimple.test_backward1.f	tests/test_softmax.py	/^        f = lambda x: F.softmax_simple(x, axis=1)$/;"	f	member:TestSoftmaxSimple.test_backward1	file:
+TestSoftmaxSimple.test_backward2.f	tests/gpu/gpu_test_softmax.py	/^        f = lambda x: F.softmax_simple(x, axis=1)$/;"	f	member:TestSoftmaxSimple.test_backward2	file:
+TestSoftmaxSimple.test_backward2.f	tests/test_softmax.py	/^        f = lambda x: F.softmax_simple(x, axis=1)$/;"	f	member:TestSoftmaxSimple.test_backward2	file:
+TestSoftmaxSimple.test_backward3.f	tests/gpu/gpu_test_softmax.py	/^        f = lambda x: F.softmax_simple(x, axis=1)$/;"	f	member:TestSoftmaxSimple.test_backward3	file:
+TestSoftmaxSimple.test_backward3.f	tests/test_softmax.py	/^        f = lambda x: F.softmax_simple(x, axis=1)$/;"	f	member:TestSoftmaxSimple.test_backward3	file:
+TestSum	tags	/^TestSum	tests\/gpu\/gpu_test_sum.py	\/^class TestSum(unittest.TestCase):$\/;"	c$/;"	c
+TestSum	tags	/^TestSum	tests\/test_sum.py	\/^class TestSum(unittest.TestCase):$\/;"	c$/;"	c
+TestSum	tests/gpu/gpu_test_sum.py	/^class TestSum(unittest.TestCase):$/;"	c
+TestSum	tests/test_sum.py	/^class TestSum(unittest.TestCase):$/;"	c
+TestSum.test_backward1.f	tests/gpu/gpu_test_sum.py	/^        f = lambda x: F.sum(x)$/;"	f	member:TestSum.test_backward1	file:
+TestSum.test_backward1.f	tests/test_sum.py	/^        f = lambda x: F.sum(x)$/;"	f	member:TestSum.test_backward1	file:
+TestSum.test_backward2.f	tests/gpu/gpu_test_sum.py	/^        f = lambda x: F.sum(x, axis=1)$/;"	f	member:TestSum.test_backward2	file:
+TestSum.test_backward2.f	tests/test_sum.py	/^        f = lambda x: F.sum(x, axis=1)$/;"	f	member:TestSum.test_backward2	file:
+TestSum.test_backward3.f	tests/gpu/gpu_test_sum.py	/^        f = lambda x: F.sum(x, axis=2)$/;"	f	member:TestSum.test_backward3	file:
+TestSum.test_backward3.f	tests/test_sum.py	/^        f = lambda x: F.sum(x, axis=2)$/;"	f	member:TestSum.test_backward3	file:
+TestSum.test_backward4.f	tests/gpu/gpu_test_sum.py	/^        f = lambda x: F.sum(x, axis=None)$/;"	f	member:TestSum.test_backward4	file:
+TestSum.test_backward4.f	tests/test_sum.py	/^        f = lambda x: F.sum(x, axis=None)$/;"	f	member:TestSum.test_backward4	file:
+TestSumTo	tags	/^TestSumTo	tests\/gpu\/gpu_test_sum.py	\/^class TestSumTo(unittest.TestCase):$\/;"	c$/;"	c
+TestSumTo	tags	/^TestSumTo	tests\/test_sum.py	\/^class TestSumTo(unittest.TestCase):$\/;"	c$/;"	c
+TestSumTo	tests/gpu/gpu_test_sum.py	/^class TestSumTo(unittest.TestCase):$/;"	c
+TestSumTo	tests/test_sum.py	/^class TestSumTo(unittest.TestCase):$/;"	c
+TestSumTo.test_backward1.f	tests/gpu/gpu_test_sum.py	/^        f = lambda x: F.sum_to(x, (1,))$/;"	f	member:TestSumTo.test_backward1	file:
+TestSumTo.test_backward1.f	tests/test_sum.py	/^        f = lambda x: F.sum_to(x, (1,))$/;"	f	member:TestSumTo.test_backward1	file:
+TestSumTo.test_backward2.f	tests/gpu/gpu_test_sum.py	/^        f = lambda x: F.sum_to(x, (10,))$/;"	f	member:TestSumTo.test_backward2	file:
+TestSumTo.test_backward2.f	tests/test_sum.py	/^        f = lambda x: F.sum_to(x, (10,))$/;"	f	member:TestSumTo.test_backward2	file:
+TestSumTo.test_backward3.f	tests/gpu/gpu_test_sum.py	/^        f = lambda x: F.sum_to(x, (10,))$/;"	f	member:TestSumTo.test_backward3	file:
+TestSumTo.test_backward3.f	tests/test_sum.py	/^        f = lambda x: F.sum_to(x, (10,))$/;"	f	member:TestSumTo.test_backward3	file:
+TestSumTo.test_backward4.f	tests/gpu/gpu_test_sum.py	/^        f = lambda x: F.sum_to(x, (10,)) + 1$/;"	f	member:TestSumTo.test_backward4	file:
+TestSumTo.test_backward4.f	tests/test_sum.py	/^        f = lambda x: F.sum_to(x, (10,)) + 1$/;"	f	member:TestSumTo.test_backward4	file:
+TestTranspose	tags	/^TestTranspose	tests\/gpu\/gpu_test_transpose.py	\/^class TestTranspose(unittest.TestCase):$\/;"	/;"	c
+TestTranspose	tags	/^TestTranspose	tests\/test_transpose.py	\/^class TestTranspose(unittest.TestCase):$\/;"	c$/;"	c
+TestTranspose	tests/gpu/gpu_test_transpose.py	/^class TestTranspose(unittest.TestCase):$/;"	c
+TestTranspose	tests/test_transpose.py	/^class TestTranspose(unittest.TestCase):$/;"	c
+TestVGG16	tags	/^TestVGG16	tests\/gpu\/gpu_test_vgg16.py	\/^class TestVGG16(unittest.TestCase):$\/;"	c$/;"	c
+TestVGG16	tags	/^TestVGG16	tests\/test_vgg16.py	\/^class TestVGG16(unittest.TestCase):$\/;"	c$/;"	c
+TestVGG16	tests/gpu/gpu_test_vgg16.py	/^class TestVGG16(unittest.TestCase):$/;"	c
+TestVGG16	tests/test_vgg16.py	/^class TestVGG16(unittest.TestCase):$/;"	c
+TestWeightDecay	tags	/^TestWeightDecay	tests\/test_weight_decay.py	\/^class TestWeightDecay(unittest.TestCase):$\/;"	c$/;"	c
+TestWeightDecay	tests/test_weight_decay.py	/^class TestWeightDecay(unittest.TestCase):$/;"	c
+ToArray	dezero/transforms.py	/^class ToArray:$/;"	c
+ToFloat	dezero/transforms.py	/^ToFloat = AsType$/;"	v
+ToInt	dezero/transforms.py	/^class ToInt(AsType):$/;"	c
+ToPIL	dezero/transforms.py	/^class ToPIL:$/;"	c
+Transpose	dezero/functions.py	/^class Transpose(Function):$/;"	c
+TwoLayerNet	examples/spiral.py	/^class TwoLayerNet(Model):$/;"	c
+TwoLayerNet	steps/step45.py	/^class TwoLayerNet(Model):$/;"	c
+TwoLayerNet	tags	/^TwoLayerNet	examples\/spiral.py	\/^class TwoLayerNet(Model):$\/;"	c$/;"	c
+TwoLayerNet	tags	/^TwoLayerNet	steps\/step45.py	\/^class TwoLayerNet(Model):$\/;"	c$/;"	c
+VAE	examples/vae.py	/^class VAE(Model):$/;"	c
+VGG16	dezero/models.py	/^class VGG16(Model):$/;"	c
+VGG16	examples/style_transfer.py	/^class VGG16(VGG16):$/;"	c
+VGG16.WEIGHTS_PATH	dezero/models.py	/^    WEIGHTS_PATH = 'https:\/\/github.com\/koki0702\/dezero-models\/releases\/download\/v0.1\/vgg/;"	v	class:VGG16
+Variable	dezero/core.py	/^class Variable:$/;"	c
+Variable	dezero/core_simple.py	/^class Variable:$/;"	c
+Variable	steps/step01.py	/^class Variable:$/;"	c
+Variable	steps/step02.py	/^class Variable:$/;"	c
+Variable	steps/step03.py	/^class Variable:$/;"	c
+Variable	steps/step04.py	/^class Variable:$/;"	c
+Variable	steps/step06.py	/^class Variable:$/;"	c
+Variable	steps/step07.py	/^class Variable:$/;"	c
+Variable	steps/step08.py	/^class Variable:$/;"	c
+Variable	steps/step09.py	/^class Variable:$/;"	c
+Variable	steps/step10.py	/^class Variable:$/;"	c
+Variable	steps/step11.py	/^class Variable:$/;"	c
+Variable	steps/step12.py	/^class Variable:$/;"	c
+Variable	steps/step13.py	/^class Variable:$/;"	c
+Variable	steps/step14.py	/^class Variable:$/;"	c
+Variable	steps/step16.py	/^class Variable:$/;"	c
+Variable	steps/step17.py	/^class Variable:$/;"	c
+Variable	steps/step18.py	/^class Variable:$/;"	c
+Variable	steps/step19.py	/^class Variable:$/;"	c
+Variable	steps/step20.py	/^class Variable:$/;"	c
+Variable	steps/step21.py	/^class Variable:$/;"	c
+Variable	steps/step22.py	/^class Variable:$/;"	c
+Variable	tags	/^Variable	steps\/step01.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step02.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step03.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step04.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step06.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step07.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step08.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step09.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step10.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step11.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step12.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step13.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step14.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step16.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step17.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step18.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step19.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step20.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step21.py	\/^class Variable:$\/;"	c$/;"	c
+Variable	tags	/^Variable	steps\/step22.py	\/^class Variable:$\/;"	c$/;"	c
+Variable.__array_priority__	dezero/core.py	/^    __array_priority__ = 200$/;"	v	class:Variable	file:
+Variable.__array_priority__	dezero/core_simple.py	/^    __array_priority__ = 200$/;"	v	class:Variable	file:
+Variable.__array_priority__	steps/step21.py	/^    __array_priority__ = 200$/;"	v	class:Variable	file:
+Variable.__array_priority__	steps/step22.py	/^    __array_priority__ = 200$/;"	v	class:Variable	file:
+Variable.backward.add_func	dezero/core.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+Variable.backward.add_func	dezero/core_simple.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+Variable.backward.add_func	steps/step16.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+Variable.backward.add_func	steps/step17.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+Variable.backward.add_func	steps/step18.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+Variable.backward.add_func	steps/step19.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+Variable.backward.add_func	steps/step20.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+Variable.backward.add_func	steps/step21.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+Variable.backward.add_func	steps/step22.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+W	steps/step42.py	/^W = Variable(np.zeros((1, 1)))$/;"	v
+W	steps/step55.py	/^H, W = 4, 4  # Input size$/;"	v
+W	steps/step57.py	/^N, C, H, W = 1, 5, 15, 15$/;"	v
+W	steps/step57.py	/^W = np.random.randn(OC, C, KH, KW)$/;"	v
+W1	steps/step43.py	/^W1 = Variable(0.01 * np.random.randn(I, H))$/;"	v
+W2	steps/step43.py	/^W2 = Variable(0.01 * np.random.randn(H, O))$/;"	v
+WEIGHTS_PATH	dezero/models.py	/^    WEIGHTS_PATH = 'https:\/\/github.com\/koki0702\/dezero-models\/releases\/download\/v0.1\/res/;"	v	class:ResNet
+WEIGHTS_PATH	dezero/models.py	/^    WEIGHTS_PATH = 'https:\/\/github.com\/koki0702\/dezero-models\/releases\/download\/v0.1\/vgg/;"	v	class:VGG16
+WeightDecay	dezero/optimizers.py	/^class WeightDecay:$/;"	c
+X	examples/spiral.py	/^X = np.c_[xx.ravel(), yy.ravel()]$/;"	v
+X	steps/step48.py	/^X = np.c_[xx.ravel(), yy.ravel()]$/;"	v
+Z	examples/spiral.py	/^Z = predict_cls.reshape(xx.shape)$/;"	v
+Z	steps/step48.py	/^Z = predict_cls.reshape(xx.shape)$/;"	v
+__array_priority__	dezero/core.py	/^    __array_priority__ = 200$/;"	v	class:Variable	file:
+__array_priority__	dezero/core_simple.py	/^    __array_priority__ = 200$/;"	v	class:Variable	file:
+__array_priority__	steps/step21.py	/^    __array_priority__ = 200$/;"	v	class:Variable	file:
+__array_priority__	steps/step22.py	/^    __array_priority__ = 200$/;"	v	class:Variable	file:
+__version__	dezero/__init__.py	/^__version__ = '0.0.13'/;"	v
+_col2im_gpu	dezero/functions_conv.py	/^def _col2im_gpu(col, sy, sx, ph, pw, h, w):$/;"	f
+_dot_func	dezero/utils.py	/^def _dot_func(f):$/;"	f
+_dot_var	dezero/utils.py	/^def _dot_var(v, verbose=False):$/;"	f
+_global_average_pooling_2d	dezero/models.py	/^def _global_average_pooling_2d(x):$/;"	f
+_im2col_gpu	dezero/functions_conv.py	/^def _im2col_gpu(img, kernel_size, stride, pad):$/;"	f
+a	steps/step03.py	/^a = A(x)$/;"	v
+a	steps/step06.py	/^a = A(x)$/;"	v
+a	steps/step07.py	/^a = A(x)$/;"	v
+a	steps/step08.py	/^a = A(x)$/;"	v
+a	steps/step16.py	/^a = square(x)$/;"	v
+a	steps/step20.py	/^a = Variable(np.array(3.0))$/;"	v
+acc	examples/mnist.py	/^            acc = F.accuracy(y, t)$/;"	v
+acc	examples/mnist.py	/^        acc = F.accuracy(y, t)$/;"	v
+acc	steps/step50.py	/^            acc = F.accuracy(y, t)$/;"	v
+acc	steps/step50.py	/^        acc = F.accuracy(y, t)$/;"	v
+acc	steps/step51.py	/^            acc = F.accuracy(y, t)$/;"	v
+acc	steps/step51.py	/^        acc = F.accuracy(y, t)$/;"	v
+accuracy	dezero/functions.py	/^def accuracy(y, t):$/;"	f
+add	dezero/core.py	/^def add(x0, x1):$/;"	f
+add	dezero/core_simple.py	/^def add(x0, x1):$/;"	f
+add	steps/step12.py	/^def add(x0, x1):$/;"	f
+add	steps/step13.py	/^def add(x0, x1):$/;"	f
+add	steps/step14.py	/^def add(x0, x1):$/;"	f
+add	steps/step16.py	/^def add(x0, x1):$/;"	f
+add	steps/step18.py	/^def add(x0, x1):$/;"	f
+add	steps/step19.py	/^def add(x0, x1):$/;"	f
+add	steps/step20.py	/^def add(x0, x1):$/;"	f
+add	steps/step21.py	/^def add(x0, x1):$/;"	f
+add	steps/step22.py	/^def add(x0, x1):$/;"	f
+add	tags	/^add	steps\/step12.py	\/^def add(x0, x1):$\/;"	f$/;"	f
+add	tags	/^add	steps\/step13.py	\/^def add(x0, x1):$\/;"	f$/;"	f
+add	tags	/^add	steps\/step14.py	\/^def add(x0, x1):$\/;"	f$/;"	f
+add	tags	/^add	steps\/step16.py	\/^def add(x0, x1):$\/;"	f$/;"	f
+add	tags	/^add	steps\/step18.py	\/^def add(x0, x1):$\/;"	f$/;"	f
+add	tags	/^add	steps\/step19.py	\/^def add(x0, x1):$\/;"	f$/;"	f
+add	tags	/^add	steps\/step20.py	\/^def add(x0, x1):$\/;"	f$/;"	f
+add	tags	/^add	steps\/step21.py	\/^def add(x0, x1):$\/;"	f$/;"	f
+add	tags	/^add	steps\/step22.py	\/^def add(x0, x1):$\/;"	f$/;"	f
+add_func	dezero/core.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+add_func	dezero/core_simple.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+add_func	dezero/utils.py	/^    def add_func(f):$/;"	f	function:get_dot_graph	file:
+add_func	steps/step16.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+add_func	steps/step17.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+add_func	steps/step18.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+add_func	steps/step19.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+add_func	steps/step20.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+add_func	steps/step21.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+add_func	steps/step22.py	/^        def add_func(f):$/;"	f	member:Variable.backward	file:
+add_func	tags	/^Variable.backward.add_func	steps\/step16.py	\/^        def add_func(f):$\/;"	f	member:Variable.b/;"	f
+add_func	tags	/^Variable.backward.add_func	steps\/step17.py	\/^        def add_func(f):$\/;"	f	member:Variable.b/;"	f
+add_func	tags	/^Variable.backward.add_func	steps\/step18.py	\/^        def add_func(f):$\/;"	f	member:Variable.b/;"	f
+add_func	tags	/^Variable.backward.add_func	steps\/step19.py	\/^        def add_func(f):$\/;"	f	member:Variable.b/;"	f
+add_func	tags	/^Variable.backward.add_func	steps\/step20.py	\/^        def add_func(f):$\/;"	f	member:Variable.b/;"	f
+add_func	tags	/^Variable.backward.add_func	steps\/step21.py	\/^        def add_func(f):$\/;"	f	member:Variable.b/;"	f
+add_func	tags	/^Variable.backward.add_func	steps\/step22.py	\/^        def add_func(f):$\/;"	f	member:Variable.b/;"	f
+add_func	tags	/^add_func	steps\/step16.py	\/^        def add_func(f):$\/;"	f	member:Variable.backward	file:$/;"	f
+add_func	tags	/^add_func	steps\/step17.py	\/^        def add_func(f):$\/;"	f	member:Variable.backward	file:$/;"	f
+add_func	tags	/^add_func	steps\/step18.py	\/^        def add_func(f):$\/;"	f	member:Variable.backward	file:$/;"	f
+add_func	tags	/^add_func	steps\/step19.py	\/^        def add_func(f):$\/;"	f	member:Variable.backward	file:$/;"	f
+add_func	tags	/^add_func	steps\/step20.py	\/^        def add_func(f):$\/;"	f	member:Variable.backward	file:$/;"	f
+add_func	tags	/^add_func	steps\/step21.py	\/^        def add_func(f):$\/;"	f	member:Variable.backward	file:$/;"	f
+add_func	tags	/^add_func	steps\/step22.py	\/^        def add_func(f):$\/;"	f	member:Variable.backward	file:$/;"	f
+alt	README.md	/^		alt="Build Status"$/;"	v
+alt	README.md	/^		alt="MIT License"$/;"	v
+alt	README.md	/^		alt="pypi"$/;"	v
+array_allclose	dezero/utils.py	/^def array_allclose(a, b, rtol=1e-4, atol=1e-5):$/;"	f
+array_equal	dezero/utils.py	/^def array_equal(a, b):$/;"	f
+array_types	dezero/core.py	/^    array_types = (np.ndarray)$/;"	v
+array_types	dezero/core.py	/^    array_types = (np.ndarray, cupy.ndarray)$/;"	v
+as_array	dezero/core.py	/^def as_array(x, array_module=np):$/;"	f
+as_array	dezero/core_simple.py	/^def as_array(x):$/;"	f
+as_array	steps/step09.py	/^def as_array(x):$/;"	f
+as_array	steps/step10.py	/^def as_array(x):$/;"	f
+as_array	steps/step11.py	/^def as_array(x):$/;"	f
+as_array	steps/step12.py	/^def as_array(x):$/;"	f
+as_array	steps/step13.py	/^def as_array(x):$/;"	f
+as_array	steps/step14.py	/^def as_array(x):$/;"	f
+as_array	steps/step16.py	/^def as_array(x):$/;"	f
+as_array	steps/step17.py	/^def as_array(x):$/;"	f
+as_array	steps/step18.py	/^def as_array(x):$/;"	f
+as_array	steps/step19.py	/^def as_array(x):$/;"	f
+as_array	steps/step20.py	/^def as_array(x):$/;"	f
+as_array	steps/step21.py	/^def as_array(x):$/;"	f
+as_array	steps/step22.py	/^def as_array(x):$/;"	f
+as_array	tags	/^as_array	steps\/step09.py	\/^def as_array(x):$\/;"	f$/;"	f
+as_array	tags	/^as_array	steps\/step10.py	\/^def as_array(x):$\/;"	f$/;"	f
+as_array	tags	/^as_array	steps\/step11.py	\/^def as_array(x):$\/;"	f$/;"	f
+as_array	tags	/^as_array	steps\/step12.py	\/^def as_array(x):$\/;"	f$/;"	f
+as_array	tags	/^as_array	steps\/step13.py	\/^def as_array(x):$\/;"	f$/;"	f
+as_array	tags	/^as_array	steps\/step14.py	\/^def as_array(x):$\/;"	f$/;"	f
+as_array	tags	/^as_array	steps\/step16.py	\/^def as_array(x):$\/;"	f$/;"	f
+as_array	tags	/^as_array	steps\/step17.py	\/^def as_array(x):$\/;"	f$/;"	f
+as_array	tags	/^as_array	steps\/step18.py	\/^def as_array(x):$\/;"	f$/;"	f
+as_array	tags	/^as_array	steps\/step19.py	\/^def as_array(x):$\/;"	f$/;"	f
+as_array	tags	/^as_array	steps\/step20.py	\/^def as_array(x):$\/;"	f$/;"	f
+as_array	tags	/^as_array	steps\/step21.py	\/^def as_array(x):$\/;"	f$/;"	f
+as_array	tags	/^as_array	steps\/step22.py	\/^def as_array(x):$\/;"	f$/;"	f
+as_cupy	dezero/cuda.py	/^def as_cupy(x):$/;"	f
+as_numpy	dezero/cuda.py	/^def as_numpy(x):$/;"	f
+as_variable	dezero/core.py	/^def as_variable(obj):$/;"	f
+as_variable	dezero/core_simple.py	/^def as_variable(obj):$/;"	f
+as_variable	steps/step21.py	/^def as_variable(obj):$/;"	f
+as_variable	steps/step22.py	/^def as_variable(obj):$/;"	f
+as_variable	tags	/^as_variable	steps\/step21.py	\/^def as_variable(obj):$\/;"	f$/;"	f
+as_variable	tags	/^as_variable	steps\/step22.py	\/^def as_variable(obj):$\/;"	f$/;"	f
+average	dezero/functions.py	/^def average(x, axis=None, keepdims=False):$/;"	f
+average_pooling	dezero/functions_conv.py	/^def average_pooling(x, kernel_size, stride=1, pad=0):$/;"	f
+avg_loss	examples/vae.py	/^    avg_loss = 0$/;"	v
+avg_loss	steps/step48.py	/^    avg_loss = sum_loss \/ data_size$/;"	v
+avg_loss	steps/step49.py	/^    avg_loss = sum_loss \/ data_size$/;"	v
+avg_loss	steps/step59.py	/^    avg_loss = float(loss.data) \/ count$/;"	v
+avg_loss	steps/step60.py	/^    avg_loss = float(loss.data) \/ count$/;"	v
+avg_loss_d	examples/gan.py	/^    avg_loss_d = 0$/;"	v
+avg_loss_g	examples/gan.py	/^    avg_loss_g = 0$/;"	v
+b	steps/step03.py	/^b = B(a)$/;"	v
+b	steps/step06.py	/^b = B(a)$/;"	v
+b	steps/step07.py	/^b = B(a)$/;"	v
+b	steps/step08.py	/^b = B(a)$/;"	v
+b	steps/step20.py	/^b = Variable(np.array(2.0))$/;"	v
+b	steps/step42.py	/^b = Variable(np.zeros(1))$/;"	v
+b1	steps/step43.py	/^b1 = Variable(np.zeros(H))$/;"	v
+b2	steps/step43.py	/^b2 = Variable(np.zeros(O))$/;"	v
+batch	steps/step49.py	/^        batch = [train_set[i] for i in batch_index]$/;"	v
+batch_index	steps/step48.py	/^        batch_index = index[i * batch_size:(i + 1) * batch_size]$/;"	v
+batch_index	steps/step49.py	/^        batch_index = index[i * batch_size:(i + 1) * batch_size]$/;"	v
+batch_nrom	dezero/functions.py	/^def batch_nrom(x, gamma, beta, mean, var, decay=0.9, eps=2e-5):$/;"	f
+batch_size	examples/gan.py	/^batch_size = 128$/;"	v
+batch_size	examples/mnist.py	/^batch_size = 100$/;"	v
+batch_size	examples/spiral.py	/^batch_size = 30$/;"	v
+batch_size	examples/vae.py	/^batch_size = 16$/;"	v
+batch_size	steps/step48.py	/^batch_size = 30$/;"	v
+batch_size	steps/step49.py	/^batch_size = 30$/;"	v
+batch_size	steps/step50.py	/^batch_size = 30$/;"	v
+batch_size	steps/step51.py	/^batch_size = 100$/;"	v
+batch_size	steps/step52.py	/^batch_size = 100$/;"	v
+batch_size	steps/step53.py	/^batch_size = 100$/;"	v
+batch_size	steps/step60.py	/^batch_size = 30$/;"	v
+batch_t	steps/step48.py	/^        batch_t = t[batch_index]$/;"	v
+batch_t	steps/step49.py	/^        batch_t = np.array([example[1] for example in batch])$/;"	v
+batch_x	steps/step48.py	/^        batch_x = x[batch_index]$/;"	v
+batch_x	steps/step49.py	/^        batch_x = np.array([example[0] for example in batch])$/;"	v
+binary_cross_entropy	dezero/functions.py	/^def binary_cross_entropy(p, t):$/;"	f
+bptt_length	steps/step59.py	/^bptt_length = 30$/;"	v
+bptt_length	steps/step60.py	/^bptt_length = 30$/;"	v
+broadcast_to	dezero/functions.py	/^def broadcast_to(x, shape):$/;"	f
+c	examples/spiral.py	/^    c = t[i]$/;"	v
+c	steps/step20.py	/^c = Variable(np.array(1.0))$/;"	v
+c	steps/step37.py	/^c = Variable(np.array([[10, 20, 30], [40, 50, 60]]))$/;"	v
+c	steps/step48.py	/^    c = t[i]$/;"	v
+cache_dir	dezero/utils.py	/^cache_dir = os.path.join(os.path.expanduser('~'), '.dezero')$/;"	v
+clip	dezero/functions.py	/^def clip(x, x_min, x_max):$/;"	f
+cnt	examples/gan.py	/^    cnt = 0$/;"	v
+cnt	examples/vae.py	/^    cnt = 0$/;"	v
+col1	steps/step57.py	/^col1 = F.im2col(x1, kernel_size=5, stride=1, pad=0, to_matrix=True)$/;"	v
+col2	steps/step57.py	/^col2 = F.im2col(x2, kernel_size, stride, pad, to_matrix=True)$/;"	v
+col2im	dezero/functions_conv.py	/^def col2im(x, input_shape, kernel_size, stride=1, pad=0, to_matrix=True):$/;"	f
+col2im_array	dezero/functions_conv.py	/^def col2im_array(col, img_shape, kernel_size, stride, pad, to_matrix=True):$/;"	f
+colors	examples/spiral.py	/^colors = ['orange', 'blue', 'green']$/;"	v
+colors	steps/step48.py	/^colors = ['orange', 'blue', 'green']$/;"	v
+content_features	examples/style_transfer.py	/^    content_features = model.extract(content_img)$/;"	v
+content_img	examples/style_transfer.py	/^content_img = Image.open(content_path)$/;"	v
+content_img	examples/style_transfer.py	/^content_img = VGG16.preprocess(content_img, size=model_input_size)[np.newaxis]  # preprocess for/;"	v
+content_img	examples/style_transfer.py	/^content_img, style_img = Variable(content_img), Variable(style_img)$/;"	v
+content_layers	examples/style_transfer.py	/^content_layers = ['conv5_2']$/;"	v
+content_loss	examples/style_transfer.py	/^def content_loss(base, comb):$/;"	f
+content_path	examples/style_transfer.py	/^content_path = dezero.utils.get_file(content_url)$/;"	v
+content_size	examples/style_transfer.py	/^content_size = content_img.size$/;"	v
+content_url	examples/style_transfer.py	/^content_url = 'https:\/\/github.com\/oreilly-japan\/deep-learning-from-scratch-3\/raw\/images\/z/;"	v
+content_weight	examples/style_transfer.py	/^content_weight = 1e-4$/;"	v
+conv2d	dezero/functions_conv.py	/^def conv2d(x, W, b=None, stride=1, pad=0):$/;"	f
+conv2d_simple	dezero/functions_conv.py	/^def conv2d_simple(x, W, b=None, stride=1, pad=0):$/;"	f
+cos	dezero/functions.py	/^def cos(x):$/;"	f
+count	steps/step59.py	/^    loss, count = 0, 0$/;"	v
+count	steps/step60.py	/^    loss, count = 0, 0$/;"	v
+cupy	dezero/cuda.py	/^    cupy = cp$/;"	v
+data	steps/step01.py	/^data = np.array(1.0)$/;"	v
+data_size	steps/step48.py	/^data_size = len(x)$/;"	v
+data_size	steps/step49.py	/^data_size = len(train_set)$/;"	v
+dataloader	steps/step60.py	/^dataloader = SeqDataLoader(train_set, batch_size=batch_size)$/;"	v
+deconv2d	dezero/functions_conv.py	/^def deconv2d(x, W, b=None, stride=1, pad=0, outsize=None):$/;"	f
+deprocess_image	examples/style_transfer.py	/^def deprocess_image(x, size=None):$/;"	f
+dis	examples/gan.py	/^dis = Sequential($/;"	v
+div	dezero/core.py	/^def div(x0, x1):$/;"	f
+div	dezero/core_simple.py	/^def div(x0, x1):$/;"	f
+div	steps/step22.py	/^def div(x0, x1):$/;"	f
+div	tags	/^div	steps\/step22.py	\/^def div(x0, x1):$\/;"	f$/;"	f
+dropout	dezero/functions.py	/^def dropout(x, dropout_ratio=0.5):$/;"	f
+dy	steps/step04.py	/^dy = numerical_diff(f, x)$/;"	v
+elapsed_time	steps/step52.py	/^    elapsed_time = time.time() - start$/;"	v
+embed_id	dezero/functions.py	/^def embed_id(x, W):$/;"	f
+enable_backprop	dezero/core.py	/^    enable_backprop = True$/;"	v	class:Config
+enable_backprop	dezero/core_simple.py	/^    enable_backprop = True$/;"	v	class:Config
+enable_backprop	steps/step18.py	/^    enable_backprop = True$/;"	v	class:Config
+enable_backprop	steps/step19.py	/^    enable_backprop = True$/;"	v	class:Config
+enable_backprop	steps/step20.py	/^    enable_backprop = True$/;"	v	class:Config
+enable_backprop	steps/step21.py	/^    enable_backprop = True$/;"	v	class:Config
+enable_backprop	steps/step22.py	/^    enable_backprop = True$/;"	v	class:Config
+epoch_detail	examples/gan.py	/^            epoch_detail = epoch + cnt \/ train_loader.max_iter$/;"	v
+epoch_detail	examples/vae.py	/^            epoch_detail = epoch + cnt \/ train_loader.max_iter$/;"	v
+exp	dezero/functions.py	/^def exp(x):$/;"	f
+exp	steps/step09.py	/^def exp(x):$/;"	f
+exp	tags	/^exp	steps\/step09.py	\/^def exp(x):$\/;"	f$/;"	f
+expand_dims	dezero/functions.py	/^def expand_dims(x, axis):$/;"	f
+f	steps/step02.py	/^f = Square()$/;"	v
+f	steps/step04.py	/^def f(x):$/;"	f
+f	steps/step04.py	/^f = Square()$/;"	v
+f	steps/step11.py	/^f = Add()$/;"	v
+f	steps/step29.py	/^def f(x):$/;"	f
+f	steps/step33.py	/^def f(x):$/;"	f
+f	tags	/^TestDropout.test_backward1.f	tests\/gpu\/gpu_test_dropout.py	\/^        def f(x):$\/;"	f	member:/;"	f
+f	tags	/^TestDropout.test_backward1.f	tests\/test_dropout.py	\/^        def f(x):$\/;"	f	member:TestDropo/;"	f
+f	tags	/^TestDropout.test_backward2.f	tests\/gpu\/gpu_test_dropout.py	\/^        def f(x):$\/;"	f	member:/;"	f
+f	tags	/^TestDropout.test_backward2.f	tests\/test_dropout.py	\/^        def f(x):$\/;"	f	member:TestDropo/;"	f
+f	tags	/^TestDropout.test_backward3.f	tests\/gpu\/gpu_test_dropout.py	\/^        def f(x):$\/;"	f	member:/;"	f
+f	tags	/^TestDropout.test_backward3.f	tests\/test_dropout.py	\/^        def f(x):$\/;"	f	member:TestDropo/;"	f
+f	tags	/^f	steps\/step04.py	\/^def f(x):$\/;"	f$/;"	f
+f	tags	/^f	steps\/step29.py	\/^def f(x):$\/;"	f$/;"	f
+f	tags	/^f	steps\/step33.py	\/^def f(x):$\/;"	f$/;"	f
+f	tags	/^f	tests\/gpu\/gpu_test_dropout.py	\/^        def f(x):$\/;"	f	member:TestDropout.test_backward1	/;"	f
+f	tags	/^f	tests\/gpu\/gpu_test_dropout.py	\/^        def f(x):$\/;"	f	member:TestDropout.test_backward2	/;"	f
+f	tags	/^f	tests\/gpu\/gpu_test_dropout.py	\/^        def f(x):$\/;"	f	member:TestDropout.test_backward3	/;"	f
+f	tags	/^f	tests\/test_dropout.py	\/^        def f(x):$\/;"	f	member:TestDropout.test_backward1	file:$/;"	f
+f	tags	/^f	tests\/test_dropout.py	\/^        def f(x):$\/;"	f	member:TestDropout.test_backward2	file:$/;"	f
+f	tags	/^f	tests\/test_dropout.py	\/^        def f(x):$\/;"	f	member:TestDropout.test_backward3	file:$/;"	f
+f	tests/gpu/gpu_test_basic_math.py	/^        f = lambda x: x * y$/;"	f	member:TestMul.test_backward1	file:
+f	tests/gpu/gpu_test_basic_math.py	/^        f = lambda x: x * y$/;"	f	member:TestMul.test_backward2	file:
+f	tests/gpu/gpu_test_basic_math.py	/^        f = lambda x: x + y$/;"	f	member:TestAdd.test_backward1	file:
+f	tests/gpu/gpu_test_basic_math.py	/^        f = lambda x: x + y$/;"	f	member:TestAdd.test_backward2	file:
+f	tests/gpu/gpu_test_basic_math.py	/^        f = lambda x: x \/ y$/;"	f	member:TestDiv.test_backward1	file:
+f	tests/gpu/gpu_test_basic_math.py	/^        f = lambda x: x \/ y$/;"	f	member:TestDiv.test_backward2	file:
+f	tests/gpu/gpu_test_basic_math.py	/^        f = lambda x: x \/ y$/;"	f	member:TestDiv.test_backward3	file:
+f	tests/gpu/gpu_test_basic_math.py	/^        f = lambda y: x * y$/;"	f	member:TestMul.test_backward3	file:
+f	tests/gpu/gpu_test_batchnorm.py	/^        f = lambda beta: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward3	file:
+f	tests/gpu/gpu_test_batchnorm.py	/^        f = lambda beta: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward6	file:
+f	tests/gpu/gpu_test_batchnorm.py	/^        f = lambda gamma: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward2	file:
+f	tests/gpu/gpu_test_batchnorm.py	/^        f = lambda gamma: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward5	file:
+f	tests/gpu/gpu_test_batchnorm.py	/^        f = lambda x: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward1	file:
+f	tests/gpu/gpu_test_batchnorm.py	/^        f = lambda x: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward4	file:
+f	tests/gpu/gpu_test_conv2d.py	/^        f = lambda W: F.conv2d(x, W, b, s, p)$/;"	f	member:TestConv2d.test_backward3	file:
+f	tests/gpu/gpu_test_conv2d.py	/^        f = lambda W: F.conv2d_simple(x, W, b, s, p)$/;"	f	member:TestConv2d_simple.test_backward3	file:
+f	tests/gpu/gpu_test_conv2d.py	/^        f = lambda b: F.conv2d(x, W, b, s, p)$/;"	f	member:TestConv2d.test_backward2	file:
+f	tests/gpu/gpu_test_conv2d.py	/^        f = lambda b: F.conv2d_simple(x, W, b, s, p)$/;"	f	member:TestConv2d_simple.test_backward2	file:
+f	tests/gpu/gpu_test_conv2d.py	/^        f = lambda x: F.conv2d(x, W, b, s, p)$/;"	f	member:TestConv2d.test_backward1	file:
+f	tests/gpu/gpu_test_conv2d.py	/^        f = lambda x: F.conv2d_simple(x, W, b, s, p)$/;"	f	member:TestConv2d_simple.test_backward1	file:
+f	tests/gpu/gpu_test_deconv2d.py	/^        f = lambda W: F.deconv2d(x, W, b, stride=(s_y, s_x), pad=(h_p, w_p))$/;"	f	member:TestDeconv2d.test_backward2	file:
+f	tests/gpu/gpu_test_deconv2d.py	/^        f = lambda b: F.deconv2d(x, W, b, stride=(s_y, s_x), pad=(h_p, w_p))$/;"	f	member:TestDeconv2d.test_backward3	file:
+f	tests/gpu/gpu_test_deconv2d.py	/^        f = lambda x: F.deconv2d(x, W, b, stride=(s_y, s_x), pad=(h_p, w_p))$/;"	f	member:TestDeconv2d.test_backward1	file:
+f	tests/gpu/gpu_test_dropout.py	/^        def f(x):$/;"	f	member:TestDropout.test_backward1	file:
+f	tests/gpu/gpu_test_dropout.py	/^        def f(x):$/;"	f	member:TestDropout.test_backward2	file:
+f	tests/gpu/gpu_test_dropout.py	/^        def f(x):$/;"	f	member:TestDropout.test_backward3	file:
+f	tests/gpu/gpu_test_getitem.py	/^        f = lambda x: F.get_item(x, slices)$/;"	f	member:TestGetitem.test_backward1	file:
+f	tests/gpu/gpu_test_getitem.py	/^        f = lambda x: F.get_item(x, slices)$/;"	f	member:TestGetitem.test_backward2	file:
+f	tests/gpu/gpu_test_im2col.py	/^        f = lambda x: F.col2im(x, (n, c, h, w), 3, 3, 0, to_matrix=False)$/;"	f	member:TestCol2in.test_backward2	file:
+f	tests/gpu/gpu_test_im2col.py	/^        f = lambda x: F.col2im(x, (n, c, h, w), 3, 3, 0, to_matrix=True)$/;"	f	member:TestCol2in.test_backward1	file:
+f	tests/gpu/gpu_test_im2col.py	/^        f = lambda x: F.im2col(x, 3, 3, 0, to_matrix=False)$/;"	f	member:TestIm2col.test_backward2	file:
+f	tests/gpu/gpu_test_im2col.py	/^        f = lambda x: F.im2col(x, 3, 3, 0, to_matrix=True)$/;"	f	member:TestIm2col.test_backward1	file:
+f	tests/gpu/gpu_test_linear.py	/^        f = lambda x: F.linear(x, W, b)$/;"	f	member:TestLinear.test_backward1	file:
+f	tests/gpu/gpu_test_linear.py	/^        f = lambda x: F.linear(x, W, b)$/;"	f	member:TestLinear.test_backward2	file:
+f	tests/gpu/gpu_test_loss.py	/^        f = lambda x0: F.mean_squared_error(x0, x1)$/;"	f	member:TestMSE_simple.test_backward1	file:
+f	tests/gpu/gpu_test_loss.py	/^        f = lambda x0: F.mean_squared_error(x0, x1)$/;"	f	member:TestMSE_simple.test_backward2	file:
+f	tests/gpu/gpu_test_loss.py	/^        f = lambda x0: F.mean_squared_error_simple(x0, x1)$/;"	f	member:TestMSE_simple.test_backward1	file:
+f	tests/gpu/gpu_test_loss.py	/^        f = lambda x0: F.mean_squared_error_simple(x0, x1)$/;"	f	member:TestMSE_simple.test_backward2	file:
+f	tests/gpu/gpu_test_matmul.py	/^        f = lambda w: F.matmul(Variable(x_data), w)$/;"	f	member:TestMatmul.test_backward2	file:
+f	tests/gpu/gpu_test_matmul.py	/^        f = lambda x: F.matmul(x, Variable(w))$/;"	f	member:TestMatmul.test_backward1	file:
+f	tests/gpu/gpu_test_max.py	/^        f = lambda x: F.max(x)$/;"	f	member:TestMax.test_backward1	file:
+f	tests/gpu/gpu_test_max.py	/^        f = lambda x: F.max(x, axis=(1, 2))$/;"	f	member:TestMax.test_backward3	file:
+f	tests/gpu/gpu_test_max.py	/^        f = lambda x: F.max(x, axis=1)$/;"	f	member:TestMax.test_backward2	file:
+f	tests/gpu/gpu_test_max.py	/^        f = lambda x: F.sum(x, axis=None)$/;"	f	member:TestMax.test_backward4	file:
+f	tests/gpu/gpu_test_max.py	/^        f = lambda x: F.sum(x, axis=None, keepdims=True)$/;"	f	member:TestMax.test_backward5	file:
+f	tests/gpu/gpu_test_pooling.py	/^        f = lambda x: F.average_pooling(x, ksize, stride, pad)$/;"	f	member:TestAveragePooling.test_backward1	file:
+f	tests/gpu/gpu_test_pooling.py	/^        f = lambda x: F.pooling(x, ksize, stride, pad)$/;"	f	member:TestPooling.test_backward1	file:
+f	tests/gpu/gpu_test_pooling.py	/^        f = lambda x: F.pooling_simple(x, ksize, stride, pad)$/;"	f	member:TestPooling_simple.test_backward1	file:
+f	tests/gpu/gpu_test_softmax.py	/^        f = lambda x: F.log_softmax(x)$/;"	f	member:TestLogSoftmax.test_backward1	file:
+f	tests/gpu/gpu_test_softmax.py	/^        f = lambda x: F.log_softmax(x)$/;"	f	member:TestLogSoftmax.test_backward2	file:
+f	tests/gpu/gpu_test_softmax.py	/^        f = lambda x: F.softmax(x, axis=1)$/;"	f	member:TestSoftmax.test_backward1	file:
+f	tests/gpu/gpu_test_softmax.py	/^        f = lambda x: F.softmax(x, axis=1)$/;"	f	member:TestSoftmax.test_backward2	file:
+f	tests/gpu/gpu_test_softmax.py	/^        f = lambda x: F.softmax(x, axis=1)$/;"	f	member:TestSoftmax.test_backward3	file:
+f	tests/gpu/gpu_test_softmax.py	/^        f = lambda x: F.softmax_simple(x, axis=1)$/;"	f	member:TestSoftmaxSimple.test_backward1	file:
+f	tests/gpu/gpu_test_softmax.py	/^        f = lambda x: F.softmax_simple(x, axis=1)$/;"	f	member:TestSoftmaxSimple.test_backward2	file:
+f	tests/gpu/gpu_test_softmax.py	/^        f = lambda x: F.softmax_simple(x, axis=1)$/;"	f	member:TestSoftmaxSimple.test_backward3	file:
+f	tests/gpu/gpu_test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy(x, Variable(t))$/;"	f	member:TestSoftmaxCrossEntropy.test_backward1	file:
+f	tests/gpu/gpu_test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy(x, t)$/;"	f	member:TestSoftmaxCrossEntropy.test_backward2	file:
+f	tests/gpu/gpu_test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy(x, t)$/;"	f	member:TestSoftmaxCrossEntropy.test_backward3	file:
+f	tests/gpu/gpu_test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy_simple(x, Variable(t))$/;"	f	member:TestSoftmaxCrossEntropy_simple.test_backward1	file:
+f	tests/gpu/gpu_test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy_simple(x, t)$/;"	f	member:TestSoftmaxCrossEntropy_simple.test_backward2	file:
+f	tests/gpu/gpu_test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy_simple(x, t)$/;"	f	member:TestSoftmaxCrossEntropy_simple.test_backward3	file:
+f	tests/gpu/gpu_test_sum.py	/^        f = lambda x: F.sum(x)$/;"	f	member:TestSum.test_backward1	file:
+f	tests/gpu/gpu_test_sum.py	/^        f = lambda x: F.sum(x, axis=1)$/;"	f	member:TestSum.test_backward2	file:
+f	tests/gpu/gpu_test_sum.py	/^        f = lambda x: F.sum(x, axis=2)$/;"	f	member:TestSum.test_backward3	file:
+f	tests/gpu/gpu_test_sum.py	/^        f = lambda x: F.sum(x, axis=None)$/;"	f	member:TestSum.test_backward4	file:
+f	tests/gpu/gpu_test_sum.py	/^        f = lambda x: F.sum_to(x, (1,))$/;"	f	member:TestSumTo.test_backward1	file:
+f	tests/gpu/gpu_test_sum.py	/^        f = lambda x: F.sum_to(x, (10,)) + 1$/;"	f	member:TestSumTo.test_backward4	file:
+f	tests/gpu/gpu_test_sum.py	/^        f = lambda x: F.sum_to(x, (10,))$/;"	f	member:TestSumTo.test_backward2	file:
+f	tests/gpu/gpu_test_sum.py	/^        f = lambda x: F.sum_to(x, (10,))$/;"	f	member:TestSumTo.test_backward3	file:
+f	tests/test_basic_math.py	/^        f = lambda x: x * y$/;"	f	member:TestMul.test_backward1	file:
+f	tests/test_basic_math.py	/^        f = lambda x: x * y$/;"	f	member:TestMul.test_backward2	file:
+f	tests/test_basic_math.py	/^        f = lambda x: x + y$/;"	f	member:TestAdd.test_backward1	file:
+f	tests/test_basic_math.py	/^        f = lambda x: x + y$/;"	f	member:TestAdd.test_backward2	file:
+f	tests/test_basic_math.py	/^        f = lambda x: x \/ y$/;"	f	member:TestDiv.test_backward1	file:
+f	tests/test_basic_math.py	/^        f = lambda x: x \/ y$/;"	f	member:TestDiv.test_backward2	file:
+f	tests/test_basic_math.py	/^        f = lambda x: x \/ y$/;"	f	member:TestDiv.test_backward3	file:
+f	tests/test_basic_math.py	/^        f = lambda y: x * y$/;"	f	member:TestMul.test_backward3	file:
+f	tests/test_batchnorm.py	/^        f = lambda beta: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward3	file:
+f	tests/test_batchnorm.py	/^        f = lambda beta: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward6	file:
+f	tests/test_batchnorm.py	/^        f = lambda gamma: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward2	file:
+f	tests/test_batchnorm.py	/^        f = lambda gamma: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward5	file:
+f	tests/test_batchnorm.py	/^        f = lambda x: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward1	file:
+f	tests/test_batchnorm.py	/^        f = lambda x: F.batch_nrom(x, gamma, beta, mean, var)$/;"	f	member:TestBatchNorm.test_backward4	file:
+f	tests/test_conv2d.py	/^        f = lambda W: F.conv2d(x, W, b, s, p)$/;"	f	member:TestConv2d.test_backward3	file:
+f	tests/test_conv2d.py	/^        f = lambda W: F.conv2d_simple(x, W, b, s, p)$/;"	f	member:TestConv2d_simple.test_backward3	file:
+f	tests/test_conv2d.py	/^        f = lambda b: F.conv2d(x, W, b, s, p)$/;"	f	member:TestConv2d.test_backward2	file:
+f	tests/test_conv2d.py	/^        f = lambda b: F.conv2d_simple(x, W, b, s, p)$/;"	f	member:TestConv2d_simple.test_backward2	file:
+f	tests/test_conv2d.py	/^        f = lambda x: F.conv2d(x, W, b, s, p)$/;"	f	member:TestConv2d.test_backward1	file:
+f	tests/test_conv2d.py	/^        f = lambda x: F.conv2d_simple(x, W, b, s, p)$/;"	f	member:TestConv2d_simple.test_backward1	file:
+f	tests/test_deconv2d.py	/^        f = lambda W: F.deconv2d(x, W, b, stride=(s_y, s_x), pad=(h_p, w_p))$/;"	f	member:TestDeconv2d.test_backward2	file:
+f	tests/test_deconv2d.py	/^        f = lambda b: F.deconv2d(x, W, b, stride=(s_y, s_x), pad=(h_p, w_p))$/;"	f	member:TestDeconv2d.test_backward3	file:
+f	tests/test_deconv2d.py	/^        f = lambda x: F.deconv2d(x, W, b, stride=(s_y, s_x), pad=(h_p, w_p))$/;"	f	member:TestDeconv2d.test_backward1	file:
+f	tests/test_dropout.py	/^        def f(x):$/;"	f	member:TestDropout.test_backward1	file:
+f	tests/test_dropout.py	/^        def f(x):$/;"	f	member:TestDropout.test_backward2	file:
+f	tests/test_dropout.py	/^        def f(x):$/;"	f	member:TestDropout.test_backward3	file:
+f	tests/test_getitem.py	/^        f = lambda x: F.get_item(x, slices)$/;"	f	member:TestGetitem.test_backward1	file:
+f	tests/test_getitem.py	/^        f = lambda x: F.get_item(x, slices)$/;"	f	member:TestGetitem.test_backward2	file:
+f	tests/test_im2col.py	/^        f = lambda x: F.col2im(x, (n, c, h, w), 3, 3, 0, to_matrix=False)$/;"	f	member:TestCol2in.test_backward2	file:
+f	tests/test_im2col.py	/^        f = lambda x: F.col2im(x, (n, c, h, w), 3, 3, 0, to_matrix=True)$/;"	f	member:TestCol2in.test_backward1	file:
+f	tests/test_im2col.py	/^        f = lambda x: F.im2col(x, 3, 3, 0, to_matrix=False)$/;"	f	member:TestIm2col.test_backward2	file:
+f	tests/test_im2col.py	/^        f = lambda x: F.im2col(x, 3, 3, 0, to_matrix=True)$/;"	f	member:TestIm2col.test_backward1	file:
+f	tests/test_linear.py	/^        f = lambda x: F.linear(x, W, b)$/;"	f	member:TestLinear.test_backward1	file:
+f	tests/test_linear.py	/^        f = lambda x: F.linear(x, W, b)$/;"	f	member:TestLinear.test_backward2	file:
+f	tests/test_loss.py	/^        f = lambda x0: F.mean_squared_error(x0, x1)$/;"	f	member:TestMSE_simple.test_backward1	file:
+f	tests/test_loss.py	/^        f = lambda x0: F.mean_squared_error(x0, x1)$/;"	f	member:TestMSE_simple.test_backward2	file:
+f	tests/test_loss.py	/^        f = lambda x0: F.mean_squared_error_simple(x0, x1)$/;"	f	member:TestMSE_simple.test_backward1	file:
+f	tests/test_loss.py	/^        f = lambda x0: F.mean_squared_error_simple(x0, x1)$/;"	f	member:TestMSE_simple.test_backward2	file:
+f	tests/test_matmul.py	/^        f = lambda w: F.matmul(Variable(x_data), w)$/;"	f	member:TestMatmul.test_backward2	file:
+f	tests/test_matmul.py	/^        f = lambda x: F.matmul(x, Variable(w))$/;"	f	member:TestMatmul.test_backward1	file:
+f	tests/test_max.py	/^        f = lambda x: F.max(x)$/;"	f	member:TestMax.test_backward1	file:
+f	tests/test_max.py	/^        f = lambda x: F.max(x, axis=(1, 2))$/;"	f	member:TestMax.test_backward3	file:
+f	tests/test_max.py	/^        f = lambda x: F.max(x, axis=1)$/;"	f	member:TestMax.test_backward2	file:
+f	tests/test_max.py	/^        f = lambda x: F.sum(x, axis=None)$/;"	f	member:TestMax.test_backward4	file:
+f	tests/test_max.py	/^        f = lambda x: F.sum(x, axis=None, keepdims=True)$/;"	f	member:TestMax.test_backward5	file:
+f	tests/test_pooling.py	/^        f = lambda x: F.average_pooling(x, ksize, stride, pad)$/;"	f	member:TestAveragePooling.test_backward1	file:
+f	tests/test_pooling.py	/^        f = lambda x: F.pooling(x, ksize, stride, pad)$/;"	f	member:TestPooling.test_backward1	file:
+f	tests/test_pooling.py	/^        f = lambda x: F.pooling_simple(x, ksize, stride, pad)$/;"	f	member:TestPooling_simple.test_backward1	file:
+f	tests/test_softmax.py	/^        f = lambda x: F.log_softmax(x)$/;"	f	member:TestLogSoftmax.test_backward1	file:
+f	tests/test_softmax.py	/^        f = lambda x: F.log_softmax(x)$/;"	f	member:TestLogSoftmax.test_backward2	file:
+f	tests/test_softmax.py	/^        f = lambda x: F.softmax(x, axis=1)$/;"	f	member:TestSoftmax.test_backward1	file:
+f	tests/test_softmax.py	/^        f = lambda x: F.softmax(x, axis=1)$/;"	f	member:TestSoftmax.test_backward2	file:
+f	tests/test_softmax.py	/^        f = lambda x: F.softmax(x, axis=1)$/;"	f	member:TestSoftmax.test_backward3	file:
+f	tests/test_softmax.py	/^        f = lambda x: F.softmax_simple(x, axis=1)$/;"	f	member:TestSoftmaxSimple.test_backward1	file:
+f	tests/test_softmax.py	/^        f = lambda x: F.softmax_simple(x, axis=1)$/;"	f	member:TestSoftmaxSimple.test_backward2	file:
+f	tests/test_softmax.py	/^        f = lambda x: F.softmax_simple(x, axis=1)$/;"	f	member:TestSoftmaxSimple.test_backward3	file:
+f	tests/test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy(x, Variable(t))$/;"	f	member:TestSoftmaxCrossEntropy.test_backward1	file:
+f	tests/test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy(x, t)$/;"	f	member:TestSoftmaxCrossEntropy.test_backward2	file:
+f	tests/test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy(x, t)$/;"	f	member:TestSoftmaxCrossEntropy.test_backward3	file:
+f	tests/test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy_simple(x, Variable(t))$/;"	f	member:TestSoftmaxCrossEntropy_simple.test_backward1	file:
+f	tests/test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy_simple(x, t)$/;"	f	member:TestSoftmaxCrossEntropy_simple.test_backward2	file:
+f	tests/test_softmax_cross_entropy.py	/^        f = lambda x: F.softmax_cross_entropy_simple(x, t)$/;"	f	member:TestSoftmaxCrossEntropy_simple.test_backward3	file:
+f	tests/test_sum.py	/^        f = lambda x: F.sum(x)$/;"	f	member:TestSum.test_backward1	file:
+f	tests/test_sum.py	/^        f = lambda x: F.sum(x, axis=1)$/;"	f	member:TestSum.test_backward2	file:
+f	tests/test_sum.py	/^        f = lambda x: F.sum(x, axis=2)$/;"	f	member:TestSum.test_backward3	file:
+f	tests/test_sum.py	/^        f = lambda x: F.sum(x, axis=None)$/;"	f	member:TestSum.test_backward4	file:
+f	tests/test_sum.py	/^        f = lambda x: F.sum_to(x, (1,))$/;"	f	member:TestSumTo.test_backward1	file:
+f	tests/test_sum.py	/^        f = lambda x: F.sum_to(x, (10,)) + 1$/;"	f	member:TestSumTo.test_backward4	file:
+f	tests/test_sum.py	/^        f = lambda x: F.sum_to(x, (10,))$/;"	f	member:TestSumTo.test_backward2	file:
+f	tests/test_sum.py	/^        f = lambda x: F.sum_to(x, (10,))$/;"	f	member:TestSumTo.test_backward3	file:
+fake	examples/gan.py	/^        fake = gen(z)$/;"	v
+fc_channel	examples/gan.py	/^fc_channel, fc_height, fc_width = 128, 7, 7$/;"	v
+fc_height	examples/gan.py	/^fc_channel, fc_height, fc_width = 128, 7, 7$/;"	v
+fc_width	examples/gan.py	/^fc_channel, fc_height, fc_width = 128, 7, 7$/;"	v
+flatten	dezero/functions.py	/^def flatten(x):$/;"	f
+gen	examples/gan.py	/^gen = Sequential($/;"	v
+gen_data	examples/style_transfer.py	/^gen_data = content_img.data.copy()$/;"	v
+gen_features	examples/style_transfer.py	/^    gen_features = model.extract(gen_img)$/;"	v
+gen_img	examples/style_transfer.py	/^gen_img = dezero.Parameter(gen_data)$/;"	v
+gen_model	examples/style_transfer.py	/^gen_model = dezero.models.Model()$/;"	v
+generate_image	examples/gan.py	/^def generate_image():$/;"	f
+get_array_module	dezero/cuda.py	/^def get_array_module(x):$/;"	f
+get_conv_outsize	dezero/utils.py	/^def get_conv_outsize(input_size, kernel_size, stride, pad):$/;"	f
+get_conv_outsize	steps/step55.py	/^def get_conv_outsize(input_size, kernel_size, stride, pad):$/;"	f
+get_conv_outsize	tags	/^get_conv_outsize	steps\/step55.py	\/^def get_conv_outsize(input_size, kernel_size, stride, pad):/;"	f
+get_deconv_outsize	dezero/utils.py	/^def get_deconv_outsize(size, k, s, p):$/;"	f
+get_dot_graph	dezero/utils.py	/^def get_dot_graph(output, verbose=True):$/;"	f
+get_dot_graph.add_func	dezero/utils.py	/^    def add_func(f):$/;"	f	function:get_dot_graph	file:
+get_file	dezero/utils.py	/^def get_file(url, file_name=None):$/;"	f
+get_item	dezero/functions.py	/^def get_item(x, slices):$/;"	f
+get_params	tags	/^get_params	tests\/gpu\/gpu_test_batchnorm.py	\/^def get_params(N, C, H=None, W=None, dtype='f'):/;"	f
+get_params	tags	/^get_params	tests\/test_batchnorm.py	\/^def get_params(N, C, H=None, W=None, dtype='f'):$\/;"	f$/;"	f
+get_params	tests/gpu/gpu_test_batchnorm.py	/^def get_params(N, C, H=None, W=None, dtype='f'):$/;"	f
+get_params	tests/test_batchnorm.py	/^def get_params(N, C, H=None, W=None, dtype='f'):$/;"	f
+get_spiral	dezero/datasets.py	/^def get_spiral(train=True):$/;"	f
+goldstein	steps/step24.py	/^def goldstein(x, y):$/;"	f
+goldstein	steps/step26.py	/^def goldstein(x, y):$/;"	f
+goldstein	tags	/^goldstein	steps\/step24.py	\/^def goldstein(x, y):$\/;"	f$/;"	f
+goldstein	tags	/^goldstein	steps\/step26.py	\/^def goldstein(x, y):$\/;"	f$/;"	f
+gpu_enable	dezero/cuda.py	/^    gpu_enable = False$/;"	v
+gpu_enable	dezero/cuda.py	/^gpu_enable = True$/;"	v
+gradient_check	dezero/utils.py	/^def gradient_check(f, x, *args, rtol=1e-4, atol=1e-5, **kwargs):$/;"	f
+grads	examples/grad_cam.py	/^grads = last_conv_output.grad$/;"	v
+gram_mat	examples/style_transfer.py	/^def gram_mat(x):$/;"	f
+gx	examples/tanh.py	/^    gx = x.grad$/;"	v
+gx	examples/tanh.py	/^gx = x.grad$/;"	v
+gx	steps/step33.py	/^    gx = x.grad$/;"	v
+gx	steps/step34.py	/^    gx = x.grad$/;"	v
+gx	steps/step35.py	/^    gx = x.grad$/;"	v
+gx	steps/step35.py	/^gx = x.grad$/;"	v
+gx	steps/step36.py	/^gx = x.grad$/;"	v
+gx2	steps/step29.py	/^def gx2(x):$/;"	f
+gx2	steps/step33.py	/^    gx2 = x.grad$/;"	v
+gx2	tags	/^gx2	steps\/step29.py	\/^def gx2(x):$\/;"	f$/;"	f
+h	examples/spiral.py	/^h = 0.001$/;"	v
+h	steps/step48.py	/^h = 0.001$/;"	v
+heatmap	examples/grad_cam.py	/^heatmap = cv2.applyColorMap(heatmap, cv2.COLORMAP_JET)$/;"	v
+heatmap	examples/grad_cam.py	/^heatmap = cv2.resize(heatmap, (img.shape[1], img.shape[0]))$/;"	v
+heatmap	examples/grad_cam.py	/^heatmap = last_conv_output.data[0]$/;"	v
+heatmap	examples/grad_cam.py	/^heatmap = np.maximum(heatmap, 0)$/;"	v
+heatmap	examples/grad_cam.py	/^heatmap = np.mean(heatmap, axis=0)$/;"	v
+heatmap	examples/grad_cam.py	/^heatmap = np.uint8(255 * heatmap)$/;"	v
+heatmap_on_img	examples/grad_cam.py	/^heatmap_on_img = heatmap * 0.4 + img$/;"	v
+hidden_size	examples/gan.py	/^hidden_size = 62$/;"	v
+hidden_size	examples/mnist.py	/^hidden_size = 1000$/;"	v
+hidden_size	examples/spiral.py	/^hidden_size = 10$/;"	v
+hidden_size	steps/step45.py	/^hidden_size = 10$/;"	v
+hidden_size	steps/step46.py	/^hidden_size = 10$/;"	v
+hidden_size	steps/step48.py	/^hidden_size = 10$/;"	v
+hidden_size	steps/step49.py	/^hidden_size = 10$/;"	v
+hidden_size	steps/step50.py	/^hidden_size = 10$/;"	v
+hidden_size	steps/step51.py	/^hidden_size = 1000$/;"	v
+hidden_size	steps/step59.py	/^hidden_size = 100$/;"	v
+hidden_size	steps/step60.py	/^hidden_size = 100$/;"	v
+im2col	dezero/functions_conv.py	/^def im2col(x, kernel_size, stride=1, pad=0, to_matrix=True):$/;"	f
+im2col_array	dezero/functions_conv.py	/^def im2col_array(img, kernel_size, stride, pad, to_matrix=True):$/;"	f
+img	examples/grad_cam.py	/^img = Image.open(img_path)$/;"	v
+img	examples/grad_cam.py	/^img = cv2.imread(img_path)$/;"	v
+img	examples/style_transfer.py	/^        img = deprocess_image(gen_img.data, content_size)$/;"	v
+img	steps/step58.py	/^img = Image.open(img_path)$/;"	v
+img_path	examples/grad_cam.py	/^img_path = dezero.utils.get_file(url)$/;"	v
+img_path	steps/step58.py	/^img_path = dezero.utils.get_file(url)$/;"	v
+img_size	examples/grad_cam.py	/^img_size = img.size$/;"	v
+index	steps/step48.py	/^    index = np.random.permutation(data_size)$/;"	v
+index	steps/step49.py	/^    index = np.random.permutation(data_size)$/;"	v
+init_weight	examples/gan.py	/^def init_weight(dis, gen, hidden_size):$/;"	f
+interval	examples/gan.py	/^        interval = 100 if use_gpu else 5$/;"	v
+interval	examples/vae.py	/^        interval = 100 if use_gpu else 10$/;"	v
+is_simple_core	dezero/__init__.py	/^is_simple_core = False  # True$/;"	v
+iterations	examples/style_transfer.py	/^iterations = 2001$/;"	v
+iters	examples/tanh.py	/^iters = 3$/;"	v
+iters	steps/step28.py	/^iters = 1000$/;"	v
+iters	steps/step29.py	/^iters = 10$/;"	v
+iters	steps/step33.py	/^iters = 10$/;"	v
+iters	steps/step35.py	/^iters = 1$/;"	v
+iters	steps/step42.py	/^iters = 100$/;"	v
+iters	steps/step43.py	/^iters = 10000$/;"	v
+iters	steps/step44.py	/^iters = 10000$/;"	v
+kernel_size	steps/step57.py	/^kernel_size = (5, 5)$/;"	v
+l1	steps/step44.py	/^l1 = L.Linear(10)$/;"	v
+l2	steps/step44.py	/^l2 = L.Linear(1)$/;"	v
+label_fake	examples/gan.py	/^label_fake = xp.zeros(batch_size).astype(int)$/;"	v
+label_real	examples/gan.py	/^label_real = xp.ones(batch_size).astype(int)$/;"	v
+labels	steps/step34.py	/^labels = ["y=sin(x)", "y'", "y''", "y'''"]$/;"	v
+labels	steps/step58.py	/^labels = dezero.datasets.ImageNet.labels()$/;"	v
+last_conv_output	examples/grad_cam.py	/^last_conv_output = model.conv5_3.outputs[0]()$/;"	v
+latent_size	examples/vae.py	/^latent_size = 2$/;"	v
+leaky_relu	dezero/functions.py	/^def leaky_relu(x, slope=0.2):$/;"	f
+linear	dezero/functions.py	/^def linear(x, W, b=None):$/;"	f
+linear_simple	dezero/functions.py	/^def linear_simple(x, W, b=None):$/;"	f
+load_cache_npz	dezero/datasets.py	/^def load_cache_npz(filename, train=False):$/;"	f
+log	dezero/functions.py	/^def log(x):$/;"	f
+log_softmax	dezero/functions.py	/^def log_softmax(x, axis=1):$/;"	f
+logs	steps/step34.py	/^logs = [y.data]$/;"	v
+logsumexp	dezero/utils.py	/^def logsumexp(x, axis=1):$/;"	f
+loss	examples/mnist.py	/^            loss = F.softmax_cross_entropy(y, t)$/;"	v
+loss	examples/mnist.py	/^        loss = F.softmax_cross_entropy(y, t)$/;"	v
+loss	examples/spiral.py	/^        loss = F.softmax_cross_entropy(y, t)$/;"	v
+loss	examples/style_transfer.py	/^    loss = loss_func(gen_features, content_features, style_features, gen_img)$/;"	v
+loss	examples/vae.py	/^        loss = vae(x)$/;"	v
+loss	steps/step42.py	/^    loss = mean_squared_error(y, y_pred)$/;"	v
+loss	steps/step43.py	/^    loss = F.mean_squared_error(y, y_pred)$/;"	v
+loss	steps/step44.py	/^    loss = F.mean_squared_error(y, y_pred)$/;"	v
+loss	steps/step45.py	/^    loss = F.mean_squared_error(y, y_pred)$/;"	v
+loss	steps/step46.py	/^    loss = F.mean_squared_error(y, y_pred)$/;"	v
+loss	steps/step47.py	/^loss = F.softmax_cross_entropy_simple(y, t)$/;"	v
+loss	steps/step48.py	/^        loss = F.softmax_cross_entropy(y, batch_t)$/;"	v
+loss	steps/step49.py	/^        loss = F.softmax_cross_entropy(y, batch_t)$/;"	v
+loss	steps/step50.py	/^            loss = F.softmax_cross_entropy(y, t)$/;"	v
+loss	steps/step50.py	/^        loss = F.softmax_cross_entropy(y, t)$/;"	v
+loss	steps/step51.py	/^            loss = F.softmax_cross_entropy(y, t)$/;"	v
+loss	steps/step51.py	/^        loss = F.softmax_cross_entropy(y, t)$/;"	v
+loss	steps/step52.py	/^        loss = F.softmax_cross_entropy(y, t)$/;"	v
+loss	steps/step53.py	/^        loss = F.softmax_cross_entropy(y, t)$/;"	v
+loss	steps/step59.py	/^    loss, count = 0, 0$/;"	v
+loss	steps/step60.py	/^    loss, count = 0, 0$/;"	v
+loss_d	examples/gan.py	/^        loss_d = F.binary_cross_entropy(y_real, label_real) + \\$/;"	v
+loss_func	examples/style_transfer.py	/^def loss_func(gen_features, content_features, style_features, gen_img):$/;"	f
+loss_g	examples/gan.py	/^        loss_g = F.binary_cross_entropy(y_fake, label_real)$/;"	v
+lr	examples/spiral.py	/^lr = 1.0$/;"	v
+lr	examples/style_transfer.py	/^lr = 5.0$/;"	v
+lr	steps/step28.py	/^lr = 0.001$/;"	v
+lr	steps/step42.py	/^lr = 0.1$/;"	v
+lr	steps/step43.py	/^lr = 0.2$/;"	v
+lr	steps/step44.py	/^lr = 0.2$/;"	v
+lr	steps/step45.py	/^lr = 0.2$/;"	v
+lr	steps/step46.py	/^lr = 0.2$/;"	v
+lr	steps/step48.py	/^lr = 1.0$/;"	v
+lr	steps/step49.py	/^lr = 1.0$/;"	v
+lr	steps/step50.py	/^lr = 1.0$/;"	v
+markers	examples/spiral.py	/^markers = ['o', 'x', '^']$/;"	v
+markers	steps/step48.py	/^markers = ['o', 'x', '^']$/;"	v
+matmul	dezero/functions.py	/^def matmul(x, W):$/;"	f
+matyas	steps/step24.py	/^def matyas(x, y):$/;"	f
+matyas	tags	/^matyas	steps\/step24.py	\/^def matyas(x, y):$\/;"	f$/;"	f
+max	dezero/functions.py	/^def max(x, axis=None, keepdims=False):$/;"	f
+max_backward_shape	dezero/utils.py	/^def max_backward_shape(x, axis):$/;"	f
+max_epoch	examples/gan.py	/^max_epoch = 5$/;"	v
+max_epoch	examples/mnist.py	/^max_epoch = 5$/;"	v
+max_epoch	examples/spiral.py	/^max_epoch = 100$/;"	v
+max_epoch	examples/vae.py	/^max_epoch = 10$/;"	v
+max_epoch	steps/step48.py	/^max_epoch = 300$/;"	v
+max_epoch	steps/step49.py	/^max_epoch = 300$/;"	v
+max_epoch	steps/step50.py	/^max_epoch = 300$/;"	v
+max_epoch	steps/step51.py	/^max_epoch = 5$/;"	v
+max_epoch	steps/step52.py	/^max_epoch = 5$/;"	v
+max_epoch	steps/step53.py	/^max_epoch = 3$/;"	v
+max_epoch	steps/step59.py	/^max_epoch = 100$/;"	v
+max_epoch	steps/step60.py	/^max_epoch = 100$/;"	v
+max_iter	steps/step45.py	/^max_iter = 10000$/;"	v
+max_iter	steps/step46.py	/^max_iter = 10000$/;"	v
+max_iter	steps/step48.py	/^max_iter = math.ceil(data_size \/ batch_size)$/;"	v
+max_iter	steps/step49.py	/^max_iter = math.ceil(data_size \/ batch_size)$/;"	v
+mean	dezero/functions.py	/^mean = average$/;"	v
+mean_squared_error	dezero/functions.py	/^def mean_squared_error(x0, x1):$/;"	f
+mean_squared_error	steps/step42.py	/^def mean_squared_error(x0, x1):$/;"	f
+mean_squared_error	tags	/^mean_squared_error	steps\/step42.py	\/^def mean_squared_error(x0, x1):$\/;"	f$/;"	f
+mean_squared_error_simple	dezero/functions.py	/^def mean_squared_error_simple(x0, x1):$/;"	f
+min	dezero/functions.py	/^def min(x, axis=None, keepdims=False):$/;"	f
+model	examples/grad_cam.py	/^model = VGG16(pretrained=True)$/;"	v
+model	examples/mnist.py	/^model = MLP((hidden_size, hidden_size, 10), activation=F.relu)$/;"	v
+model	examples/spiral.py	/^model = TwoLayerNet(hidden_size, 3)$/;"	v
+model	examples/style_transfer.py	/^model = VGG16(pretrained=True)$/;"	v
+model	steps/step45.py	/^model = TwoLayerNet(hidden_size, 1)$/;"	v
+model	steps/step46.py	/^model = MLP((hidden_size, 1))$/;"	v
+model	steps/step47.py	/^model = MLP((10, 3))$/;"	v
+model	steps/step48.py	/^model = MLP((hidden_size, 3))$/;"	v
+model	steps/step49.py	/^model = MLP((hidden_size, 3))$/;"	v
+model	steps/step50.py	/^model = MLP((hidden_size, 3))$/;"	v
+model	steps/step51.py	/^model = MLP((hidden_size, 10))$/;"	v
+model	steps/step52.py	/^model = MLP((1000, 10))$/;"	v
+model	steps/step53.py	/^model = MLP((1000, 10))$/;"	v
+model	steps/step58.py	/^model = VGG16(pretrained=True)$/;"	v
+model	steps/step59.py	/^model = SimpleRNN(hidden_size, 1)$/;"	v
+model	steps/step60.py	/^model = BetterRNN(hidden_size, 1)$/;"	v
+model_input_size	examples/style_transfer.py	/^model_input_size = (224, 224)$/;"	v
+mul	dezero/core.py	/^def mul(x0, x1):$/;"	f
+mul	dezero/core_simple.py	/^def mul(x0, x1):$/;"	f
+mul	steps/step20.py	/^def mul(x0, x1):$/;"	f
+mul	steps/step21.py	/^def mul(x0, x1):$/;"	f
+mul	steps/step22.py	/^def mul(x0, x1):$/;"	f
+mul	tags	/^mul	steps\/step20.py	\/^def mul(x0, x1):$\/;"	f$/;"	f
+mul	tags	/^mul	steps\/step21.py	\/^def mul(x0, x1):$\/;"	f$/;"	f
+mul	tags	/^mul	steps\/step22.py	\/^def mul(x0, x1):$\/;"	f$/;"	f
+my_sin	steps/step27.py	/^def my_sin(x, threshold=0.0001):$/;"	f
+my_sin	tags	/^my_sin	steps\/step27.py	\/^def my_sin(x, threshold=0.0001):$\/;"	f$/;"	f
+neg	dezero/core.py	/^def neg(x):$/;"	f
+neg	dezero/core_simple.py	/^def neg(x):$/;"	f
+neg	steps/step22.py	/^def neg(x):$/;"	f
+neg	tags	/^neg	steps\/step22.py	\/^def neg(x):$\/;"	f$/;"	f
+no_grad	dezero/core.py	/^def no_grad():$/;"	f
+no_grad	dezero/core_simple.py	/^def no_grad():$/;"	f
+no_grad	steps/step18.py	/^def no_grad():$/;"	f
+no_grad	steps/step19.py	/^def no_grad():$/;"	f
+no_grad	steps/step20.py	/^def no_grad():$/;"	f
+no_grad	steps/step21.py	/^def no_grad():$/;"	f
+no_grad	steps/step22.py	/^def no_grad():$/;"	f
+no_grad	tags	/^no_grad	steps\/step18.py	\/^def no_grad():$\/;"	f$/;"	f
+no_grad	tags	/^no_grad	steps\/step19.py	\/^def no_grad():$\/;"	f$/;"	f
+no_grad	tags	/^no_grad	steps\/step20.py	\/^def no_grad():$\/;"	f$/;"	f
+no_grad	tags	/^no_grad	steps\/step21.py	\/^def no_grad():$\/;"	f$/;"	f
+no_grad	tags	/^no_grad	steps\/step22.py	\/^def no_grad():$\/;"	f$/;"	f
+numerical_diff	steps/step04.py	/^def numerical_diff(f, x, eps=1e-4):$/;"	f
+numerical_diff	steps/step10.py	/^def numerical_diff(f, x, eps=1e-4):$/;"	f
+numerical_diff	tags	/^numerical_diff	steps\/step04.py	\/^def numerical_diff(f, x, eps=1e-4):$\/;"	f$/;"	f
+numerical_diff	tags	/^numerical_diff	steps\/step10.py	\/^def numerical_diff(f, x, eps=1e-4):$\/;"	f$/;"	f
+numerical_grad	dezero/utils.py	/^def numerical_grad(f, x, *args, **kwargs):$/;"	f
+opt_d	examples/gan.py	/^opt_d = Adam(alpha=0.0002, beta1=0.5).setup(dis)$/;"	v
+opt_g	examples/gan.py	/^opt_g = Adam(alpha=0.0002, beta1=0.5).setup(gen)$/;"	v
+optimizer	examples/mnist.py	/^optimizer = dezero.optimizers.Adam().setup(model)$/;"	v
+optimizer	examples/spiral.py	/^optimizer = optimizers.SGD(lr).setup(model)$/;"	v
+optimizer	examples/style_transfer.py	/^optimizer = dezero.optimizers.AdaGrad(lr=lr).setup(gen_model)$/;"	v
+optimizer	examples/vae.py	/^optimizer = Adam().setup(vae)$/;"	v
+optimizer	steps/step46.py	/^optimizer = optimizers.SGD(lr).setup(model)$/;"	v
+optimizer	steps/step48.py	/^optimizer = optimizers.SGD(lr).setup(model)$/;"	v
+optimizer	steps/step49.py	/^optimizer = optimizers.SGD(lr).setup(model)$/;"	v
+optimizer	steps/step50.py	/^optimizer = optimizers.SGD(lr).setup(model)$/;"	v
+optimizer	steps/step51.py	/^optimizer = optimizers.SGD().setup(model)$/;"	v
+optimizer	steps/step52.py	/^optimizer = optimizers.SGD().setup(model)$/;"	v
+optimizer	steps/step53.py	/^optimizer = optimizers.SGD().setup(model)$/;"	v
+optimizer	steps/step59.py	/^optimizer = dezero.optimizers.Adam().setup(model)$/;"	v
+optimizer	steps/step60.py	/^optimizer = dezero.optimizers.Adam().setup(model)$/;"	v
+p	steps/step47.py	/^p = F.softmax_simple(y)$/;"	v
+p	steps/step47.py	/^p = softmax1d(y)$/;"	v
+pad	steps/step57.py	/^pad = (0, 0)$/;"	v
+pair	dezero/utils.py	/^def pair(x):$/;"	f
+pil_available	dezero/dataloaders.py	/^pil_available = True$/;"	v
+plot_dot_graph	dezero/utils.py	/^def plot_dot_graph(output, verbose=True, to_file='graph.png'):$/;"	f
+pooled_grads	examples/grad_cam.py	/^pooled_grads = F.average(grads, axis=(0, 2, 3))$/;"	v
+pooling	dezero/functions_conv.py	/^def pooling(x, kernel_size, stride=1, pad=0):$/;"	f
+pooling_simple	dezero/functions_conv.py	/^def pooling_simple(x, kernel_size, stride=1, pad=0):$/;"	f
+pow	dezero/core.py	/^def pow(x, c):$/;"	f
+pow	dezero/core_simple.py	/^def pow(x, c):$/;"	f
+pow	steps/step22.py	/^def pow(x, c):$/;"	f
+pow	tags	/^pow	steps\/step22.py	\/^def pow(x, c):$\/;"	f$/;"	f
+pred_list	steps/step59.py	/^pred_list = []$/;"	v
+pred_list	steps/step60.py	/^pred_list = []$/;"	v
+predict	steps/step42.py	/^def predict(x):$/;"	f
+predict	steps/step43.py	/^def predict(x):$/;"	f
+predict	steps/step44.py	/^def predict(x):$/;"	f
+predict	tags	/^predict	steps\/step42.py	\/^def predict(x):$\/;"	f$/;"	f
+predict	tags	/^predict	steps\/step43.py	\/^def predict(x):$\/;"	f$/;"	f
+predict	tags	/^predict	steps\/step44.py	\/^def predict(x):$\/;"	f$/;"	f
+predict_cls	examples/spiral.py	/^predict_cls = np.argmax(score.data, axis=1)$/;"	v
+predict_cls	steps/step48.py	/^predict_cls = np.argmax(score.data, axis=1)$/;"	v
+predict_id	examples/grad_cam.py	/^predict_id = np.argmax(y.data)$/;"	v
+predict_id	steps/step58.py	/^predict_id = np.argmax(y.data)$/;"	v
+predict_output	examples/grad_cam.py	/^predict_output = y[0, predict_id]$/;"	v
+print_interval	examples/style_transfer.py	/^print_interval = 100 if use_gpu else 1$/;"	v
+rdiv	dezero/core.py	/^def rdiv(x0, x1):$/;"	f
+rdiv	dezero/core_simple.py	/^def rdiv(x0, x1):$/;"	f
+rdiv	steps/step22.py	/^def rdiv(x0, x1):$/;"	f
+rdiv	tags	/^rdiv	steps\/step22.py	\/^def rdiv(x0, x1):$\/;"	f$/;"	f
+relu	dezero/functions.py	/^def relu(x):$/;"	f
+reshape	dezero/functions.py	/^def reshape(x, shape):$/;"	f
+reshape_sum_backward	dezero/utils.py	/^def reshape_sum_backward(gy, x_shape, axis, keepdims):$/;"	f
+rosenbrock	steps/step28.py	/^def rosenbrock(x0, x1):$/;"	f
+rosenbrock	tags	/^rosenbrock	steps\/step28.py	\/^def rosenbrock(x0, x1):$\/;"	f$/;"	f
+rsub	dezero/core.py	/^def rsub(x0, x1):$/;"	f
+rsub	dezero/core_simple.py	/^def rsub(x0, x1):$/;"	f
+rsub	steps/step22.py	/^def rsub(x0, x1):$/;"	f
+rsub	tags	/^rsub	steps\/step22.py	\/^def rsub(x0, x1):$\/;"	f$/;"	f
+save_cache_npz	dezero/datasets.py	/^def save_cache_npz(data, label, filename, train=False):$/;"	f
+score	examples/spiral.py	/^    score = model(X)$/;"	v
+score	steps/step48.py	/^    score = model(X)$/;"	v
+seqlen	steps/step59.py	/^seqlen = len(train_set)$/;"	v
+seqlen	steps/step60.py	/^seqlen = len(train_set)$/;"	v
+setup_variable	dezero/core.py	/^def setup_variable():$/;"	f
+setup_variable	dezero/core_simple.py	/^def setup_variable():$/;"	f
+show_digits	examples/vae.py	/^def show_digits(epoch=0):$/;"	f
+show_progress	dezero/utils.py	/^def show_progress(block_num, block_size, total_size):$/;"	f
+sigmoid	dezero/functions.py	/^def sigmoid(x):$/;"	f
+sigmoid_cross_entropy	dezero/functions.py	/^def sigmoid_cross_entropy(x, t):$/;"	f
+sigmoid_simple	dezero/functions.py	/^def sigmoid_simple(x):$/;"	f
+sin	dezero/functions.py	/^def sin(x):$/;"	f
+sin	steps/step27.py	/^def sin(x):$/;"	f
+sin	tags	/^sin	steps\/step27.py	\/^def sin(x):$\/;"	f$/;"	f
+softmax	dezero/functions.py	/^def softmax(x, axis=1):$/;"	f
+softmax1d	steps/step47.py	/^def softmax1d(x):$/;"	f
+softmax1d	tags	/^softmax1d	steps\/step47.py	\/^def softmax1d(x):$\/;"	f$/;"	f
+softmax_cross_entropy	dezero/functions.py	/^def softmax_cross_entropy(x, t):$/;"	f
+softmax_cross_entropy_simple	dezero/functions.py	/^def softmax_cross_entropy_simple(x, t):$/;"	f
+softmax_simple	dezero/functions.py	/^def softmax_simple(x, axis=1):$/;"	f
+sphere	steps/step24.py	/^def sphere(x, y):$/;"	f
+sphere	tags	/^sphere	steps\/step24.py	\/^def sphere(x, y):$\/;"	f$/;"	f
+square	steps/step09.py	/^def square(x):$/;"	f
+square	steps/step10.py	/^def square(x):$/;"	f
+square	steps/step13.py	/^def square(x):$/;"	f
+square	steps/step16.py	/^def square(x):$/;"	f
+square	steps/step17.py	/^def square(x):$/;"	f
+square	steps/step18.py	/^def square(x):$/;"	f
+square	steps/step19.py	/^def square(x):$/;"	f
+square	tags	/^square	steps\/step09.py	\/^def square(x):$\/;"	f$/;"	f
+square	tags	/^square	steps\/step10.py	\/^def square(x):$\/;"	f$/;"	f
+square	tags	/^square	steps\/step13.py	\/^def square(x):$\/;"	f$/;"	f
+square	tags	/^square	steps\/step16.py	\/^def square(x):$\/;"	f$/;"	f
+square	tags	/^square	steps\/step17.py	\/^def square(x):$\/;"	f$/;"	f
+square	tags	/^square	steps\/step18.py	\/^def square(x):$\/;"	f$/;"	f
+square	tags	/^square	steps\/step19.py	\/^def square(x):$\/;"	f$/;"	f
+src	README.md	/^		src="http:\/\/img.shields.io\/badge\/license-MIT-blue.svg"><\/a>$/;"	v
+src	README.md	/^		src="https:\/\/img.shields.io\/pypi\/v\/dezero.svg"><\/a>$/;"	v
+src	README.md	/^		src="https:\/\/travis-ci.org\/oreilly-japan\/deep-learning-from-scratch-3.svg?branch=master"></;"	v
+start	steps/step52.py	/^    start = time.time()$/;"	v
+stride	steps/step57.py	/^stride = (1, 1)$/;"	v
+style_features	examples/style_transfer.py	/^    style_features = model.extract(style_img)$/;"	v
+style_img	examples/style_transfer.py	/^content_img, style_img = Variable(content_img), Variable(style_img)$/;"	v
+style_img	examples/style_transfer.py	/^style_img = Image.open(style_path)$/;"	v
+style_img	examples/style_transfer.py	/^style_img = VGG16.preprocess(style_img, size=model_input_size)[np.newaxis]$/;"	v
+style_layers	examples/style_transfer.py	/^style_layers = ['conv1_1', 'conv2_1', 'conv3_1', 'conv4_1', 'conv5_1']$/;"	v
+style_loss	examples/style_transfer.py	/^def style_loss(style, comb):$/;"	f
+style_path	examples/style_transfer.py	/^style_path = dezero.utils.get_file(style_url)$/;"	v
+style_url	examples/style_transfer.py	/^style_url = 'https:\/\/raw.githubusercontent.com\/jcjohnson\/neural-style\/master\/examples\/inp/;"	v
+style_weight	examples/style_transfer.py	/^style_weight = 1.0$/;"	v
+sub	dezero/core.py	/^def sub(x0, x1):$/;"	f
+sub	dezero/core_simple.py	/^def sub(x0, x1):$/;"	f
+sub	steps/step22.py	/^def sub(x0, x1):$/;"	f
+sub	tags	/^sub	steps\/step22.py	\/^def sub(x0, x1):$\/;"	f$/;"	f
+sum	dezero/functions.py	/^def sum(x, axis=None, keepdims=False):$/;"	f
+sum_acc	examples/mnist.py	/^    sum_loss, sum_acc = 0, 0$/;"	v
+sum_acc	steps/step50.py	/^    sum_loss, sum_acc = 0, 0$/;"	v
+sum_acc	steps/step51.py	/^    sum_loss, sum_acc = 0, 0$/;"	v
+sum_loss	examples/mnist.py	/^    sum_loss, sum_acc = 0, 0$/;"	v
+sum_loss	steps/step48.py	/^    sum_loss = 0$/;"	v
+sum_loss	steps/step49.py	/^    sum_loss = 0$/;"	v
+sum_loss	steps/step50.py	/^    sum_loss, sum_acc = 0, 0$/;"	v
+sum_loss	steps/step51.py	/^    sum_loss, sum_acc = 0, 0$/;"	v
+sum_loss	steps/step52.py	/^    sum_loss = 0$/;"	v
+sum_loss	steps/step53.py	/^    sum_loss = 0$/;"	v
+sum_to	dezero/functions.py	/^def sum_to(x, shape):$/;"	f
+sum_to	dezero/utils.py	/^def sum_to(x, shape):$/;"	f
+t	examples/spiral.py	/^t = np.array([example[1] for example in train_set])$/;"	v
+t	steps/step18.py	/^t = add(x0, x1)$/;"	v
+t	steps/step37.py	/^t = x + c$/;"	v
+t	steps/step43.py	/^t = np.arange(0, 1, .01)[:, np.newaxis]$/;"	v
+t	steps/step47.py	/^t = np.array([2, 0, 1, 0])$/;"	v
+t	steps/step48.py	/^x, t = dezero.datasets.get_spiral(train=True)$/;"	v
+tanh	dezero/functions.py	/^def tanh(x):$/;"	f
+test_loader	examples/mnist.py	/^test_loader = DataLoader(test_set, batch_size, shuffle=False)$/;"	v
+test_loader	examples/spiral.py	/^test_loader = DataLoader(test_set, batch_size, shuffle=False)$/;"	v
+test_loader	steps/step50.py	/^test_loader = DataLoader(test_set, batch_size, shuffle=False)$/;"	v
+test_loader	steps/step51.py	/^test_loader = DataLoader(test_set, batch_size, shuffle=False)$/;"	v
+test_mode	dezero/core.py	/^def test_mode():$/;"	f
+test_set	examples/mnist.py	/^test_set = dezero.datasets.MNIST(train=False)$/;"	v
+test_set	examples/spiral.py	/^test_set = dezero.datasets.Spiral(train=False)$/;"	v
+test_set	steps/step50.py	/^test_set = dezero.datasets.Spiral(train=False)$/;"	v
+test_set	steps/step51.py	/^test_set = dezero.datasets.MNIST(train=False)$/;"	v
+test_z	examples/gan.py	/^test_z = xp.random.randn(25, hidden_size).astype(np.float32)$/;"	v
+total_varitaion_loss	examples/style_transfer.py	/^def total_varitaion_loss(x):$/;"	f
+total_varitaion_weight	examples/style_transfer.py	/^total_varitaion_weight = 1e-6$/;"	v
+train	dezero/core.py	/^    train = True$/;"	v	class:Config
+train_loader	examples/gan.py	/^train_loader = DataLoader(train_set, batch_size)$/;"	v
+train_loader	examples/mnist.py	/^train_loader = DataLoader(train_set, batch_size)$/;"	v
+train_loader	examples/spiral.py	/^train_loader = DataLoader(train_set, batch_size)$/;"	v
+train_loader	examples/vae.py	/^train_loader = DataLoader(train_set, batch_size)$/;"	v
+train_loader	steps/step50.py	/^train_loader = DataLoader(train_set, batch_size)$/;"	v
+train_loader	steps/step51.py	/^train_loader = DataLoader(train_set, batch_size)$/;"	v
+train_loader	steps/step52.py	/^train_loader = DataLoader(train_set, batch_size)$/;"	v
+train_loader	steps/step53.py	/^train_loader = DataLoader(train_set, batch_size)$/;"	v
+train_set	examples/gan.py	/^train_set = dezero.datasets.MNIST(train=True, transform=transform)$/;"	v
+train_set	examples/mnist.py	/^train_set = dezero.datasets.MNIST(train=True)$/;"	v
+train_set	examples/spiral.py	/^train_set = dezero.datasets.Spiral(train=True)$/;"	v
+train_set	examples/vae.py	/^train_set = dezero.datasets.MNIST(train=True, transform=transform)$/;"	v
+train_set	steps/step49.py	/^train_set = dezero.datasets.Spiral(train=True)$/;"	v
+train_set	steps/step50.py	/^train_set = dezero.datasets.Spiral(train=True)$/;"	v
+train_set	steps/step51.py	/^train_set = dezero.datasets.MNIST(train=True)$/;"	v
+train_set	steps/step52.py	/^train_set = dezero.datasets.MNIST(train=True)$/;"	v
+train_set	steps/step53.py	/^train_set = dezero.datasets.MNIST(train=True)$/;"	v
+train_set	steps/step59.py	/^train_set = dezero.datasets.SinCurve(train=True)$/;"	v
+train_set	steps/step60.py	/^train_set = dezero.datasets.SinCurve(train=True)$/;"	v
+transform	examples/gan.py	/^transform = lambda x: (x \/ 255.0).astype(np.float32)$/;"	f
+transform	examples/vae.py	/^transform = lambda x: (x \/ 255.0).astype(np.float32)$/;"	f
+transpose	dezero/functions.py	/^def transpose(x, axes=None):$/;"	f
+url	examples/grad_cam.py	/^url = 'https:\/\/github.com\/oreilly-japan\/deep-learning-from-scratch-3\/raw\/images\/zebra.jpg/;"	v
+url	steps/step58.py	/^url = 'https:\/\/github.com\/oreilly-japan\/deep-learning-from-scratch-3\/raw\/images\/zebra.jpg/;"	v
+use_gpu	examples/gan.py	/^use_gpu = dezero.cuda.gpu_enable$/;"	v
+use_gpu	examples/style_transfer.py	/^use_gpu = dezero.cuda.gpu_enable$/;"	v
+use_gpu	examples/vae.py	/^use_gpu = dezero.cuda.gpu_enable$/;"	v
+using_config	dezero/core.py	/^def using_config(name, value):$/;"	f
+using_config	dezero/core_simple.py	/^def using_config(name, value):$/;"	f
+using_config	steps/step18.py	/^def using_config(name, value):$/;"	f
+using_config	steps/step19.py	/^def using_config(name, value):$/;"	f
+using_config	steps/step20.py	/^def using_config(name, value):$/;"	f
+using_config	steps/step21.py	/^def using_config(name, value):$/;"	f
+using_config	steps/step22.py	/^def using_config(name, value):$/;"	f
+using_config	tags	/^using_config	steps\/step18.py	\/^def using_config(name, value):$\/;"	f$/;"	f
+using_config	tags	/^using_config	steps\/step19.py	\/^def using_config(name, value):$\/;"	f$/;"	f
+using_config	tags	/^using_config	steps\/step20.py	\/^def using_config(name, value):$\/;"	f$/;"	f
+using_config	tags	/^using_config	steps\/step21.py	\/^def using_config(name, value):$\/;"	f$/;"	f
+using_config	tags	/^using_config	steps\/step22.py	\/^def using_config(name, value):$\/;"	f$/;"	f
+vae	examples/vae.py	/^vae = VAE(latent_size)$/;"	v
+w	steps/step41.py	/^w = Variable(np.random.randn(3, 4))$/;"	v
+x	examples/grad_cam.py	/^x = VGG16.preprocess(img)[np.newaxis]  # preprocess for VGG$/;"	v
+x	examples/spiral.py	/^x = np.array([example[0] for example in train_set])$/;"	v
+x	examples/tanh.py	/^x = Variable(np.array(1.0))$/;"	v
+x	steps/step01.py	/^x = Variable(data)$/;"	v
+x	steps/step02.py	/^x = Variable(np.array(10))$/;"	v
+x	steps/step03.py	/^x = Variable(np.array(0.5))$/;"	v
+x	steps/step04.py	/^x = Variable(np.array(0.5))$/;"	v
+x	steps/step04.py	/^x = Variable(np.array(2.0))$/;"	v
+x	steps/step06.py	/^x = Variable(np.array(0.5))$/;"	v
+x	steps/step07.py	/^x = Variable(np.array(0.5))$/;"	v
+x	steps/step08.py	/^x = Variable(np.array(0.5))$/;"	v
+x	steps/step09.py	/^x = Variable(1.0)  # NG/;"	v
+x	steps/step09.py	/^x = Variable(None)  # OK$/;"	v
+x	steps/step09.py	/^x = Variable(np.array(0.5))$/;"	v
+x	steps/step09.py	/^x = Variable(np.array(1.0))  # OK$/;"	v
+x	steps/step13.py	/^x = Variable(np.array(2.0))$/;"	v
+x	steps/step14.py	/^x = Variable(np.array(3.0))  # or x.cleargrad()$/;"	v
+x	steps/step14.py	/^x = Variable(np.array(3.0))$/;"	v
+x	steps/step16.py	/^x = Variable(np.array(2.0))$/;"	v
+x	steps/step17.py	/^    x = Variable(np.random.randn(10000))  # big data$/;"	v
+x	steps/step18.py	/^    x = Variable(np.array(2.0))$/;"	v
+x	steps/step19.py	/^x = Variable(np.array([[1, 2, 3], [4, 5, 6]]))$/;"	v
+x	steps/step21.py	/^x = Variable(np.array(2.0))$/;"	v
+x	steps/step22.py	/^x = Variable(np.array(2.0))$/;"	v
+x	steps/step23.py	/^x = Variable(np.array(1.0))$/;"	v
+x	steps/step24.py	/^x = Variable(np.array(1.0))$/;"	v
+x	steps/step26.py	/^x = Variable(np.array(1.0))$/;"	v
+x	steps/step27.py	/^x = Variable(np.array(np.pi \/ 4))$/;"	v
+x	steps/step29.py	/^x = Variable(np.array(2.0))$/;"	v
+x	steps/step33.py	/^x = Variable(np.array(2.0))$/;"	v
+x	steps/step34.py	/^x = Variable(np.linspace(-7, 7, 200))$/;"	v
+x	steps/step35.py	/^x = Variable(np.array(1.0))$/;"	v
+x	steps/step36.py	/^x = Variable(np.array(2.0))$/;"	v
+x	steps/step37.py	/^x = Variable(np.array([[1, 2, 3], [4, 5, 6]]))$/;"	v
+x	steps/step38.py	/^x = Variable(np.array([[0, 1, 2], [3, 4, 5]]))$/;"	v
+x	steps/step38.py	/^x = Variable(np.array([[1, 2, 3], [4, 5, 6]]))$/;"	v
+x	steps/step39.py	/^x = Variable(np.array([1, 2, 3, 4, 5, 6]))$/;"	v
+x	steps/step39.py	/^x = Variable(np.array([[1, 2, 3], [4, 5, 6]]))$/;"	v
+x	steps/step39.py	/^x = Variable(np.random.randn(2, 3, 4, 5))$/;"	v
+x	steps/step41.py	/^x = Variable(np.random.randn(2, 3))$/;"	v
+x	steps/step42.py	/^x = np.random.rand(100, 1)$/;"	v
+x	steps/step42.py	/^x, y = Variable(x), Variable(y)$/;"	v
+x	steps/step43.py	/^x = np.random.rand(100, 1)$/;"	v
+x	steps/step44.py	/^x = np.random.rand(100, 1)$/;"	v
+x	steps/step45.py	/^x = np.random.rand(100, 1)$/;"	v
+x	steps/step46.py	/^x = np.random.rand(100, 1)$/;"	v
+x	steps/step47.py	/^x = Variable(np.array([[0.2, -0.4]]))$/;"	v
+x	steps/step47.py	/^x = np.array([[0.2, -0.4], [0.3, 0.5], [1.3, -3.2], [2.1, 0.3]])$/;"	v
+x	steps/step48.py	/^x, t = dezero.datasets.get_spiral(train=True)$/;"	v
+x	steps/step54.py	/^x = np.ones(5)$/;"	v
+x	steps/step57.py	/^x = Variable(np.random.randn(N, C, H, W))$/;"	v
+x	steps/step58.py	/^x = VGG16.preprocess(img)$/;"	v
+x	steps/step58.py	/^x = x[np.newaxis]$/;"	v
+x	steps/step59.py	/^        x = np.array(x).reshape(1, 1)$/;"	v
+x	steps/step59.py	/^        x = x.reshape(1, 1)$/;"	v
+x	steps/step60.py	/^        x = np.array(x).reshape(1, 1)$/;"	v
+x0	steps/step12.py	/^x0 = Variable(np.array(2))$/;"	v
+x0	steps/step18.py	/^x0 = Variable(np.array(1.0))$/;"	v
+x0	steps/step28.py	/^x0 = Variable(np.array(0.0))$/;"	v
+x0	steps/step40.py	/^x0 = Variable(np.array([1, 2, 3]))$/;"	v
+x1	steps/step12.py	/^x1 = Variable(np.array(3))$/;"	v
+x1	steps/step18.py	/^x1 = Variable(np.array(1.0))$/;"	v
+x1	steps/step28.py	/^x1 = Variable(np.array(2.0))$/;"	v
+x1	steps/step40.py	/^x1 = Variable(np.array([10]))$/;"	v
+x1	steps/step57.py	/^x1 = np.random.rand(1, 3, 7, 7)$/;"	v
+x2	steps/step57.py	/^x2 = np.random.rand(10, 3, 7, 7)  # 10個のデータ$/;"	v
+x_max	examples/spiral.py	/^x_min, x_max = x[:, 0].min() - .1, x[:, 0].max() + .1$/;"	v
+x_max	steps/step48.py	/^x_min, x_max = x[:, 0].min() - .1, x[:, 0].max() + .1$/;"	v
+x_min	examples/spiral.py	/^x_min, x_max = x[:, 0].min() - .1, x[:, 0].max() + .1$/;"	v
+x_min	steps/step48.py	/^x_min, x_max = x[:, 0].min() - .1, x[:, 0].max() + .1$/;"	v
+xp	examples/gan.py	/^    xp = dezero.cuda.cupy$/;"	v
+xp	examples/vae.py	/^    xp = dezero.cuda.cupy$/;"	v
+xs	steps/step11.py	/^xs = [Variable(np.array(2)), Variable(np.array(3))]$/;"	v
+xs	steps/step59.py	/^xs = np.cos(np.linspace(0, 4 * np.pi, 1000))$/;"	v
+xs	steps/step60.py	/^xs = np.cos(np.linspace(0, 4 * np.pi, 1000))$/;"	v
+xx	examples/spiral.py	/^xx, yy = np.meshgrid(np.arange(x_min, x_max, h), np.arange(y_min, y_max, h))$/;"	v
+xx	steps/step48.py	/^xx, yy = np.meshgrid(np.arange(x_min, x_max, h), np.arange(y_min, y_max, h))$/;"	v
+y	examples/grad_cam.py	/^y = model(x)$/;"	v
+y	examples/mnist.py	/^            y = model(x)$/;"	v
+y	examples/mnist.py	/^        y = model(x)$/;"	v
+y	examples/spiral.py	/^        y = model(x)$/;"	v
+y	examples/tanh.py	/^y = F.tanh(x)$/;"	v
+y	steps/step02.py	/^y = f(x)$/;"	v
+y	steps/step03.py	/^y = C(b)$/;"	v
+y	steps/step06.py	/^y = C(b)$/;"	v
+y	steps/step07.py	/^y = C(b)$/;"	v
+y	steps/step08.py	/^y = C(b)$/;"	v
+y	steps/step09.py	/^y = square(exp(square(x)))$/;"	v
+y	steps/step11.py	/^y = ys[0]$/;"	v
+y	steps/step12.py	/^y = add(x0, x1)$/;"	v
+y	steps/step13.py	/^y = Variable(np.array(3.0))$/;"	v
+y	steps/step14.py	/^y = add(add(x, x), x)$/;"	v
+y	steps/step14.py	/^y = add(x, x)$/;"	v
+y	steps/step16.py	/^y = add(square(a), square(a))$/;"	v
+y	steps/step17.py	/^    y = square(square(square(x)))/;"	v
+y	steps/step18.py	/^    y = square(x)$/;"	v
+y	steps/step18.py	/^    y = square(x)/;"	v
+y	steps/step18.py	/^y = add(x0, t)$/;"	v
+y	steps/step20.py	/^y = a * b + c$/;"	v
+y	steps/step21.py	/^y = 3.0 * x + 1.0$/;"	v
+y	steps/step21.py	/^y = x + 3.0$/;"	v
+y	steps/step21.py	/^y = x + np.array(3.0)$/;"	v
+y	steps/step22.py	/^y = -x$/;"	v
+y	steps/step22.py	/^y = 3.0 \/ x$/;"	v
+y	steps/step22.py	/^y = x ** 3$/;"	v
+y	steps/step23.py	/^y = (x + 3) ** 2$/;"	v
+y	steps/step24.py	/^y = Variable(np.array(1.0))$/;"	v
+y	steps/step26.py	/^y = Variable(np.array(1.0))$/;"	v
+y	steps/step27.py	/^y = my_sin(x)  # , threshold=1e-150)$/;"	v
+y	steps/step27.py	/^y = sin(x)$/;"	v
+y	steps/step28.py	/^    y = rosenbrock(x0, x1)$/;"	v
+y	steps/step29.py	/^    y = f(x)$/;"	v
+y	steps/step33.py	/^    y = f(x)$/;"	v
+y	steps/step34.py	/^y = F.sin(x)$/;"	v
+y	steps/step35.py	/^y = F.tanh(x)$/;"	v
+y	steps/step36.py	/^y = x ** 2$/;"	v
+y	steps/step37.py	/^y = F.sum(t)$/;"	v
+y	steps/step38.py	/^y = F.reshape(x, (6,))  # y = x.reshape(6)$/;"	v
+y	steps/step38.py	/^y = F.transpose(x)  # y = x.T$/;"	v
+y	steps/step39.py	/^y = F.sum(x)$/;"	v
+y	steps/step39.py	/^y = F.sum(x, axis=0)$/;"	v
+y	steps/step39.py	/^y = x.sum(keepdims=True)$/;"	v
+y	steps/step40.py	/^y = x0 + x1$/;"	v
+y	steps/step41.py	/^y = F.matmul(x, w)$/;"	v
+y	steps/step42.py	/^x, y = Variable(x), Variable(y)$/;"	v
+y	steps/step42.py	/^y = 5 + 2 * x + np.random.rand(100, 1)$/;"	v
+y	steps/step43.py	/^y = np.sin(2 * np.pi * x) + np.random.rand(100, 1)$/;"	v
+y	steps/step44.py	/^y = np.sin(2 * np.pi * x) + np.random.rand(100, 1)$/;"	v
+y	steps/step45.py	/^y = np.sin(2 * np.pi * x) + np.random.rand(100, 1)$/;"	v
+y	steps/step46.py	/^y = np.sin(2 * np.pi * x) + np.random.rand(100, 1)$/;"	v
+y	steps/step47.py	/^y = model(x)$/;"	v
+y	steps/step48.py	/^        y = model(batch_x)$/;"	v
+y	steps/step49.py	/^        y = model(batch_x)$/;"	v
+y	steps/step50.py	/^            y = model(x)$/;"	v
+y	steps/step50.py	/^        y = model(x)$/;"	v
+y	steps/step51.py	/^            y = model(x)$/;"	v
+y	steps/step51.py	/^        y = model(x)$/;"	v
+y	steps/step52.py	/^        y = model(x)$/;"	v
+y	steps/step53.py	/^        y = model(x)$/;"	v
+y	steps/step54.py	/^    y = F.dropout(x)$/;"	v
+y	steps/step54.py	/^y = F.dropout(x)$/;"	v
+y	steps/step57.py	/^y = F.conv2d_simple(x, W, b=None, stride=1, pad=1)$/;"	v
+y	steps/step58.py	/^    y = model(x)$/;"	v
+y	steps/step59.py	/^        y = model(x)$/;"	v
+y	steps/step60.py	/^        y = model(x)$/;"	v
+y1	steps/step22.py	/^y1 = 2.0 - x$/;"	v
+y2	steps/step22.py	/^y2 = x - 1.0$/;"	v
+y_fake	examples/gan.py	/^        y_fake = dis(fake)$/;"	v
+y_fake	examples/gan.py	/^        y_fake = dis(fake.data)$/;"	v
+y_max	examples/spiral.py	/^y_min, y_max = x[:, 1].min() - .1, x[:, 1].max() + .1$/;"	v
+y_max	steps/step48.py	/^y_min, y_max = x[:, 1].min() - .1, x[:, 1].max() + .1$/;"	v
+y_min	examples/spiral.py	/^y_min, y_max = x[:, 1].min() - .1, x[:, 1].max() + .1$/;"	v
+y_min	steps/step48.py	/^y_min, y_max = x[:, 1].min() - .1, x[:, 1].max() + .1$/;"	v
+y_pred	steps/step42.py	/^    y_pred = predict(x)$/;"	v
+y_pred	steps/step42.py	/^y_pred = predict(x)$/;"	v
+y_pred	steps/step43.py	/^    y_pred = predict(x)$/;"	v
+y_pred	steps/step43.py	/^y_pred = predict(t)$/;"	v
+y_pred	steps/step44.py	/^    y_pred = predict(x)$/;"	v
+y_pred	steps/step45.py	/^    y_pred = model(x)$/;"	v
+y_pred	steps/step46.py	/^    y_pred = model(x)$/;"	v
+y_real	examples/gan.py	/^        y_real = dis(x)$/;"	v
+ys	steps/step11.py	/^ys = f(xs)$/;"	v
+yy	examples/spiral.py	/^xx, yy = np.meshgrid(np.arange(x_min, x_max, h), np.arange(y_min, y_max, h))$/;"	v
+yy	steps/step48.py	/^xx, yy = np.meshgrid(np.arange(x_min, x_max, h), np.arange(y_min, y_max, h))$/;"	v
+z	examples/gan.py	/^        z = xp.random.randn(batch_size, hidden_size).astype(np.float32)$/;"	v
+z	steps/step13.py	/^z = add(square(x), square(y))$/;"	v
+z	steps/step24.py	/^z = goldstein(x, y)  # sphere(x, y) \/ matyas(x, y)$/;"	v
+z	steps/step26.py	/^z = goldstein(x, y)$/;"	v
+z	steps/step36.py	/^z = gx ** 3 + y$/;"	v

@@ -1,0 +1,607 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_OUTPUT_EXCMD	mixed	/number, pattern, mixed, or combineV2/
+!_TAG_OUTPUT_FILESEP	slash	/slash or backslash/
+!_TAG_OUTPUT_MODE	u-ctags	/u-ctags or e-ctags/
+!_TAG_PATTERN_LENGTH_LIMIT	96	/0 for no limit/
+!_TAG_PROC_CWD	/home/sishihara/DeZero_master/cpp/	//
+!_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
+!_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
+!_TAG_PROGRAM_URL	https://ctags.io/	/official site/
+!_TAG_PROGRAM_VERSION	5.9.0	//
+$(VERBOSE).SILENT	build/Makefile	/^$(VERBOSE).SILENT:$/;"	t
+$(VERBOSE)MAKESILENT	build/Makefile	/^$(VERBOSE)MAKESILENT = -s$/;"	m
+%	build/Makefile	/^% : %,v$/;"	t
+%	build/Makefile	/^% : RCS\/%$/;"	t
+%	build/Makefile	/^% : RCS\/%,v$/;"	t
+%	build/Makefile	/^% : SCCS\/s.%$/;"	t
+%	build/Makefile	/^% : s.%$/;"	t
+1. ビルド	USAGE.md	/^## 1. ビルド$/;"	s	chapter:DeZero C++ (Phase 1) 使い方
+1. フェーズ別ステータス	DEVELOPMENT_STATUS.md	/^## 1. フェーズ別ステータス$/;"	s	chapter:DeZero C++ 開発ステータス
+2. テスト実行	USAGE.md	/^## 2. テスト実行$/;"	s	chapter:DeZero C++ (Phase 1) 使い方
+2. 完了しているもの	DEVELOPMENT_STATUS.md	/^## 2. 完了しているもの$/;"	s	chapter:DeZero C++ 開発ステータス
+3. サンプル実行	USAGE.md	/^## 3. サンプル実行$/;"	s	chapter:DeZero C++ (Phase 1) 使い方
+3. 未完了のもの	DEVELOPMENT_STATUS.md	/^## 3. 未完了のもの$/;"	s	chapter:DeZero C++ 開発ステータス
+4. C++コードから使う最小例	USAGE.md	/^## 4. C++コードから使う最小例$/;"	s	chapter:DeZero C++ (Phase 1) 使い方
+4. 実行可能な確認コマンド	DEVELOPMENT_STATUS.md	/^## 4. 実行可能な確認コマンド$/;"	s	chapter:DeZero C++ 開発ステータス
+5. 利用可能な主な機能	USAGE.md	/^## 5. 利用可能な主な機能$/;"	s	chapter:DeZero C++ (Phase 1) 使い方
+5. 完了判定の基準（次段）	DEVELOPMENT_STATUS.md	/^## 5. 完了判定の基準（次段）$/;"	s	chapter:DeZero C++ 開発ステータス
+6. 現在の制限	USAGE.md	/^## 6. 現在の制限$/;"	s	chapter:DeZero C++ (Phase 1) 使い方
+7. 関連ファイル	USAGE.md	/^## 7. 関連ファイル$/;"	s	chapter:DeZero C++ (Phase 1) 使い方
+ARCHITECTURE_ID	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#   define ARCHITECTURE_ID /;"	d	file:
+ARCHITECTURE_ID	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#  define ARCHITECTURE_ID /;"	d	file:
+ARCHITECTURE_ID	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#  define ARCHITECTURE_ID$/;"	d	file:
+Adam	include/dezero/nn.hpp	/^class Adam final : public Optimizer {$/;"	c	namespace:dezero
+Adam	src/nn.cpp	/^Adam::Adam(float lr, float beta1, float beta2, float eps)$/;"	f	class:dezero::Adam
+Add	src/ops.cpp	/^class Add final : public Function {$/;"	c	namespace:dezero::__anon7af7aaff0111	file:
+Backend	include/dezero/backend.hpp	/^class Backend {$/;"	c	namespace:dezero
+Batch	include/dezero/data.hpp	/^struct Batch {$/;"	s	namespace:dezero
+CMAKE_AR	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_AR "\/usr\/bin\/ar")$/;"	v
+CMAKE_BINARY_DIR	build/Makefile	/^CMAKE_BINARY_DIR = \/home\/sishihara\/DeZero_master\/cpp\/build$/;"	m
+CMAKE_CL_SHOWINCLUDES_PREFIX	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^  set(CMAKE_CL_SHOWINCLUDES_PREFIX "${CMAKE_CXX_CL_SHOWINCLUDES_PREFIX}")$/;"	v
+CMAKE_COMMAND	build/Makefile	/^CMAKE_COMMAND = \/usr\/bin\/cmake$/;"	m
+CMAKE_COMPILER_IS_GNUCXX	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_COMPILER_IS_GNUCXX 1)$/;"	v
+CMAKE_CROSSCOMPILING	build/CMakeFiles/3.22.1/CMakeSystem.cmake	/^set(CMAKE_CROSSCOMPILING "FALSE")$/;"	v
+CMAKE_CROSSCOMPILING	build/cmake_install.cmake	/^  set(CMAKE_CROSSCOMPILING "FALSE")$/;"	v
+CMAKE_CXX11_COMPILE_FEATURES	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX11_COMPILE_FEATURES "cxx_std_11;cxx_alias_templates;cxx_alignas;cxx_alignof;cxx_att/;"	v
+CMAKE_CXX14_COMPILE_FEATURES	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX14_COMPILE_FEATURES "cxx_std_14;cxx_aggregate_default_initializers;cxx_attribute_de/;"	v
+CMAKE_CXX17_COMPILE_FEATURES	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX17_COMPILE_FEATURES "cxx_std_17")$/;"	v
+CMAKE_CXX20_COMPILE_FEATURES	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX20_COMPILE_FEATURES "cxx_std_20")$/;"	v
+CMAKE_CXX23_COMPILE_FEATURES	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX23_COMPILE_FEATURES "cxx_std_23")$/;"	v
+CMAKE_CXX98_COMPILE_FEATURES	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX98_COMPILE_FEATURES "cxx_std_98;cxx_template_template_parameters")$/;"	v
+CMAKE_CXX_ABI_COMPILED	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_ABI_COMPILED TRUE)$/;"	v
+CMAKE_CXX_BYTE_ORDER	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_BYTE_ORDER "LITTLE_ENDIAN")$/;"	v
+CMAKE_CXX_CL_SHOWINCLUDES_PREFIX	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_CL_SHOWINCLUDES_PREFIX "")$/;"	v
+CMAKE_CXX_COMPILER	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_COMPILER "\/usr\/bin\/c++")$/;"	v
+CMAKE_CXX_COMPILER_ABI	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_COMPILER_ABI "ELF")$/;"	v
+CMAKE_CXX_COMPILER_AR	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_COMPILER_AR "\/usr\/bin\/gcc-ar-11")$/;"	v
+CMAKE_CXX_COMPILER_ARG1	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_COMPILER_ARG1 "")$/;"	v
+CMAKE_CXX_COMPILER_ENV_VAR	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_COMPILER_ENV_VAR "CXX")$/;"	v
+CMAKE_CXX_COMPILER_FRONTEND_VARIANT	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_COMPILER_FRONTEND_VARIANT "")$/;"	v
+CMAKE_CXX_COMPILER_ID	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_COMPILER_ID "GNU")$/;"	v
+CMAKE_CXX_COMPILER_ID_RUN	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_COMPILER_ID_RUN 1)$/;"	v
+CMAKE_CXX_COMPILER_LOADED	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_COMPILER_LOADED 1)$/;"	v
+CMAKE_CXX_COMPILER_RANLIB	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_COMPILER_RANLIB "\/usr\/bin\/gcc-ranlib-11")$/;"	v
+CMAKE_CXX_COMPILER_VERSION	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_COMPILER_VERSION "11.4.0")$/;"	v
+CMAKE_CXX_COMPILER_VERSION_INTERNAL	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_COMPILER_VERSION_INTERNAL "")$/;"	v
+CMAKE_CXX_COMPILER_WORKS	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_COMPILER_WORKS TRUE)$/;"	v
+CMAKE_CXX_COMPILER_WRAPPER	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_COMPILER_WRAPPER "")$/;"	v
+CMAKE_CXX_COMPILE_FEATURES	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_COMPILE_FEATURES "cxx_std_98;cxx_template_template_parameters;cxx_std_11;cxx_alias/;"	v
+CMAKE_CXX_EXTENSIONS	CMakeLists.txt	/^set(CMAKE_CXX_EXTENSIONS OFF)$/;"	v
+CMAKE_CXX_EXTENSIONS_COMPUTED_DEFAULT	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_EXTENSIONS_COMPUTED_DEFAULT "ON")$/;"	v
+CMAKE_CXX_IGNORE_EXTENSIONS	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_IGNORE_EXTENSIONS inl;h;hpp;HPP;H;o;O;obj;OBJ;def;DEF;rc;RC)$/;"	v
+CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES "\/usr\/include\/c++\/11;\/usr\/include\/x86_64-linux/;"	v
+CMAKE_CXX_IMPLICIT_LINK_DIRECTORIES	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_IMPLICIT_LINK_DIRECTORIES "\/usr\/lib\/gcc\/x86_64-linux-gnu\/11;\/usr\/lib\/x86_6/;"	v
+CMAKE_CXX_IMPLICIT_LINK_FRAMEWORK_DIRECTORIES	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_IMPLICIT_LINK_FRAMEWORK_DIRECTORIES "")$/;"	v
+CMAKE_CXX_IMPLICIT_LINK_LIBRARIES	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_IMPLICIT_LINK_LIBRARIES "stdc++;m;gcc_s;gcc;c;gcc_s;gcc")$/;"	v
+CMAKE_CXX_INCLUDE_REGEX_COMPLAIN	build/CMakeFiles/CMakeDirectoryInformation.cmake	/^set(CMAKE_CXX_INCLUDE_REGEX_COMPLAIN ${CMAKE_C_INCLUDE_REGEX_COMPLAIN})$/;"	v
+CMAKE_CXX_INCLUDE_REGEX_SCAN	build/CMakeFiles/CMakeDirectoryInformation.cmake	/^set(CMAKE_CXX_INCLUDE_REGEX_SCAN ${CMAKE_C_INCLUDE_REGEX_SCAN})$/;"	v
+CMAKE_CXX_LIBRARY_ARCHITECTURE	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_LIBRARY_ARCHITECTURE "x86_64-linux-gnu")$/;"	v
+CMAKE_CXX_LINKER_PREFERENCE	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_LINKER_PREFERENCE 30)$/;"	v
+CMAKE_CXX_LINKER_PREFERENCE_PROPAGATES	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_LINKER_PREFERENCE_PROPAGATES 1)$/;"	v
+CMAKE_CXX_PLATFORM_ID	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_PLATFORM_ID "Linux")$/;"	v
+CMAKE_CXX_SIMULATE_ID	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_SIMULATE_ID "")$/;"	v
+CMAKE_CXX_SIMULATE_VERSION	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_SIMULATE_VERSION "")$/;"	v
+CMAKE_CXX_SIZEOF_DATA_PTR	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_SIZEOF_DATA_PTR "8")$/;"	v
+CMAKE_CXX_SOURCE_FILE_EXTENSIONS	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_SOURCE_FILE_EXTENSIONS C;M;c++;cc;cpp;cxx;m;mm;mpp;CPP;ixx;cppm)$/;"	v
+CMAKE_CXX_STANDARD	CMakeLists.txt	/^set(CMAKE_CXX_STANDARD 17)$/;"	v
+CMAKE_CXX_STANDARD_COMPUTED_DEFAULT	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_CXX_STANDARD_COMPUTED_DEFAULT "17")$/;"	v
+CMAKE_CXX_STANDARD_REQUIRED	CMakeLists.txt	/^set(CMAKE_CXX_STANDARD_REQUIRED ON)$/;"	v
+CMAKE_C_INCLUDE_REGEX_COMPLAIN	build/CMakeFiles/CMakeDirectoryInformation.cmake	/^set(CMAKE_C_INCLUDE_REGEX_COMPLAIN "^$")$/;"	v
+CMAKE_C_INCLUDE_REGEX_SCAN	build/CMakeFiles/CMakeDirectoryInformation.cmake	/^set(CMAKE_C_INCLUDE_REGEX_SCAN "^.*$")$/;"	v
+CMAKE_DEPENDS_DEPENDENCY_FILES	build/CMakeFiles/autograd_smoke.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_DEPENDENCY_FILES$/;"	v
+CMAKE_DEPENDS_DEPENDENCY_FILES	build/CMakeFiles/benchmark_matmul.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_DEPENDENCY_FILES$/;"	v
+CMAKE_DEPENDS_DEPENDENCY_FILES	build/CMakeFiles/dezero_core.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_DEPENDENCY_FILES$/;"	v
+CMAKE_DEPENDS_DEPENDENCY_FILES	build/CMakeFiles/spiral_train.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_DEPENDENCY_FILES$/;"	v
+CMAKE_DEPENDS_DEPENDENCY_FILES	build/CMakeFiles/test_autograd.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_DEPENDENCY_FILES$/;"	v
+CMAKE_DEPENDS_DEPENDENCY_FILES	build/CMakeFiles/test_backend.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_DEPENDENCY_FILES$/;"	v
+CMAKE_DEPENDS_DEPENDENCY_FILES	build/CMakeFiles/test_conv.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_DEPENDENCY_FILES$/;"	v
+CMAKE_DEPENDS_DEPENDENCY_FILES	build/CMakeFiles/test_data.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_DEPENDENCY_FILES$/;"	v
+CMAKE_DEPENDS_DEPENDENCY_FILES	build/CMakeFiles/test_nn.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_DEPENDENCY_FILES$/;"	v
+CMAKE_DEPENDS_DEPENDENCY_FILES	build/CMakeFiles/test_tensor.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_DEPENDENCY_FILES$/;"	v
+CMAKE_DEPENDS_GENERATOR	build/CMakeFiles/Makefile.cmake	/^set(CMAKE_DEPENDS_GENERATOR "Unix Makefiles")$/;"	v
+CMAKE_DEPENDS_IN_PROJECT_ONLY	build/CMakeFiles/autograd_smoke.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)$/;"	v
+CMAKE_DEPENDS_IN_PROJECT_ONLY	build/CMakeFiles/benchmark_matmul.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)$/;"	v
+CMAKE_DEPENDS_IN_PROJECT_ONLY	build/CMakeFiles/dezero_core.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)$/;"	v
+CMAKE_DEPENDS_IN_PROJECT_ONLY	build/CMakeFiles/spiral_train.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)$/;"	v
+CMAKE_DEPENDS_IN_PROJECT_ONLY	build/CMakeFiles/test_autograd.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)$/;"	v
+CMAKE_DEPENDS_IN_PROJECT_ONLY	build/CMakeFiles/test_backend.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)$/;"	v
+CMAKE_DEPENDS_IN_PROJECT_ONLY	build/CMakeFiles/test_conv.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)$/;"	v
+CMAKE_DEPENDS_IN_PROJECT_ONLY	build/CMakeFiles/test_data.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)$/;"	v
+CMAKE_DEPENDS_IN_PROJECT_ONLY	build/CMakeFiles/test_nn.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)$/;"	v
+CMAKE_DEPENDS_IN_PROJECT_ONLY	build/CMakeFiles/test_tensor.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)$/;"	v
+CMAKE_DEPENDS_LANGUAGES	build/CMakeFiles/autograd_smoke.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_LANGUAGES$/;"	v
+CMAKE_DEPENDS_LANGUAGES	build/CMakeFiles/benchmark_matmul.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_LANGUAGES$/;"	v
+CMAKE_DEPENDS_LANGUAGES	build/CMakeFiles/dezero_core.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_LANGUAGES$/;"	v
+CMAKE_DEPENDS_LANGUAGES	build/CMakeFiles/spiral_train.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_LANGUAGES$/;"	v
+CMAKE_DEPENDS_LANGUAGES	build/CMakeFiles/test_autograd.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_LANGUAGES$/;"	v
+CMAKE_DEPENDS_LANGUAGES	build/CMakeFiles/test_backend.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_LANGUAGES$/;"	v
+CMAKE_DEPENDS_LANGUAGES	build/CMakeFiles/test_conv.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_LANGUAGES$/;"	v
+CMAKE_DEPENDS_LANGUAGES	build/CMakeFiles/test_data.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_LANGUAGES$/;"	v
+CMAKE_DEPENDS_LANGUAGES	build/CMakeFiles/test_nn.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_LANGUAGES$/;"	v
+CMAKE_DEPENDS_LANGUAGES	build/CMakeFiles/test_tensor.dir/DependInfo.cmake	/^set(CMAKE_DEPENDS_LANGUAGES$/;"	v
+CMAKE_DEPEND_INFO_FILES	build/CMakeFiles/Makefile.cmake	/^set(CMAKE_DEPEND_INFO_FILES$/;"	v
+CMAKE_FORCE_UNIX_PATHS	build/CMakeFiles/CMakeDirectoryInformation.cmake	/^set(CMAKE_FORCE_UNIX_PATHS 1)$/;"	v
+CMAKE_Fortran_TARGET_MODULE_DIR	build/CMakeFiles/autograd_smoke.dir/DependInfo.cmake	/^set(CMAKE_Fortran_TARGET_MODULE_DIR "")$/;"	v
+CMAKE_Fortran_TARGET_MODULE_DIR	build/CMakeFiles/benchmark_matmul.dir/DependInfo.cmake	/^set(CMAKE_Fortran_TARGET_MODULE_DIR "")$/;"	v
+CMAKE_Fortran_TARGET_MODULE_DIR	build/CMakeFiles/dezero_core.dir/DependInfo.cmake	/^set(CMAKE_Fortran_TARGET_MODULE_DIR "")$/;"	v
+CMAKE_Fortran_TARGET_MODULE_DIR	build/CMakeFiles/spiral_train.dir/DependInfo.cmake	/^set(CMAKE_Fortran_TARGET_MODULE_DIR "")$/;"	v
+CMAKE_Fortran_TARGET_MODULE_DIR	build/CMakeFiles/test_autograd.dir/DependInfo.cmake	/^set(CMAKE_Fortran_TARGET_MODULE_DIR "")$/;"	v
+CMAKE_Fortran_TARGET_MODULE_DIR	build/CMakeFiles/test_backend.dir/DependInfo.cmake	/^set(CMAKE_Fortran_TARGET_MODULE_DIR "")$/;"	v
+CMAKE_Fortran_TARGET_MODULE_DIR	build/CMakeFiles/test_conv.dir/DependInfo.cmake	/^set(CMAKE_Fortran_TARGET_MODULE_DIR "")$/;"	v
+CMAKE_Fortran_TARGET_MODULE_DIR	build/CMakeFiles/test_data.dir/DependInfo.cmake	/^set(CMAKE_Fortran_TARGET_MODULE_DIR "")$/;"	v
+CMAKE_Fortran_TARGET_MODULE_DIR	build/CMakeFiles/test_nn.dir/DependInfo.cmake	/^set(CMAKE_Fortran_TARGET_MODULE_DIR "")$/;"	v
+CMAKE_Fortran_TARGET_MODULE_DIR	build/CMakeFiles/test_tensor.dir/DependInfo.cmake	/^set(CMAKE_Fortran_TARGET_MODULE_DIR "")$/;"	v
+CMAKE_HOST_SYSTEM	build/CMakeFiles/3.22.1/CMakeSystem.cmake	/^set(CMAKE_HOST_SYSTEM "Linux-6.6.87.2-microsoft-standard-WSL2")$/;"	v
+CMAKE_HOST_SYSTEM_NAME	build/CMakeFiles/3.22.1/CMakeSystem.cmake	/^set(CMAKE_HOST_SYSTEM_NAME "Linux")$/;"	v
+CMAKE_HOST_SYSTEM_PROCESSOR	build/CMakeFiles/3.22.1/CMakeSystem.cmake	/^set(CMAKE_HOST_SYSTEM_PROCESSOR "x86_64")$/;"	v
+CMAKE_HOST_SYSTEM_VERSION	build/CMakeFiles/3.22.1/CMakeSystem.cmake	/^set(CMAKE_HOST_SYSTEM_VERSION "6.6.87.2-microsoft-standard-WSL2")$/;"	v
+CMAKE_INSTALL_COMPONENT	build/cmake_install.cmake	/^    set(CMAKE_INSTALL_COMPONENT "${COMPONENT}")$/;"	v
+CMAKE_INSTALL_COMPONENT	build/cmake_install.cmake	/^    set(CMAKE_INSTALL_COMPONENT)$/;"	v
+CMAKE_INSTALL_CONFIG_NAME	build/cmake_install.cmake	/^    set(CMAKE_INSTALL_CONFIG_NAME "")$/;"	v
+CMAKE_INSTALL_MANIFEST	build/cmake_install.cmake	/^  set(CMAKE_INSTALL_MANIFEST "install_manifest.txt")$/;"	v
+CMAKE_INSTALL_MANIFEST	build/cmake_install.cmake	/^  set(CMAKE_INSTALL_MANIFEST "install_manifest_${CMAKE_INSTALL_COMPONENT}.txt")$/;"	v
+CMAKE_INSTALL_PREFIX	build/cmake_install.cmake	/^  set(CMAKE_INSTALL_PREFIX "\/usr\/local")$/;"	v
+CMAKE_INSTALL_SO_NO_EXE	build/cmake_install.cmake	/^  set(CMAKE_INSTALL_SO_NO_EXE "1")$/;"	v
+CMAKE_INTERNAL_PLATFORM_ABI	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^  set(CMAKE_INTERNAL_PLATFORM_ABI "${CMAKE_CXX_COMPILER_ABI}")$/;"	v
+CMAKE_LIBRARY_ARCHITECTURE	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^  set(CMAKE_LIBRARY_ARCHITECTURE "x86_64-linux-gnu")$/;"	v
+CMAKE_LINKER	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_LINKER "\/usr\/bin\/ld")$/;"	v
+CMAKE_MAKEFILE_DEPENDS	build/CMakeFiles/Makefile.cmake	/^set(CMAKE_MAKEFILE_DEPENDS$/;"	v
+CMAKE_MAKEFILE_OUTPUTS	build/CMakeFiles/Makefile.cmake	/^set(CMAKE_MAKEFILE_OUTPUTS$/;"	v
+CMAKE_MAKEFILE_PRODUCTS	build/CMakeFiles/Makefile.cmake	/^set(CMAKE_MAKEFILE_PRODUCTS$/;"	v
+CMAKE_MT	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_MT "")$/;"	v
+CMAKE_OBJDUMP	build/cmake_install.cmake	/^  set(CMAKE_OBJDUMP "\/usr\/bin\/objdump")$/;"	v
+CMAKE_RANLIB	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^set(CMAKE_RANLIB "\/usr\/bin\/ranlib")$/;"	v
+CMAKE_RELATIVE_PATH_TOP_BINARY	build/CMakeFiles/CMakeDirectoryInformation.cmake	/^set(CMAKE_RELATIVE_PATH_TOP_BINARY "\/home\/sishihara\/DeZero_master\/cpp\/build")$/;"	v
+CMAKE_RELATIVE_PATH_TOP_SOURCE	build/CMakeFiles/CMakeDirectoryInformation.cmake	/^set(CMAKE_RELATIVE_PATH_TOP_SOURCE "\/home\/sishihara\/DeZero_master\/cpp")$/;"	v
+CMAKE_SIZEOF_VOID_P	build/CMakeFiles/3.22.1/CMakeCXXCompiler.cmake	/^  set(CMAKE_SIZEOF_VOID_P "${CMAKE_CXX_SIZEOF_DATA_PTR}")$/;"	v
+CMAKE_SOURCE_DIR	build/Makefile	/^CMAKE_SOURCE_DIR = \/home\/sishihara\/DeZero_master\/cpp$/;"	m
+CMAKE_SYSTEM	build/CMakeFiles/3.22.1/CMakeSystem.cmake	/^set(CMAKE_SYSTEM "Linux-6.6.87.2-microsoft-standard-WSL2")$/;"	v
+CMAKE_SYSTEM_LOADED	build/CMakeFiles/3.22.1/CMakeSystem.cmake	/^set(CMAKE_SYSTEM_LOADED 1)$/;"	v
+CMAKE_SYSTEM_NAME	build/CMakeFiles/3.22.1/CMakeSystem.cmake	/^set(CMAKE_SYSTEM_NAME "Linux")$/;"	v
+CMAKE_SYSTEM_PROCESSOR	build/CMakeFiles/3.22.1/CMakeSystem.cmake	/^set(CMAKE_SYSTEM_PROCESSOR "x86_64")$/;"	v
+CMAKE_SYSTEM_VERSION	build/CMakeFiles/3.22.1/CMakeSystem.cmake	/^set(CMAKE_SYSTEM_VERSION "6.6.87.2-microsoft-standard-WSL2")$/;"	v
+CMAKE_TARGET_LINKED_INFO_FILES	build/CMakeFiles/autograd_smoke.dir/DependInfo.cmake	/^set(CMAKE_TARGET_LINKED_INFO_FILES$/;"	v
+CMAKE_TARGET_LINKED_INFO_FILES	build/CMakeFiles/benchmark_matmul.dir/DependInfo.cmake	/^set(CMAKE_TARGET_LINKED_INFO_FILES$/;"	v
+CMAKE_TARGET_LINKED_INFO_FILES	build/CMakeFiles/dezero_core.dir/DependInfo.cmake	/^set(CMAKE_TARGET_LINKED_INFO_FILES$/;"	v
+CMAKE_TARGET_LINKED_INFO_FILES	build/CMakeFiles/spiral_train.dir/DependInfo.cmake	/^set(CMAKE_TARGET_LINKED_INFO_FILES$/;"	v
+CMAKE_TARGET_LINKED_INFO_FILES	build/CMakeFiles/test_autograd.dir/DependInfo.cmake	/^set(CMAKE_TARGET_LINKED_INFO_FILES$/;"	v
+CMAKE_TARGET_LINKED_INFO_FILES	build/CMakeFiles/test_backend.dir/DependInfo.cmake	/^set(CMAKE_TARGET_LINKED_INFO_FILES$/;"	v
+CMAKE_TARGET_LINKED_INFO_FILES	build/CMakeFiles/test_conv.dir/DependInfo.cmake	/^set(CMAKE_TARGET_LINKED_INFO_FILES$/;"	v
+CMAKE_TARGET_LINKED_INFO_FILES	build/CMakeFiles/test_data.dir/DependInfo.cmake	/^set(CMAKE_TARGET_LINKED_INFO_FILES$/;"	v
+CMAKE_TARGET_LINKED_INFO_FILES	build/CMakeFiles/test_nn.dir/DependInfo.cmake	/^set(CMAKE_TARGET_LINKED_INFO_FILES$/;"	v
+CMAKE_TARGET_LINKED_INFO_FILES	build/CMakeFiles/test_tensor.dir/DependInfo.cmake	/^set(CMAKE_TARGET_LINKED_INFO_FILES$/;"	v
+COMPILER_ID	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^# define COMPILER_ID /;"	d	file:
+COMPILER_VERSION	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#   define COMPILER_VERSION /;"	d	file:
+COMPILER_VERSION_INTERNAL	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#   define COMPILER_VERSION_INTERNAL /;"	d	file:
+COMPILER_VERSION_INTERNAL	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#  define COMPILER_VERSION_INTERNAL /;"	d	file:
+COMPILER_VERSION_INTERNAL	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^# define COMPILER_VERSION_INTERNAL /;"	d	file:
+COMPILER_VERSION_INTERNAL_STR	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^# define COMPILER_VERSION_INTERNAL_STR /;"	d	file:
+COMPILER_VERSION_MAJOR	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^  # define COMPILER_VERSION_MAJOR /;"	d	file:
+COMPILER_VERSION_MAJOR	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#   define COMPILER_VERSION_MAJOR /;"	d	file:
+COMPILER_VERSION_MAJOR	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#  define COMPILER_VERSION_MAJOR /;"	d	file:
+COMPILER_VERSION_MAJOR	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^# define COMPILER_VERSION_MAJOR /;"	d	file:
+COMPILER_VERSION_MINOR	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^  # define COMPILER_VERSION_MINOR /;"	d	file:
+COMPILER_VERSION_MINOR	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#   define COMPILER_VERSION_MINOR /;"	d	file:
+COMPILER_VERSION_MINOR	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#  define COMPILER_VERSION_MINOR /;"	d	file:
+COMPILER_VERSION_MINOR	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^# define COMPILER_VERSION_MINOR /;"	d	file:
+COMPILER_VERSION_PATCH	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^  # define COMPILER_VERSION_PATCH /;"	d	file:
+COMPILER_VERSION_PATCH	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#   define COMPILER_VERSION_PATCH /;"	d	file:
+COMPILER_VERSION_PATCH	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#  define COMPILER_VERSION_PATCH /;"	d	file:
+COMPILER_VERSION_PATCH	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^# define COMPILER_VERSION_PATCH /;"	d	file:
+COMPILER_VERSION_TWEAK	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#  define COMPILER_VERSION_TWEAK /;"	d	file:
+COMPILER_VERSION_TWEAK	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^# define COMPILER_VERSION_TWEAK /;"	d	file:
+CPU	include/dezero/backend.hpp	/^    CPU,$/;"	e	enum:dezero::DeviceType
+CUDA	include/dezero/backend.hpp	/^    CUDA$/;"	e	enum:dezero::DeviceType
+CXX_STD	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#      define CXX_STD /;"	d	file:
+CXX_STD	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#    define CXX_STD /;"	d	file:
+CXX_STD	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#  define CXX_STD /;"	d	file:
+DEC	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#define DEC(/;"	d	file:
+DEZERO_BACKEND_HPP	include/dezero/backend.hpp	/^#define DEZERO_BACKEND_HPP$/;"	d
+DEZERO_CONV_HPP	include/dezero/conv.hpp	/^#define DEZERO_CONV_HPP$/;"	d
+DEZERO_DATA_HPP	include/dezero/data.hpp	/^#define DEZERO_DATA_HPP$/;"	d
+DEZERO_FUNCTION_HPP	include/dezero/function.hpp	/^#define DEZERO_FUNCTION_HPP$/;"	d
+DEZERO_NN_HPP	include/dezero/nn.hpp	/^#define DEZERO_NN_HPP$/;"	d
+DEZERO_OPS_HPP	include/dezero/ops.hpp	/^#define DEZERO_OPS_HPP$/;"	d
+DEZERO_TENSOR_HPP	include/dezero/tensor.hpp	/^#define DEZERO_TENSOR_HPP$/;"	d
+DEZERO_VARIABLE_HPP	include/dezero/variable.hpp	/^#define DEZERO_VARIABLE_HPP$/;"	d
+DataLoader	include/dezero/data.hpp	/^class DataLoader {$/;"	c	namespace:dezero
+DataLoader	src/data.cpp	/^DataLoader::DataLoader(const Dataset& dataset, size_t batch_size, bool shuffle, unsigned seed)$/;"	f	class:dezero::DataLoader
+Dataset	include/dezero/data.hpp	/^class Dataset {$/;"	c	namespace:dezero
+DeZero C++ (Phase 1) 使い方	USAGE.md	/^# DeZero C++ (Phase 1) 使い方$/;"	c
+DeZero C++ 開発ステータス	DEVELOPMENT_STATUS.md	/^# DeZero C++ 開発ステータス$/;"	c
+DeviceType	include/dezero/backend.hpp	/^enum class DeviceType {$/;"	g	namespace:dezero
+Div	src/ops.cpp	/^class Div final : public Function {$/;"	c	namespace:dezero::__anon7af7aaff0111	file:
+EQUALS	build/Makefile	/^EQUALS = =$/;"	m
+Exp	src/ops.cpp	/^class Exp final : public Function {$/;"	c	namespace:dezero::__anon7af7aaff0111	file:
+Function	include/dezero/function.hpp	/^class Function : public std::enable_shared_from_this<Function> {$/;"	c	namespace:dezero
+FunctionPtr	include/dezero/variable.hpp	/^using FunctionPtr = std::shared_ptr<Function>;$/;"	t	namespace:dezero	typeref:typename:std::shared_ptr<Function>
+HEX	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#define HEX(/;"	d	file:
+Linear	include/dezero/nn.hpp	/^class Linear {$/;"	c	namespace:dezero
+Linear	src/nn.cpp	/^Linear::Linear(size_t in_features, size_t out_features)$/;"	f	class:dezero::Linear
+Mul	src/ops.cpp	/^class Mul final : public Function {$/;"	c	namespace:dezero::__anon7af7aaff0111	file:
+Neg	src/ops.cpp	/^class Neg final : public Function {$/;"	c	namespace:dezero::__anon7af7aaff0111	file:
+Optimizer	include/dezero/nn.hpp	/^class Optimizer {$/;"	c	namespace:dezero
+PLATFORM_ID	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#  define PLATFORM_ID /;"	d	file:
+PLATFORM_ID	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#  define PLATFORM_ID$/;"	d	file:
+PLATFORM_ID	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^# define PLATFORM_ID /;"	d	file:
+PLATFORM_ID	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^# define PLATFORM_ID$/;"	d	file:
+Parameter	include/dezero/nn.hpp	/^struct Parameter {$/;"	s	namespace:dezero
+Parameter	src/nn.cpp	/^Parameter::Parameter(const Tensor& data_) : data(data_), grad(Tensor::zeros(data_.shape())) {}$/;"	f	class:dezero::Parameter
+Pow	src/ops.cpp	/^    explicit Pow(float c) : c_(c) {}$/;"	f	class:dezero::__anon7af7aaff0111::Pow	file:
+Pow	src/ops.cpp	/^class Pow final : public Function {$/;"	c	namespace:dezero::__anon7af7aaff0111	file:
+RM	build/Makefile	/^RM = \/usr\/bin\/cmake -E rm -f$/;"	m
+SGD	include/dezero/nn.hpp	/^class SGD final : public Optimizer {$/;"	c	namespace:dezero
+SGD	src/nn.cpp	/^SGD::SGD(float lr) : lr_(lr) {}$/;"	f	class:dezero::SGD
+SHELL	build/Makefile	/^SHELL = \/bin\/sh$/;"	m
+SIMULATE_ID	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#  define SIMULATE_ID /;"	d	file:
+SIMULATE_ID	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^# define SIMULATE_ID /;"	d	file:
+SIMULATE_VERSION_MAJOR	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#  define SIMULATE_VERSION_MAJOR /;"	d	file:
+SIMULATE_VERSION_MAJOR	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^# define SIMULATE_VERSION_MAJOR /;"	d	file:
+SIMULATE_VERSION_MINOR	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#  define SIMULATE_VERSION_MINOR /;"	d	file:
+SIMULATE_VERSION_MINOR	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^# define SIMULATE_VERSION_MINOR /;"	d	file:
+SIMULATE_VERSION_PATCH	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#  define SIMULATE_VERSION_PATCH /;"	d	file:
+SIMULATE_VERSION_PATCH	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^# define SIMULATE_VERSION_PATCH /;"	d	file:
+STRINGIFY	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#define STRINGIFY(/;"	d	file:
+STRINGIFY_HELPER	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#define STRINGIFY_HELPER(/;"	d	file:
+SpiralDataset	include/dezero/data.hpp	/^class SpiralDataset final : public Dataset {$/;"	c	namespace:dezero
+SpiralDataset	src/data.cpp	/^SpiralDataset::SpiralDataset(size_t points_per_class, unsigned seed) {$/;"	f	class:dezero::SpiralDataset
+Square	src/ops.cpp	/^class Square final : public Function {$/;"	c	namespace:dezero::__anon7af7aaff0111	file:
+Sub	src/ops.cpp	/^class Sub final : public Function {$/;"	c	namespace:dezero::__anon7af7aaff0111	file:
+Tensor	include/dezero/tensor.hpp	/^class Tensor {$/;"	c	namespace:dezero
+Tensor	src/tensor.cpp	/^Tensor::Tensor(std::initializer_list<size_t> shape, float fill_value)$/;"	f	class:dezero::Tensor
+Tensor	src/tensor.cpp	/^Tensor::Tensor(std::vector<size_t> shape, float fill_value)$/;"	f	class:dezero::Tensor
+TwoLayerMLP	include/dezero/nn.hpp	/^class TwoLayerMLP {$/;"	c	namespace:dezero
+TwoLayerMLP	src/nn.cpp	/^TwoLayerMLP::TwoLayerMLP(size_t in_features, size_t hidden_features, size_t out_features)$/;"	f	class:dezero::TwoLayerMLP
+Variable	include/dezero/variable.hpp	/^class Variable : public std::enable_shared_from_this<Variable> {$/;"	c	namespace:dezero
+Variable	src/variable.cpp	/^Variable::Variable(float data) : data_(data) {}$/;"	f	class:dezero::Variable
+VariablePtr	include/dezero/variable.hpp	/^using VariablePtr = std::shared_ptr<Variable>;$/;"	t	namespace:dezero	typeref:typename:std::shared_ptr<Variable>
+W_	include/dezero/nn.hpp	/^    Parameter W_;$/;"	m	class:dezero::Linear	typeref:typename:Parameter
+__anon17b8c4d30102	src/variable.cpp	/^    auto add_func = [&](const FunctionPtr& f) {$/;"	f	function:dezero::Variable::backward	file:
+__anon17b8c4d30202	src/variable.cpp	/^                  [](const FunctionPtr& lhs, const FunctionPtr& rhs) {$/;"	f	function:dezero::Variable::backward::__anon17b8c4d30102	file:
+__anon522ec76e0111	tests/test_autograd.cpp	/^namespace {$/;"	n	file:
+__anon5a600c680111	src/tensor.cpp	/^namespace {$/;"	n	namespace:dezero	file:
+__anon732ca5c30111	src/conv.cpp	/^namespace {$/;"	n	namespace:dezero	file:
+__anon7af7aaff0111	src/ops.cpp	/^namespace {$/;"	n	namespace:dezero	file:
+__anoncc583a320111	tests/test_tensor.cpp	/^namespace {$/;"	n	file:
+__has_include	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^#  define __has_include(/;"	d	file:
+a1_cache_	include/dezero/nn.hpp	/^    Tensor a1_cache_;$/;"	m	class:dezero::TwoLayerMLP	typeref:typename:Tensor
+add	src/ops.cpp	/^VariablePtr add(const VariablePtr& x, float c) {$/;"	f	namespace:dezero	typeref:typename:VariablePtr
+add	src/ops.cpp	/^VariablePtr add(const VariablePtr& x0, const VariablePtr& x1) {$/;"	f	namespace:dezero	typeref:typename:VariablePtr
+add	src/tensor.cpp	/^Tensor add(const Tensor& a, const Tensor& b) {$/;"	f	namespace:dezero	typeref:typename:Tensor
+add	src/tensor.cpp	/^Tensor add(const Tensor& a, float c) {$/;"	f	namespace:dezero	typeref:typename:Tensor
+all	build/Makefile	/^all: cmake_check_build_system$/;"	t
+argmax	src/tensor.cpp	/^std::vector<int> argmax(const Tensor& x, int axis) {$/;"	f	namespace:dezero	typeref:typename:std::vector<int>
+assert_same_shape	src/tensor.cpp	/^void assert_same_shape(const Tensor& a, const Tensor& b, const char* op_name) {$/;"	f	namespace:dezero::__anon5a600c680111	typeref:typename:void
+at	src/tensor.cpp	/^const float& Tensor::at(size_t i) const {$/;"	f	class:dezero::Tensor	typeref:typename:const float &
+at	src/tensor.cpp	/^const float& Tensor::at(size_t i, size_t j) const {$/;"	f	class:dezero::Tensor	typeref:typename:const float &
+at	src/tensor.cpp	/^float& Tensor::at(size_t i) {$/;"	f	class:dezero::Tensor	typeref:typename:float &
+at	src/tensor.cpp	/^float& Tensor::at(size_t i, size_t j) {$/;"	f	class:dezero::Tensor	typeref:typename:float &
+autograd_smoke	CMakeLists.txt	/^add_executable(autograd_smoke examples\/autograd_smoke.cpp)$/;"	t
+autograd_smoke	build/Makefile	/^autograd_smoke: cmake_check_build_system$/;"	t
+autograd_smoke/fast	build/Makefile	/^autograd_smoke\/fast:$/;"	t
+b_	include/dezero/nn.hpp	/^    Parameter b_;$/;"	m	class:dezero::Linear	typeref:typename:Parameter
+backward	src/nn.cpp	/^Tensor Linear::backward(const Tensor& grad_output) {$/;"	f	class:dezero::Linear	typeref:typename:Tensor
+backward	src/nn.cpp	/^void TwoLayerMLP::backward(const Tensor& grad_logits) {$/;"	f	class:dezero::TwoLayerMLP	typeref:typename:void
+backward	src/ops.cpp	/^    std::vector<float> backward(float gy) override {$/;"	f	class:dezero::__anon7af7aaff0111::Add	typeref:typename:std::vector<float>	file:
+backward	src/ops.cpp	/^    std::vector<float> backward(float gy) override {$/;"	f	class:dezero::__anon7af7aaff0111::Div	typeref:typename:std::vector<float>	file:
+backward	src/ops.cpp	/^    std::vector<float> backward(float gy) override {$/;"	f	class:dezero::__anon7af7aaff0111::Exp	typeref:typename:std::vector<float>	file:
+backward	src/ops.cpp	/^    std::vector<float> backward(float gy) override {$/;"	f	class:dezero::__anon7af7aaff0111::Mul	typeref:typename:std::vector<float>	file:
+backward	src/ops.cpp	/^    std::vector<float> backward(float gy) override {$/;"	f	class:dezero::__anon7af7aaff0111::Neg	typeref:typename:std::vector<float>	file:
+backward	src/ops.cpp	/^    std::vector<float> backward(float gy) override {$/;"	f	class:dezero::__anon7af7aaff0111::Pow	typeref:typename:std::vector<float>	file:
+backward	src/ops.cpp	/^    std::vector<float> backward(float gy) override {$/;"	f	class:dezero::__anon7af7aaff0111::Square	typeref:typename:std::vector<float>	file:
+backward	src/ops.cpp	/^    std::vector<float> backward(float gy) override {$/;"	f	class:dezero::__anon7af7aaff0111::Sub	typeref:typename:std::vector<float>	file:
+backward	src/variable.cpp	/^void Variable::backward(bool retain_grad) {$/;"	f	class:dezero::Variable	typeref:typename:void
+batch_size_	include/dezero/data.hpp	/^    size_t batch_size_;$/;"	m	class:dezero::DataLoader	typeref:typename:size_t
+benchmark_matmul	CMakeLists.txt	/^add_executable(benchmark_matmul examples\/benchmark_matmul.cpp)$/;"	t
+benchmark_matmul	build/Makefile	/^benchmark_matmul: cmake_check_build_system$/;"	t
+benchmark_matmul/fast	build/Makefile	/^benchmark_matmul\/fast:$/;"	t
+beta1_	include/dezero/nn.hpp	/^    float beta1_;$/;"	m	class:dezero::Adam	typeref:typename:float
+beta2_	include/dezero/nn.hpp	/^    float beta2_;$/;"	m	class:dezero::Adam	typeref:typename:float
+bias	src/nn.cpp	/^Parameter& Linear::bias() { return b_; }$/;"	f	class:dezero::Linear	typeref:typename:Parameter &
+bias	src/nn.cpp	/^const Parameter& Linear::bias() const { return b_; }$/;"	f	class:dezero::Linear	typeref:typename:const Parameter &
+c_	src/ops.cpp	/^    float c_;$/;"	m	class:dezero::__anon7af7aaff0111::Pow	typeref:typename:float	file:
+clean	build/Makefile	/^clean:$/;"	t
+clean/fast	build/Makefile	/^clean\/fast: clean$/;"	t
+cleargrad	src/variable.cpp	/^void Variable::cleargrad() {$/;"	f	class:dezero::Variable	typeref:typename:void
+cmake_check_build_system	build/Makefile	/^cmake_check_build_system:$/;"	t
+cmake_force	build/Makefile	/^cmake_force:$/;"	t
+conv2d_nchw	src/conv.cpp	/^Tensor conv2d_nchw(const Tensor& x, const Tensor& w, const Tensor& b, size_t stride, size_t pad)/;"	f	namespace:dezero	typeref:typename:Tensor
+creator	src/variable.cpp	/^FunctionPtr Variable::creator() const {$/;"	f	class:dezero::Variable	typeref:typename:FunctionPtr
+creator_	include/dezero/variable.hpp	/^    FunctionPtr creator_;$/;"	m	class:dezero::Variable	typeref:typename:FunctionPtr
+cuda_available	src/backend.cpp	/^bool Backend::cuda_available() {$/;"	f	class:dezero::Backend	typeref:typename:bool
+cursor_	include/dezero/data.hpp	/^    size_t cursor_{0};$/;"	m	class:dezero::DataLoader	typeref:typename:size_t
+data	include/dezero/nn.hpp	/^    Tensor data;$/;"	m	struct:dezero::Parameter	typeref:typename:Tensor
+data	src/tensor.cpp	/^const std::vector<float>& Tensor::data() const {$/;"	f	class:dezero::Tensor	typeref:typename:const std::vector<float> &
+data	src/tensor.cpp	/^std::vector<float>& Tensor::data() {$/;"	f	class:dezero::Tensor	typeref:typename:std::vector<float> &
+data	src/variable.cpp	/^float Variable::data() const {$/;"	f	class:dezero::Variable	typeref:typename:float
+data_	include/dezero/tensor.hpp	/^    std::vector<float> data_;$/;"	m	class:dezero::Tensor	typeref:typename:std::vector<float>
+data_	include/dezero/variable.hpp	/^    float data_;$/;"	m	class:dezero::Variable	typeref:typename:float
+dataset_	include/dezero/data.hpp	/^    const Dataset& dataset_;$/;"	m	class:dezero::DataLoader	typeref:typename:const Dataset &
+default_device	src/backend.cpp	/^DeviceType Backend::default_device() {$/;"	f	class:dezero::Backend	typeref:typename:DeviceType
+default_target	build/Makefile	/^default_target: all$/;"	t
+depend	build/Makefile	/^depend:$/;"	t
+device_name	src/backend.cpp	/^std::string Backend::device_name(DeviceType device) {$/;"	f	class:dezero::Backend	typeref:typename:std::string
+dezero	include/dezero/backend.hpp	/^namespace dezero {$/;"	n
+dezero	include/dezero/conv.hpp	/^namespace dezero {$/;"	n
+dezero	include/dezero/data.hpp	/^namespace dezero {$/;"	n
+dezero	include/dezero/function.hpp	/^namespace dezero {$/;"	n
+dezero	include/dezero/nn.hpp	/^namespace dezero {$/;"	n
+dezero	include/dezero/ops.hpp	/^namespace dezero {$/;"	n
+dezero	include/dezero/tensor.hpp	/^namespace dezero {$/;"	n
+dezero	include/dezero/variable.hpp	/^namespace dezero {$/;"	n
+dezero	src/backend.cpp	/^namespace dezero {$/;"	n	file:
+dezero	src/conv.cpp	/^namespace dezero {$/;"	n	file:
+dezero	src/data.cpp	/^namespace dezero {$/;"	n	file:
+dezero	src/function.cpp	/^namespace dezero {$/;"	n	file:
+dezero	src/nn.cpp	/^namespace dezero {$/;"	n	file:
+dezero	src/ops.cpp	/^namespace dezero {$/;"	n	file:
+dezero	src/tensor.cpp	/^namespace dezero {$/;"	n	file:
+dezero	src/variable.cpp	/^namespace dezero {$/;"	n	file:
+dezero_core	CMakeLists.txt	/^add_library(dezero_core$/;"	t
+dezero_core	build/Makefile	/^dezero_core: cmake_check_build_system$/;"	t
+dezero_core/fast	build/Makefile	/^dezero_core\/fast:$/;"	t
+dezero_cpp	CMakeLists.txt	/^project(dezero_cpp LANGUAGES CXX)$/;"	p
+div	src/ops.cpp	/^VariablePtr div(const VariablePtr& x, float c) {$/;"	f	namespace:dezero	typeref:typename:VariablePtr
+div	src/ops.cpp	/^VariablePtr div(const VariablePtr& x0, const VariablePtr& x1) {$/;"	f	namespace:dezero	typeref:typename:VariablePtr
+div	src/tensor.cpp	/^Tensor div(const Tensor& a, float c) {$/;"	f	namespace:dezero	typeref:typename:Tensor
+edit_cache	build/Makefile	/^edit_cache:$/;"	t
+edit_cache/fast	build/Makefile	/^edit_cache\/fast: edit_cache$/;"	t
+eps_	include/dezero/nn.hpp	/^    float eps_;$/;"	m	class:dezero::Adam	typeref:typename:float
+examples/autograd_smoke.cpp.i	build/Makefile	/^examples\/autograd_smoke.cpp.i:$/;"	t
+examples/autograd_smoke.cpp.o	build/Makefile	/^examples\/autograd_smoke.cpp.o:$/;"	t
+examples/autograd_smoke.cpp.s	build/Makefile	/^examples\/autograd_smoke.cpp.s:$/;"	t
+examples/autograd_smoke.i	build/Makefile	/^examples\/autograd_smoke.i: examples\/autograd_smoke.cpp.i$/;"	t
+examples/autograd_smoke.o	build/Makefile	/^examples\/autograd_smoke.o: examples\/autograd_smoke.cpp.o$/;"	t
+examples/autograd_smoke.s	build/Makefile	/^examples\/autograd_smoke.s: examples\/autograd_smoke.cpp.s$/;"	t
+examples/benchmark_matmul.cpp.i	build/Makefile	/^examples\/benchmark_matmul.cpp.i:$/;"	t
+examples/benchmark_matmul.cpp.o	build/Makefile	/^examples\/benchmark_matmul.cpp.o:$/;"	t
+examples/benchmark_matmul.cpp.s	build/Makefile	/^examples\/benchmark_matmul.cpp.s:$/;"	t
+examples/benchmark_matmul.i	build/Makefile	/^examples\/benchmark_matmul.i: examples\/benchmark_matmul.cpp.i$/;"	t
+examples/benchmark_matmul.o	build/Makefile	/^examples\/benchmark_matmul.o: examples\/benchmark_matmul.cpp.o$/;"	t
+examples/benchmark_matmul.s	build/Makefile	/^examples\/benchmark_matmul.s: examples\/benchmark_matmul.cpp.s$/;"	t
+examples/spiral_train.cpp.i	build/Makefile	/^examples\/spiral_train.cpp.i:$/;"	t
+examples/spiral_train.cpp.o	build/Makefile	/^examples\/spiral_train.cpp.o:$/;"	t
+examples/spiral_train.cpp.s	build/Makefile	/^examples\/spiral_train.cpp.s:$/;"	t
+examples/spiral_train.i	build/Makefile	/^examples\/spiral_train.i: examples\/spiral_train.cpp.i$/;"	t
+examples/spiral_train.o	build/Makefile	/^examples\/spiral_train.o: examples\/spiral_train.cpp.o$/;"	t
+examples/spiral_train.s	build/Makefile	/^examples\/spiral_train.s: examples\/spiral_train.cpp.s$/;"	t
+exp	src/ops.cpp	/^VariablePtr exp(const VariablePtr& x) {$/;"	f	namespace:dezero	typeref:typename:VariablePtr
+forward	src/nn.cpp	/^Tensor Linear::forward(const Tensor& x) {$/;"	f	class:dezero::Linear	typeref:typename:Tensor
+forward	src/nn.cpp	/^Tensor TwoLayerMLP::forward(const Tensor& x) {$/;"	f	class:dezero::TwoLayerMLP	typeref:typename:Tensor
+forward	src/ops.cpp	/^    float forward(const std::vector<float>& xs) override {$/;"	f	class:dezero::__anon7af7aaff0111::Add	typeref:typename:float	file:
+forward	src/ops.cpp	/^    float forward(const std::vector<float>& xs) override {$/;"	f	class:dezero::__anon7af7aaff0111::Div	typeref:typename:float	file:
+forward	src/ops.cpp	/^    float forward(const std::vector<float>& xs) override {$/;"	f	class:dezero::__anon7af7aaff0111::Exp	typeref:typename:float	file:
+forward	src/ops.cpp	/^    float forward(const std::vector<float>& xs) override {$/;"	f	class:dezero::__anon7af7aaff0111::Mul	typeref:typename:float	file:
+forward	src/ops.cpp	/^    float forward(const std::vector<float>& xs) override {$/;"	f	class:dezero::__anon7af7aaff0111::Neg	typeref:typename:float	file:
+forward	src/ops.cpp	/^    float forward(const std::vector<float>& xs) override {$/;"	f	class:dezero::__anon7af7aaff0111::Pow	typeref:typename:float	file:
+forward	src/ops.cpp	/^    float forward(const std::vector<float>& xs) override {$/;"	f	class:dezero::__anon7af7aaff0111::Square	typeref:typename:float	file:
+forward	src/ops.cpp	/^    float forward(const std::vector<float>& xs) override {$/;"	f	class:dezero::__anon7af7aaff0111::Sub	typeref:typename:float	file:
+generation	src/function.cpp	/^int Function::generation() const {$/;"	f	class:dezero::Function	typeref:typename:int
+generation	src/variable.cpp	/^int Variable::generation() const {$/;"	f	class:dezero::Variable	typeref:typename:int
+generation_	include/dezero/function.hpp	/^    int generation_{0};$/;"	m	class:dezero::Function	typeref:typename:int
+generation_	include/dezero/variable.hpp	/^    int generation_{0};$/;"	m	class:dezero::Variable	typeref:typename:int
+get	src/data.cpp	/^std::pair<Tensor, int> SpiralDataset::get(size_t index) const {$/;"	f	class:dezero::SpiralDataset	typeref:typename:std::pair<Tensor,int>
+grad	include/dezero/nn.hpp	/^    Tensor grad;$/;"	m	struct:dezero::Parameter	typeref:typename:Tensor
+grad	src/variable.cpp	/^float Variable::grad() const {$/;"	f	class:dezero::Variable	typeref:typename:float
+grad_	include/dezero/variable.hpp	/^    std::optional<float> grad_;$/;"	m	class:dezero::Variable	typeref:typename:std::optional<float>
+has_grad	src/variable.cpp	/^bool Variable::has_grad() const {$/;"	f	class:dezero::Variable	typeref:typename:bool
+has_next	src/data.cpp	/^bool DataLoader::has_next() const {$/;"	f	class:dezero::DataLoader	typeref:typename:bool
+help	build/Makefile	/^help:$/;"	t
+idx4	src/conv.cpp	/^size_t idx4(size_t n, size_t c, size_t h, size_t w, size_t C, size_t H, size_t W) {$/;"	f	namespace:dezero::__anon732ca5c30111	typeref:typename:size_t
+index_	include/dezero/data.hpp	/^    std::vector<size_t> index_;$/;"	m	class:dezero::DataLoader	typeref:typename:std::vector<size_t>
+info_arch	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^char const* info_arch = "INFO" ":" "arch[" ARCHITECTURE_ID "]";$/;"	v	typeref:typename:char const *
+info_compiler	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^char const* info_compiler = "INFO" ":" "compiler[" COMPILER_ID "]";$/;"	v	typeref:typename:char const *
+info_cray	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^char const *info_cray = "INFO" ":" "compiler_wrapper[CrayPrgEnv]";$/;"	v	typeref:typename:char const *
+info_language_extensions_default	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^const char* info_language_extensions_default = "INFO" ":" "extensions_default["$/;"	v	typeref:typename:const char *
+info_language_standard_default	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^const char* info_language_standard_default = "INFO" ":" "standard_default["$/;"	v	typeref:typename:const char *
+info_platform	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^char const* info_platform = "INFO" ":" "platform[" PLATFORM_ID "]";$/;"	v	typeref:typename:char const *
+info_simulate	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^char const* info_simulate = "INFO" ":" "simulate[" SIMULATE_ID "]";$/;"	v	typeref:typename:char const *
+info_simulate_version	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^char const info_simulate_version[] = {$/;"	v	typeref:typename:char const[]
+info_version	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^char const info_version[] = {$/;"	v	typeref:typename:char const[]
+info_version	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^char const* info_version = "INFO" ":" "compiler_version[" COMPILER_VERSION "]";$/;"	v	typeref:typename:char const *
+info_version_internal	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^char const info_version_internal[] = {$/;"	v	typeref:typename:char const[]
+info_version_internal	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^char const* info_version_internal = "INFO" ":" "compiler_version_internal[" COMPILER_VERSION_INT/;"	v	typeref:typename:char const *
+inputs	src/function.cpp	/^const std::vector<VariablePtr>& Function::inputs() const {$/;"	f	class:dezero::Function	typeref:typename:const std::vector<VariablePtr> &
+inputs_	include/dezero/function.hpp	/^    std::vector<VariablePtr> inputs_;$/;"	m	class:dezero::Function	typeref:typename:std::vector<VariablePtr>
+l1_	include/dezero/nn.hpp	/^    Linear l1_;$/;"	m	class:dezero::TwoLayerMLP	typeref:typename:Linear
+l2_	include/dezero/nn.hpp	/^    Linear l2_;$/;"	m	class:dezero::TwoLayerMLP	typeref:typename:Linear
+lr_	include/dezero/nn.hpp	/^    float lr_;$/;"	m	class:dezero::Adam	typeref:typename:float
+lr_	include/dezero/nn.hpp	/^    float lr_;$/;"	m	class:dezero::SGD	typeref:typename:float
+m_	include/dezero/nn.hpp	/^    std::vector<Tensor> m_;$/;"	m	class:dezero::Adam	typeref:typename:std::vector<Tensor>
+main	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^int main(int argc, char* argv[])$/;"	f	typeref:typename:int
+main	examples/autograd_smoke.cpp	/^int main() {$/;"	f	typeref:typename:int
+main	examples/benchmark_matmul.cpp	/^int main() {$/;"	f	typeref:typename:int
+main	examples/spiral_train.cpp	/^int main() {$/;"	f	typeref:typename:int
+main	tests/test_autograd.cpp	/^int main() {$/;"	f	typeref:typename:int
+main	tests/test_backend.cpp	/^int main() {$/;"	f	typeref:typename:int
+main	tests/test_conv.cpp	/^int main() {$/;"	f	typeref:typename:int
+main	tests/test_data.cpp	/^int main() {$/;"	f	typeref:typename:int
+main	tests/test_nn.cpp	/^int main() {$/;"	f	typeref:typename:int
+main	tests/test_tensor.cpp	/^int main() {$/;"	f	typeref:typename:int
+make_variable	src/variable.cpp	/^VariablePtr make_variable(float data) {$/;"	f	namespace:dezero	typeref:typename:VariablePtr
+matmul	src/tensor.cpp	/^Tensor matmul(const Tensor& a, const Tensor& b) {$/;"	f	namespace:dezero	typeref:typename:Tensor
+max_pool2d_nchw	src/conv.cpp	/^Tensor max_pool2d_nchw(const Tensor& x, size_t kernel_size, size_t stride) {$/;"	f	namespace:dezero	typeref:typename:Tensor
+mean	src/tensor.cpp	/^Tensor mean(const Tensor& x, int axis) {$/;"	f	namespace:dezero	typeref:typename:Tensor
+mul	src/ops.cpp	/^VariablePtr mul(const VariablePtr& x, float c) {$/;"	f	namespace:dezero	typeref:typename:VariablePtr
+mul	src/ops.cpp	/^VariablePtr mul(const VariablePtr& x0, const VariablePtr& x1) {$/;"	f	namespace:dezero	typeref:typename:VariablePtr
+mul	src/tensor.cpp	/^Tensor mul(const Tensor& a, const Tensor& b) {$/;"	f	namespace:dezero	typeref:typename:Tensor
+mul	src/tensor.cpp	/^Tensor mul(const Tensor& a, float c) {$/;"	f	namespace:dezero	typeref:typename:Tensor
+ndim	src/tensor.cpp	/^size_t Tensor::ndim() const {$/;"	f	class:dezero::Tensor	typeref:typename:size_t
+near	tests/test_tensor.cpp	/^bool near(float a, float b, float tol = 1e-5f) { return std::fabs(a - b) < tol; }$/;"	f	namespace:__anoncc583a320111	typeref:typename:bool
+nearly_equal	tests/test_autograd.cpp	/^bool nearly_equal(float a, float b, float tol = 1e-4f) {$/;"	f	namespace:__anon522ec76e0111	typeref:typename:bool
+neg	src/ops.cpp	/^VariablePtr neg(const VariablePtr& x) {$/;"	f	namespace:dezero	typeref:typename:VariablePtr
+next	src/data.cpp	/^Batch DataLoader::next() {$/;"	f	class:dezero::DataLoader	typeref:typename:Batch
+numel	src/tensor.cpp	/^size_t numel(const std::vector<size_t>& shape) {$/;"	f	namespace:dezero::__anon5a600c680111	typeref:typename:size_t
+numerical_diff	tests/test_autograd.cpp	/^float numerical_diff(float x, float eps = 1e-4f) {$/;"	f	namespace:__anon522ec76e0111	typeref:typename:float
+ones	src/tensor.cpp	/^Tensor Tensor::ones(const std::vector<size_t>& shape) {$/;"	f	class:dezero::Tensor	typeref:typename:Tensor
+operator ()	src/function.cpp	/^VariablePtr Function::operator()(const std::vector<VariablePtr>& inputs) {$/;"	f	class:dezero::Function	typeref:typename:VariablePtr
+outputs	src/function.cpp	/^const std::vector<std::weak_ptr<Variable>>& Function::outputs() const {$/;"	f	class:dezero::Function	typeref:typename:const std::vector<std::weak_ptr<Variable>> &
+outputs_	include/dezero/function.hpp	/^    std::vector<std::weak_ptr<Variable>> outputs_;$/;"	m	class:dezero::Function	typeref:typename:std::vector<std::weak_ptr<Variable>>
+parameters	src/nn.cpp	/^std::vector<Parameter*> TwoLayerMLP::parameters() {$/;"	f	class:dezero::TwoLayerMLP	typeref:typename:std::vector<Parameter * >
+pow	src/ops.cpp	/^VariablePtr pow(const VariablePtr& x, float c) {$/;"	f	namespace:dezero	typeref:typename:VariablePtr
+preinstall	build/Makefile	/^preinstall: all$/;"	t
+preinstall/fast	build/Makefile	/^preinstall\/fast:$/;"	t
+qnxnto	build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp	/^char const* qnxnto = "INFO" ":" "qnxnto[]";$/;"	v	typeref:typename:char const *
+randn	src/tensor.cpp	/^Tensor Tensor::randn(const std::vector<size_t>& shape, float mean, float stddev, unsigned seed) /;"	f	class:dezero::Tensor	typeref:typename:Tensor
+raw_data	src/tensor.cpp	/^const float* Tensor::raw_data() const {$/;"	f	class:dezero::Tensor	typeref:typename:const float *
+raw_data	src/tensor.cpp	/^float* Tensor::raw_data() {$/;"	f	class:dezero::Tensor	typeref:typename:float *
+rdiv	src/ops.cpp	/^VariablePtr rdiv(float c, const VariablePtr& x) {$/;"	f	namespace:dezero	typeref:typename:VariablePtr
+rebuild_cache	build/Makefile	/^rebuild_cache:$/;"	t
+rebuild_cache/fast	build/Makefile	/^rebuild_cache\/fast: rebuild_cache$/;"	t
+relu	src/tensor.cpp	/^Tensor relu(const Tensor& x) {$/;"	f	namespace:dezero	typeref:typename:Tensor
+reset	src/data.cpp	/^void DataLoader::reset() {$/;"	f	class:dezero::DataLoader	typeref:typename:void
+reshape	src/tensor.cpp	/^Tensor Tensor::reshape(const std::vector<size_t>& new_shape) const {$/;"	f	class:dezero::Tensor	typeref:typename:Tensor
+rsub	src/ops.cpp	/^VariablePtr rsub(float c, const VariablePtr& x) {$/;"	f	namespace:dezero	typeref:typename:VariablePtr
+scalar	src/ops.cpp	/^VariablePtr scalar(float c) {$/;"	f	namespace:dezero::__anon7af7aaff0111	typeref:typename:VariablePtr
+seed_	include/dezero/data.hpp	/^    unsigned seed_;$/;"	m	class:dezero::DataLoader	typeref:typename:unsigned
+set_creator	src/variable.cpp	/^void Variable::set_creator(const FunctionPtr& creator) {$/;"	f	class:dezero::Variable	typeref:typename:void
+set_data	src/variable.cpp	/^void Variable::set_data(float value) {$/;"	f	class:dezero::Variable	typeref:typename:void
+set_grad	src/variable.cpp	/^void Variable::set_grad(float value) {$/;"	f	class:dezero::Variable	typeref:typename:void
+shape	src/tensor.cpp	/^const std::vector<size_t>& Tensor::shape() const {$/;"	f	class:dezero::Tensor	typeref:typename:const std::vector<size_t> &
+shape_	include/dezero/tensor.hpp	/^    std::vector<size_t> shape_;$/;"	m	class:dezero::Tensor	typeref:typename:std::vector<size_t>
+shape_string	src/tensor.cpp	/^std::string Tensor::shape_string() const {$/;"	f	class:dezero::Tensor	typeref:typename:std::string
+shuffle_	include/dezero/data.hpp	/^    bool shuffle_;$/;"	m	class:dezero::DataLoader	typeref:typename:bool
+sigmoid	src/tensor.cpp	/^Tensor sigmoid(const Tensor& x) {$/;"	f	namespace:dezero	typeref:typename:Tensor
+size	src/data.cpp	/^size_t SpiralDataset::size() const {$/;"	f	class:dezero::SpiralDataset	typeref:typename:size_t
+size	src/tensor.cpp	/^size_t Tensor::size() const {$/;"	f	class:dezero::Tensor	typeref:typename:size_t
+softmax	src/tensor.cpp	/^Tensor softmax(const Tensor& x) {$/;"	f	namespace:dezero	typeref:typename:Tensor
+softmax_cross_entropy	src/tensor.cpp	/^float softmax_cross_entropy(const Tensor& logits, const std::vector<int>& labels) {$/;"	f	namespace:dezero	typeref:typename:float
+softmax_cross_entropy_grad	src/tensor.cpp	/^Tensor softmax_cross_entropy_grad(const Tensor& logits, const std::vector<int>& labels) {$/;"	f	namespace:dezero	typeref:typename:Tensor
+spiral_train	CMakeLists.txt	/^add_executable(spiral_train examples\/spiral_train.cpp)$/;"	t
+spiral_train	build/Makefile	/^spiral_train: cmake_check_build_system$/;"	t
+spiral_train/fast	build/Makefile	/^spiral_train\/fast:$/;"	t
+square	src/ops.cpp	/^VariablePtr square(const VariablePtr& x) {$/;"	f	namespace:dezero	typeref:typename:VariablePtr
+src/backend.cpp.i	build/Makefile	/^src\/backend.cpp.i:$/;"	t
+src/backend.cpp.o	build/Makefile	/^src\/backend.cpp.o:$/;"	t
+src/backend.cpp.s	build/Makefile	/^src\/backend.cpp.s:$/;"	t
+src/backend.i	build/Makefile	/^src\/backend.i: src\/backend.cpp.i$/;"	t
+src/backend.o	build/Makefile	/^src\/backend.o: src\/backend.cpp.o$/;"	t
+src/backend.s	build/Makefile	/^src\/backend.s: src\/backend.cpp.s$/;"	t
+src/conv.cpp.i	build/Makefile	/^src\/conv.cpp.i:$/;"	t
+src/conv.cpp.o	build/Makefile	/^src\/conv.cpp.o:$/;"	t
+src/conv.cpp.s	build/Makefile	/^src\/conv.cpp.s:$/;"	t
+src/conv.i	build/Makefile	/^src\/conv.i: src\/conv.cpp.i$/;"	t
+src/conv.o	build/Makefile	/^src\/conv.o: src\/conv.cpp.o$/;"	t
+src/conv.s	build/Makefile	/^src\/conv.s: src\/conv.cpp.s$/;"	t
+src/data.cpp.i	build/Makefile	/^src\/data.cpp.i:$/;"	t
+src/data.cpp.o	build/Makefile	/^src\/data.cpp.o:$/;"	t
+src/data.cpp.s	build/Makefile	/^src\/data.cpp.s:$/;"	t
+src/data.i	build/Makefile	/^src\/data.i: src\/data.cpp.i$/;"	t
+src/data.o	build/Makefile	/^src\/data.o: src\/data.cpp.o$/;"	t
+src/data.s	build/Makefile	/^src\/data.s: src\/data.cpp.s$/;"	t
+src/function.cpp.i	build/Makefile	/^src\/function.cpp.i:$/;"	t
+src/function.cpp.o	build/Makefile	/^src\/function.cpp.o:$/;"	t
+src/function.cpp.s	build/Makefile	/^src\/function.cpp.s:$/;"	t
+src/function.i	build/Makefile	/^src\/function.i: src\/function.cpp.i$/;"	t
+src/function.o	build/Makefile	/^src\/function.o: src\/function.cpp.o$/;"	t
+src/function.s	build/Makefile	/^src\/function.s: src\/function.cpp.s$/;"	t
+src/nn.cpp.i	build/Makefile	/^src\/nn.cpp.i:$/;"	t
+src/nn.cpp.o	build/Makefile	/^src\/nn.cpp.o:$/;"	t
+src/nn.cpp.s	build/Makefile	/^src\/nn.cpp.s:$/;"	t
+src/nn.i	build/Makefile	/^src\/nn.i: src\/nn.cpp.i$/;"	t
+src/nn.o	build/Makefile	/^src\/nn.o: src\/nn.cpp.o$/;"	t
+src/nn.s	build/Makefile	/^src\/nn.s: src\/nn.cpp.s$/;"	t
+src/ops.cpp.i	build/Makefile	/^src\/ops.cpp.i:$/;"	t
+src/ops.cpp.o	build/Makefile	/^src\/ops.cpp.o:$/;"	t
+src/ops.cpp.s	build/Makefile	/^src\/ops.cpp.s:$/;"	t
+src/ops.i	build/Makefile	/^src\/ops.i: src\/ops.cpp.i$/;"	t
+src/ops.o	build/Makefile	/^src\/ops.o: src\/ops.cpp.o$/;"	t
+src/ops.s	build/Makefile	/^src\/ops.s: src\/ops.cpp.s$/;"	t
+src/tensor.cpp.i	build/Makefile	/^src\/tensor.cpp.i:$/;"	t
+src/tensor.cpp.o	build/Makefile	/^src\/tensor.cpp.o:$/;"	t
+src/tensor.cpp.s	build/Makefile	/^src\/tensor.cpp.s:$/;"	t
+src/tensor.i	build/Makefile	/^src\/tensor.i: src\/tensor.cpp.i$/;"	t
+src/tensor.o	build/Makefile	/^src\/tensor.o: src\/tensor.cpp.o$/;"	t
+src/tensor.s	build/Makefile	/^src\/tensor.s: src\/tensor.cpp.s$/;"	t
+src/variable.cpp.i	build/Makefile	/^src\/variable.cpp.i:$/;"	t
+src/variable.cpp.o	build/Makefile	/^src\/variable.cpp.o:$/;"	t
+src/variable.cpp.s	build/Makefile	/^src\/variable.cpp.s:$/;"	t
+src/variable.i	build/Makefile	/^src\/variable.i: src\/variable.cpp.i$/;"	t
+src/variable.o	build/Makefile	/^src\/variable.o: src\/variable.cpp.o$/;"	t
+src/variable.s	build/Makefile	/^src\/variable.s: src\/variable.cpp.s$/;"	t
+step	src/nn.cpp	/^void Adam::step(const std::vector<Parameter*>& params) {$/;"	f	class:dezero::Adam	typeref:typename:void
+step	src/nn.cpp	/^void SGD::step(const std::vector<Parameter*>& params) {$/;"	f	class:dezero::SGD	typeref:typename:void
+sub	src/ops.cpp	/^VariablePtr sub(const VariablePtr& x, float c) {$/;"	f	namespace:dezero	typeref:typename:VariablePtr
+sub	src/ops.cpp	/^VariablePtr sub(const VariablePtr& x0, const VariablePtr& x1) {$/;"	f	namespace:dezero	typeref:typename:VariablePtr
+sub	src/tensor.cpp	/^Tensor sub(const Tensor& a, const Tensor& b) {$/;"	f	namespace:dezero	typeref:typename:Tensor
+sum	src/tensor.cpp	/^Tensor sum(const Tensor& x, int axis) {$/;"	f	namespace:dezero	typeref:typename:Tensor
+t	include/dezero/data.hpp	/^    std::vector<int> t;$/;"	m	struct:dezero::Batch	typeref:typename:std::vector<int>
+t_	include/dezero/nn.hpp	/^    size_t t_{0};$/;"	m	class:dezero::Adam	typeref:typename:size_t
+test	build/Makefile	/^test:$/;"	t
+test/fast	build/Makefile	/^test\/fast: test$/;"	t
+test_autograd	CMakeLists.txt	/^add_executable(test_autograd tests\/test_autograd.cpp)$/;"	t
+test_autograd	build/Makefile	/^test_autograd: cmake_check_build_system$/;"	t
+test_autograd/fast	build/Makefile	/^test_autograd\/fast:$/;"	t
+test_backend	CMakeLists.txt	/^add_executable(test_backend tests\/test_backend.cpp)$/;"	t
+test_backend	build/Makefile	/^test_backend: cmake_check_build_system$/;"	t
+test_backend/fast	build/Makefile	/^test_backend\/fast:$/;"	t
+test_branch_grad_accumulation	tests/test_autograd.cpp	/^int test_branch_grad_accumulation() {$/;"	f	namespace:__anon522ec76e0111	typeref:typename:int
+test_chain_rule	tests/test_autograd.cpp	/^int test_chain_rule() {$/;"	f	namespace:__anon522ec76e0111	typeref:typename:int
+test_clear_intermediate_grad	tests/test_autograd.cpp	/^int test_clear_intermediate_grad() {$/;"	f	namespace:__anon522ec76e0111	typeref:typename:int
+test_conv	CMakeLists.txt	/^add_executable(test_conv tests\/test_conv.cpp)$/;"	t
+test_conv	build/Makefile	/^test_conv: cmake_check_build_system$/;"	t
+test_conv/fast	build/Makefile	/^test_conv\/fast:$/;"	t
+test_data	CMakeLists.txt	/^add_executable(test_data tests\/test_data.cpp)$/;"	t
+test_data	build/Makefile	/^test_data: cmake_check_build_system$/;"	t
+test_data/fast	build/Makefile	/^test_data\/fast:$/;"	t
+test_matmul	tests/test_tensor.cpp	/^int test_matmul() {$/;"	f	namespace:__anoncc583a320111	typeref:typename:int
+test_mul_sub_div	tests/test_autograd.cpp	/^int test_mul_sub_div() {$/;"	f	namespace:__anon522ec76e0111	typeref:typename:int
+test_nn	CMakeLists.txt	/^add_executable(test_nn tests\/test_nn.cpp)$/;"	t
+test_nn	build/Makefile	/^test_nn: cmake_check_build_system$/;"	t
+test_nn/fast	build/Makefile	/^test_nn\/fast:$/;"	t
+test_softmax_ce	tests/test_tensor.cpp	/^int test_softmax_ce() {$/;"	f	namespace:__anoncc583a320111	typeref:typename:int
+test_tensor	CMakeLists.txt	/^add_executable(test_tensor tests\/test_tensor.cpp)$/;"	t
+test_tensor	build/Makefile	/^test_tensor: cmake_check_build_system$/;"	t
+test_tensor/fast	build/Makefile	/^test_tensor\/fast:$/;"	t
+tests/test_autograd.cpp.i	build/Makefile	/^tests\/test_autograd.cpp.i:$/;"	t
+tests/test_autograd.cpp.o	build/Makefile	/^tests\/test_autograd.cpp.o:$/;"	t
+tests/test_autograd.cpp.s	build/Makefile	/^tests\/test_autograd.cpp.s:$/;"	t
+tests/test_autograd.i	build/Makefile	/^tests\/test_autograd.i: tests\/test_autograd.cpp.i$/;"	t
+tests/test_autograd.o	build/Makefile	/^tests\/test_autograd.o: tests\/test_autograd.cpp.o$/;"	t
+tests/test_autograd.s	build/Makefile	/^tests\/test_autograd.s: tests\/test_autograd.cpp.s$/;"	t
+tests/test_backend.cpp.i	build/Makefile	/^tests\/test_backend.cpp.i:$/;"	t
+tests/test_backend.cpp.o	build/Makefile	/^tests\/test_backend.cpp.o:$/;"	t
+tests/test_backend.cpp.s	build/Makefile	/^tests\/test_backend.cpp.s:$/;"	t
+tests/test_backend.i	build/Makefile	/^tests\/test_backend.i: tests\/test_backend.cpp.i$/;"	t
+tests/test_backend.o	build/Makefile	/^tests\/test_backend.o: tests\/test_backend.cpp.o$/;"	t
+tests/test_backend.s	build/Makefile	/^tests\/test_backend.s: tests\/test_backend.cpp.s$/;"	t
+tests/test_conv.cpp.i	build/Makefile	/^tests\/test_conv.cpp.i:$/;"	t
+tests/test_conv.cpp.o	build/Makefile	/^tests\/test_conv.cpp.o:$/;"	t
+tests/test_conv.cpp.s	build/Makefile	/^tests\/test_conv.cpp.s:$/;"	t
+tests/test_conv.i	build/Makefile	/^tests\/test_conv.i: tests\/test_conv.cpp.i$/;"	t
+tests/test_conv.o	build/Makefile	/^tests\/test_conv.o: tests\/test_conv.cpp.o$/;"	t
+tests/test_conv.s	build/Makefile	/^tests\/test_conv.s: tests\/test_conv.cpp.s$/;"	t
+tests/test_data.cpp.i	build/Makefile	/^tests\/test_data.cpp.i:$/;"	t
+tests/test_data.cpp.o	build/Makefile	/^tests\/test_data.cpp.o:$/;"	t
+tests/test_data.cpp.s	build/Makefile	/^tests\/test_data.cpp.s:$/;"	t
+tests/test_data.i	build/Makefile	/^tests\/test_data.i: tests\/test_data.cpp.i$/;"	t
+tests/test_data.o	build/Makefile	/^tests\/test_data.o: tests\/test_data.cpp.o$/;"	t
+tests/test_data.s	build/Makefile	/^tests\/test_data.s: tests\/test_data.cpp.s$/;"	t
+tests/test_nn.cpp.i	build/Makefile	/^tests\/test_nn.cpp.i:$/;"	t
+tests/test_nn.cpp.o	build/Makefile	/^tests\/test_nn.cpp.o:$/;"	t
+tests/test_nn.cpp.s	build/Makefile	/^tests\/test_nn.cpp.s:$/;"	t
+tests/test_nn.i	build/Makefile	/^tests\/test_nn.i: tests\/test_nn.cpp.i$/;"	t
+tests/test_nn.o	build/Makefile	/^tests\/test_nn.o: tests\/test_nn.cpp.o$/;"	t
+tests/test_nn.s	build/Makefile	/^tests\/test_nn.s: tests\/test_nn.cpp.s$/;"	t
+tests/test_tensor.cpp.i	build/Makefile	/^tests\/test_tensor.cpp.i:$/;"	t
+tests/test_tensor.cpp.o	build/Makefile	/^tests\/test_tensor.cpp.o:$/;"	t
+tests/test_tensor.cpp.s	build/Makefile	/^tests\/test_tensor.cpp.s:$/;"	t
+tests/test_tensor.i	build/Makefile	/^tests\/test_tensor.i: tests\/test_tensor.cpp.i$/;"	t
+tests/test_tensor.o	build/Makefile	/^tests\/test_tensor.o: tests\/test_tensor.cpp.o$/;"	t
+tests/test_tensor.s	build/Makefile	/^tests\/test_tensor.s: tests\/test_tensor.cpp.s$/;"	t
+transpose2d	src/tensor.cpp	/^Tensor Tensor::transpose2d() const {$/;"	f	class:dezero::Tensor	typeref:typename:Tensor
+ts_	include/dezero/data.hpp	/^    std::vector<int> ts_;$/;"	m	class:dezero::SpiralDataset	typeref:typename:std::vector<int>
+v_	include/dezero/nn.hpp	/^    std::vector<Tensor> v_;$/;"	m	class:dezero::Adam	typeref:typename:std::vector<Tensor>
+weight	src/nn.cpp	/^Parameter& Linear::weight() { return W_; }$/;"	f	class:dezero::Linear	typeref:typename:Parameter &
+weight	src/nn.cpp	/^const Parameter& Linear::weight() const { return W_; }$/;"	f	class:dezero::Linear	typeref:typename:const Parameter &
+x	include/dezero/data.hpp	/^    Tensor x;$/;"	m	struct:dezero::Batch	typeref:typename:Tensor
+x_cache_	include/dezero/nn.hpp	/^    Tensor x_cache_;$/;"	m	class:dezero::Linear	typeref:typename:Tensor
+xs_	include/dezero/data.hpp	/^    std::vector<Tensor> xs_;$/;"	m	class:dezero::SpiralDataset	typeref:typename:std::vector<Tensor>
+z1_cache_	include/dezero/nn.hpp	/^    Tensor z1_cache_;$/;"	m	class:dezero::TwoLayerMLP	typeref:typename:Tensor
+zero_grad	src/nn.cpp	/^void Parameter::zero_grad() {$/;"	f	class:dezero::Parameter	typeref:typename:void
+zero_grad	src/nn.cpp	/^void TwoLayerMLP::zero_grad() {$/;"	f	class:dezero::TwoLayerMLP	typeref:typename:void
+zeros	src/tensor.cpp	/^Tensor Tensor::zeros(const std::vector<size_t>& shape) {$/;"	f	class:dezero::Tensor	typeref:typename:Tensor
+中優先度	DEVELOPMENT_STATUS.md	/^### 中優先度$/;"	S	section:DeZero C++ 開発ステータス""3. 未完了のもの
+低優先度	DEVELOPMENT_STATUS.md	/^### 低優先度$/;"	S	section:DeZero C++ 開発ステータス""3. 未完了のもの
+高優先度	DEVELOPMENT_STATUS.md	/^### 高優先度$/;"	S	section:DeZero C++ 開発ステータス""3. 未完了のもの
